@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-02T02:07:31.715Z",
+  "generatedAt": "2026-12-02T02:08:16.093Z",
   "source": "keepa-enrichment",
-  "lastEnrichmentStream": "trusted_sellers",
-  "dealCount": 130,
+  "lastEnrichmentStream": "dudes_power",
+  "dealCount": 131,
   "deals": [
     {
       "asin": "B07VZPC78Q",
@@ -7022,6 +7022,80 @@
         "reviews": 6,
         "rating": 7,
         "priceTier": 10
+      }
+    },
+    {
+      "asin": "B06Y3XMQTK",
+      "parentAsin": "B073X7QR8S",
+      "familyKey": "B073X7QR8S",
+      "variationCount": 2,
+      "productAgeDays": 3520,
+      "title": "goal zero boulder 50 watt monocrystalline solar panel",
+      "brand": "goal zero",
+      "brandTier": "mid",
+      "category": "dudes_power",
+      "keepaCategoryIds": [
+        "2236628011",
+        "2972638011",
+        "552808",
+        "3236381"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "2972638011",
+          "name": "patio, lawn & garden"
+        },
+        {
+          "id": "552808",
+          "name": "generators & portable power"
+        },
+        {
+          "id": "3236381",
+          "name": "solar & wind power"
+        },
+        {
+          "id": "2236628011",
+          "name": "solar panels"
+        }
+      ],
+      "sourceStream": "dudes_power",
+      "sources": [
+        "keepa"
+      ],
+      "price": 249.95,
+      "avg30": 290.63,
+      "avg90": 263.51,
+      "low365": 187.89,
+      "rating": 4.7,
+      "reviewCount": 270,
+      "rank": 97993,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81X0sOUhbfL.jpg",
+      "url": "https://www.amazon.com/dp/B06Y3XMQTK",
+      "keepa": "https://keepa.com/#!product/1-B06Y3XMQTK",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2026-12-02T02:08:16.092Z",
+      "dealScore": 46,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 7,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 8
+      },
+      "normalizedScore": 41,
+      "normalizedScoreBreakdown": {
+        "discount": 0,
+        "brand": 12,
+        "demand": 4,
+        "reviews": 8,
+        "rating": 9,
+        "priceTier": 8
       }
     },
     {

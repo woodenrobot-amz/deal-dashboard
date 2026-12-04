@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-02T11:05:24.004Z",
+  "generatedAt": "2026-12-04T00:03:35.325Z",
   "source": "keepa-enrichment",
-  "lastEnrichmentStream": "woodworking_test",
-  "dealCount": 170,
+  "lastEnrichmentStream": "power_tools_main",
+  "dealCount": 183,
   "deals": [
     {
       "asin": "B07VZPC78Q",
@@ -81,6 +81,85 @@
         "reviews": 15,
         "rating": 10,
         "priceTier": 6
+      }
+    },
+    {
+      "asin": "B00ET5VMTU",
+      "parentAsin": "B07DPVDD3F",
+      "familyKey": "B07DPVDD3F",
+      "variationCount": 1,
+      "productAgeDays": 4796,
+      "title": "dewalt 20v max xr drill driver, battery and charger (dcd771c2)",
+      "brand": "dewalt",
+      "brandTier": "top",
+      "category": "power_tools_main",
+      "keepaCategoryIds": [
+        "9022404011",
+        "228013",
+        "328182011",
+        "551236",
+        "552794"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551236",
+          "name": "power tools"
+        },
+        {
+          "id": "552794",
+          "name": "drills"
+        },
+        {
+          "id": "9022404011",
+          "name": "drill drivers"
+        }
+      ],
+      "sourceStream": "power_tools_main",
+      "sources": [
+        "keepa"
+      ],
+      "price": 99,
+      "avg30": 120.37,
+      "avg90": 118.51,
+      "low365": 89.1,
+      "rating": 4.8,
+      "reviewCount": 50079,
+      "rank": 2943,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81dmm7FomNL.jpg",
+      "url": "https://www.amazon.com/dp/B00ET5VMTU",
+      "keepa": "https://keepa.com/#!product/1-B00ET5VMTU",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": true,
+      "updatedAt": "2026-12-04T00:03:35.323Z",
+      "dealScore": 116,
+      "scoreBreakdown": {
+        "rating": 24,
+        "discount": 24,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 81,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 20,
+        "demand": 18,
+        "reviews": 15,
+        "rating": 10,
+        "priceTier": 4
       }
     },
     {
@@ -163,6 +242,80 @@
         "demand": 12,
         "reviews": 11,
         "rating": 9,
+        "priceTier": 4
+      }
+    },
+    {
+      "asin": "B07BYHM9NK",
+      "parentAsin": "",
+      "familyKey": "B07BYHM9NK",
+      "variationCount": 0,
+      "productAgeDays": 3159,
+      "title": "dewalt 4 gal. 5.0 hp poly wet/dry vacuum with hose and accessories dxv04t",
+      "brand": "dewalt",
+      "brandTier": "top",
+      "category": "power_tools_main",
+      "keepaCategoryIds": [
+        "553022",
+        "228013",
+        "328182011",
+        "551236"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551236",
+          "name": "power tools"
+        },
+        {
+          "id": "553022",
+          "name": "wet-dry shop vacuums"
+        }
+      ],
+      "sourceStream": "power_tools_main",
+      "sources": [
+        "keepa"
+      ],
+      "price": 79.99,
+      "avg30": 94.42,
+      "avg90": 96.86,
+      "low365": 65,
+      "rating": 4.6,
+      "reviewCount": 3574,
+      "rank": 6090,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71Wq6HjUcDL.jpg",
+      "url": "https://www.amazon.com/dp/B07BYHM9NK",
+      "keepa": "https://keepa.com/#!product/1-B07BYHM9NK",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2026-12-04T00:03:35.323Z",
+      "dealScore": 87,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 26,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 77,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 20,
+        "demand": 16,
+        "reviews": 15,
+        "rating": 8,
         "priceTier": 4
       }
     },
@@ -868,6 +1021,85 @@
       }
     },
     {
+      "asin": "B07HMFXHH5",
+      "parentAsin": "",
+      "familyKey": "B07HMFXHH5",
+      "variationCount": 0,
+      "productAgeDays": 2971,
+      "title": "milwaukee m18 18-volt lithium-ion brushless cordless 1/2 inch compact drill/driver (tool-only) 2801-20",
+      "brand": "milwaukee",
+      "brandTier": "top",
+      "category": "power_tools_main",
+      "keepaCategoryIds": [
+        "9022404011",
+        "228013",
+        "328182011",
+        "551236",
+        "552794"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551236",
+          "name": "power tools"
+        },
+        {
+          "id": "552794",
+          "name": "drills"
+        },
+        {
+          "id": "9022404011",
+          "name": "drill drivers"
+        }
+      ],
+      "sourceStream": "power_tools_main",
+      "sources": [
+        "keepa"
+      ],
+      "price": 109,
+      "avg30": 123.35,
+      "avg90": 130.39,
+      "low365": 109,
+      "rating": 4.7,
+      "reviewCount": 1480,
+      "rank": 37535,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81stMGxAP7L.jpg",
+      "url": "https://www.amazon.com/dp/B07HMFXHH5",
+      "keepa": "https://keepa.com/#!product/1-B07HMFXHH5",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2026-12-04T00:03:35.324Z",
+      "dealScore": 85,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 24,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 70,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 20,
+        "demand": 8,
+        "reviews": 13,
+        "rating": 9,
+        "priceTier": 6
+      }
+    },
+    {
       "asin": "B01HREBZ3M",
       "parentAsin": "B0GQT1KYTB",
       "familyKey": "B0GQT1KYTB",
@@ -1092,6 +1324,85 @@
         "reviews": 13,
         "rating": 8,
         "priceTier": 10
+      }
+    },
+    {
+      "asin": "B00N5FLVM8",
+      "parentAsin": "B07LGHQBWT",
+      "familyKey": "B07LGHQBWT",
+      "variationCount": 1,
+      "productAgeDays": 4312,
+      "title": "dewalt reciprocating saw, 12 amp, 2,900 rpm, 4-position blade clamp, variable speed trigger, corded (dwe305)",
+      "brand": "dewalt",
+      "brandTier": "top",
+      "category": "power_tools_main",
+      "keepaCategoryIds": [
+        "552950",
+        "228013",
+        "328182011",
+        "551236",
+        "552894"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551236",
+          "name": "power tools"
+        },
+        {
+          "id": "552894",
+          "name": "saws"
+        },
+        {
+          "id": "552950",
+          "name": "reciprocating saws"
+        }
+      ],
+      "sourceStream": "power_tools_main",
+      "sources": [
+        "keepa"
+      ],
+      "price": 122,
+      "avg30": 127.78,
+      "avg90": 133.58,
+      "low365": 95.02,
+      "rating": 4.8,
+      "reviewCount": 3938,
+      "rank": 22044,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/41fMDYjGEHL.jpg",
+      "url": "https://www.amazon.com/dp/B00N5FLVM8",
+      "keepa": "https://keepa.com/#!product/1-B00N5FLVM8",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2026-12-04T00:03:35.323Z",
+      "dealScore": 75,
+      "scoreBreakdown": {
+        "rating": 24,
+        "discount": 13,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 69,
+      "normalizedScoreBreakdown": {
+        "discount": 6,
+        "brand": 20,
+        "demand": 12,
+        "reviews": 15,
+        "rating": 10,
+        "priceTier": 6
       }
     },
     {
@@ -1403,7 +1714,13 @@
         "reviews": 11,
         "rating": 9,
         "priceTier": 10
-      }
+      },
+      "spcImported": false,
+      "spcCapturedAt": "",
+      "siblingAsins": [
+        "B06XV27M88",
+        "B06XG9965P"
+      ]
     },
     {
       "asin": "B082CKWGXK",
@@ -1477,6 +1794,75 @@
         "reviews": 15,
         "rating": 9,
         "priceTier": 6
+      }
+    },
+    {
+      "asin": "B07NNRW9VG",
+      "parentAsin": "",
+      "familyKey": "B07NNRW9VG",
+      "variationCount": 0,
+      "productAgeDays": 2846,
+      "title": "milwaukee 7 in. aluminum magnetic compact torpedo level 3 vial",
+      "brand": "milwaukee",
+      "brandTier": "top",
+      "category": "power_tools_main",
+      "keepaCategoryIds": [
+        "553256",
+        "228013",
+        "553244"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "553244",
+          "name": "measuring & layout tools"
+        },
+        {
+          "id": "553256",
+          "name": "levels"
+        }
+      ],
+      "sourceStream": "power_tools_main",
+      "sources": [
+        "keepa"
+      ],
+      "price": 23.95,
+      "avg30": 39.92,
+      "avg90": 45.06,
+      "low365": 23.95,
+      "rating": 4.8,
+      "reviewCount": 98,
+      "rank": 34720,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/21kZ2tLoQvL.jpg",
+      "url": "https://www.amazon.com/dp/B07NNRW9VG",
+      "keepa": "https://keepa.com/#!product/1-B07NNRW9VG",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2026-12-04T00:03:35.323Z",
+      "dealScore": 122,
+      "scoreBreakdown": {
+        "rating": 24,
+        "discount": 70,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 66,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 20,
+        "demand": 8,
+        "reviews": 3,
+        "rating": 10,
+        "priceTier": 0
       }
     },
     {
@@ -1637,6 +2023,81 @@
       }
     },
     {
+      "asin": "B0FV2YZ2ZQ",
+      "parentAsin": "",
+      "familyKey": "B0FV2YZ2ZQ",
+      "variationCount": 0,
+      "productAgeDays": 413,
+      "title": "makita advent calendar 2025 filled with 78-piece set of high-quality branded tools",
+      "brand": "makita",
+      "brandTier": "top",
+      "category": "power_tools_main",
+      "keepaCategoryIds": [
+        "552862",
+        "3256921011",
+        "228013",
+        "328182011",
+        "551236"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551236",
+          "name": "power tools"
+        },
+        {
+          "id": "552862",
+          "name": "rotary tools"
+        }
+      ],
+      "sourceStream": "power_tools_main",
+      "sources": [
+        "keepa"
+      ],
+      "price": 99,
+      "avg30": 131.69,
+      "avg90": 161.39,
+      "low365": 99,
+      "rating": 4.6,
+      "reviewCount": 249,
+      "rank": 90751,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/518FQyA9cFL.jpg",
+      "url": "https://www.amazon.com/dp/B0FV2YZ2ZQ",
+      "keepa": "https://keepa.com/#!product/1-B0FV2YZ2ZQ",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2026-12-04T00:03:35.324Z",
+      "dealScore": 103,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 57,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 64,
+      "normalizedScoreBreakdown": {
+        "discount": 22,
+        "brand": 20,
+        "demand": 4,
+        "reviews": 6,
+        "rating": 8,
+        "priceTier": 4
+      }
+    },
+    {
       "asin": "B0DK56ZWD4",
       "parentAsin": "B0DMW3VY6W",
       "familyKey": "B0DMW3VY6W",
@@ -1713,6 +2174,159 @@
         "reviews": 3,
         "rating": 8,
         "priceTier": 2
+      }
+    },
+    {
+      "asin": "B007MMG4YK",
+      "parentAsin": "B0FQHTSMJ6",
+      "familyKey": "B0FQHTSMJ6",
+      "variationCount": 1,
+      "productAgeDays": 4534,
+      "title": "dewalt dt7969-qz bit-set (32 piece)",
+      "brand": "dewalt",
+      "brandTier": "top",
+      "category": "power_tools_main",
+      "keepaCategoryIds": [
+        "2445469011",
+        "552262",
+        "228013",
+        "328182011",
+        "21481432011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "552262",
+          "name": "power tool parts & accessories"
+        },
+        {
+          "id": "21481432011",
+          "name": "screwdriver accessories"
+        },
+        {
+          "id": "2445469011",
+          "name": "screwdriver bit sets"
+        }
+      ],
+      "sourceStream": "power_tools_main",
+      "sources": [
+        "keepa"
+      ],
+      "price": 24,
+      "avg30": 26.29,
+      "avg90": 28.15,
+      "low365": 15.99,
+      "rating": 4.8,
+      "reviewCount": 18115,
+      "rank": 47643,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71q+l6bToOS.jpg",
+      "url": "https://www.amazon.com/dp/B007MMG4YK",
+      "keepa": "https://keepa.com/#!product/1-B007MMG4YK",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2026-12-04T00:03:35.324Z",
+      "dealScore": 84,
+      "scoreBreakdown": {
+        "rating": 24,
+        "discount": 22,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 63,
+      "normalizedScoreBreakdown": {
+        "discount": 10,
+        "brand": 20,
+        "demand": 8,
+        "reviews": 15,
+        "rating": 10,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B008DRMRU8",
+      "parentAsin": "B01IESTHU8",
+      "familyKey": "B01IESTHU8",
+      "variationCount": 2,
+      "productAgeDays": 4569,
+      "title": "dewalt 500lb rated fg stepladder 6' dxl3810-06",
+      "brand": "dewalt",
+      "brandTier": "top",
+      "category": "power_tools_main",
+      "keepaCategoryIds": [
+        "553478",
+        "228013",
+        "551240",
+        "553470"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "551240",
+          "name": "building supplies"
+        },
+        {
+          "id": "553470",
+          "name": "ladders"
+        },
+        {
+          "id": "553478",
+          "name": "step ladders"
+        }
+      ],
+      "sourceStream": "power_tools_main",
+      "sources": [
+        "keepa"
+      ],
+      "price": 209.02,
+      "avg30": 229.54,
+      "avg90": 246.18,
+      "low365": 190.39,
+      "rating": 4.7,
+      "reviewCount": 269,
+      "rank": 73891,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61ihwYaIEYL.jpg",
+      "url": "https://www.amazon.com/dp/B008DRMRU8",
+      "keepa": "https://keepa.com/#!product/1-B008DRMRU8",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2026-12-04T00:03:35.324Z",
+      "dealScore": 73,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 22,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 63,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 20,
+        "demand": 4,
+        "reviews": 8,
+        "rating": 9,
+        "priceTier": 8
       }
     },
     {
@@ -3232,6 +3846,80 @@
       }
     },
     {
+      "asin": "B07CT53WFM",
+      "parentAsin": "B0792TCSCS",
+      "familyKey": "B0792TCSCS",
+      "variationCount": 4,
+      "productAgeDays": 2683,
+      "title": "dewalt laser level, 3 spot laser, red (dw08302)",
+      "brand": "dewalt",
+      "brandTier": "top",
+      "category": "power_tools_main",
+      "keepaCategoryIds": [
+        "553266",
+        "228013",
+        "553244",
+        "11646386011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "553244",
+          "name": "measuring & layout tools"
+        },
+        {
+          "id": "11646386011",
+          "name": "laser levels & accessories"
+        },
+        {
+          "id": "553266",
+          "name": "line lasers"
+        }
+      ],
+      "sourceStream": "power_tools_main",
+      "sources": [
+        "keepa"
+      ],
+      "price": 122,
+      "avg30": 129.78,
+      "avg90": 135.33,
+      "low365": 122,
+      "rating": 4.4,
+      "reviewCount": 138,
+      "rank": 8019,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/51x8fBwyVRL.jpg",
+      "url": "https://www.amazon.com/dp/B07CT53WFM",
+      "keepa": "https://keepa.com/#!product/1-B07CT53WFM",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2026-12-04T00:03:35.323Z",
+      "dealScore": 64,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 14,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 59,
+      "normalizedScoreBreakdown": {
+        "discount": 6,
+        "brand": 20,
+        "demand": 16,
+        "reviews": 6,
+        "rating": 5,
+        "priceTier": 6
+      }
+    },
+    {
       "asin": "B0FBGXX8B1",
       "parentAsin": "",
       "familyKey": "B0FBGXX8B1",
@@ -3302,6 +3990,80 @@
         "demand": 4,
         "reviews": 0,
         "rating": 10,
+        "priceTier": 4
+      }
+    },
+    {
+      "asin": "B084SX4S86",
+      "parentAsin": "",
+      "familyKey": "B084SX4S86",
+      "variationCount": 0,
+      "productAgeDays": 2450,
+      "title": "dewalt dcs354br atomic 20v max brushless lithium-ion cordless oscillating multi-tool (tool only) (renewed)",
+      "brand": "dewalt",
+      "brandTier": "top",
+      "category": "power_tools_main",
+      "keepaCategoryIds": [
+        "2445476011",
+        "228013",
+        "328182011",
+        "551236"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551236",
+          "name": "power tools"
+        },
+        {
+          "id": "2445476011",
+          "name": "oscillating tools"
+        }
+      ],
+      "sourceStream": "power_tools_main",
+      "sources": [
+        "keepa"
+      ],
+      "price": 79.95,
+      "avg30": 97.81,
+      "avg90": 103.06,
+      "low365": 79.95,
+      "rating": 4.7,
+      "reviewCount": 98,
+      "rank": 65542,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/618w6uMXbgL.jpg",
+      "url": "https://www.amazon.com/dp/B084SX4S86",
+      "keepa": "https://keepa.com/#!product/1-B084SX4S86",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2026-12-04T00:03:35.324Z",
+      "dealScore": 84,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 33,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 58,
+      "normalizedScoreBreakdown": {
+        "discount": 18,
+        "brand": 20,
+        "demand": 4,
+        "reviews": 3,
+        "rating": 9,
         "priceTier": 4
       }
     },
@@ -5834,6 +6596,81 @@
       }
     },
     {
+      "asin": "B0BCWT8RK7",
+      "parentAsin": "",
+      "familyKey": "B0BCWT8RK7",
+      "variationCount": 0,
+      "productAgeDays": 1550,
+      "title": "milwaukee m12 mounting fan - bare tool only, no charger, no battery, red, medium",
+      "brand": "milwaukee",
+      "brandTier": "top",
+      "category": "power_tools_main",
+      "keepaCategoryIds": [
+        "5446824011",
+        "3755001",
+        "228013",
+        "551240",
+        "495346"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "551240",
+          "name": "building supplies"
+        },
+        {
+          "id": "495346",
+          "name": "hvac"
+        },
+        {
+          "id": "5446824011",
+          "name": "ventilation fans"
+        }
+      ],
+      "sourceStream": "power_tools_main",
+      "sources": [
+        "keepa"
+      ],
+      "price": 89.9,
+      "avg30": 97.74,
+      "avg90": 100.26,
+      "low365": 85.85,
+      "rating": 4.7,
+      "reviewCount": 86,
+      "rank": 74134,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61wYNEiaPCL.jpg",
+      "url": "https://www.amazon.com/dp/B0BCWT8RK7",
+      "keepa": "https://keepa.com/#!product/1-B0BCWT8RK7",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2026-12-04T00:03:35.324Z",
+      "dealScore": 66,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 15,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 50,
+      "normalizedScoreBreakdown": {
+        "discount": 10,
+        "brand": 20,
+        "demand": 4,
+        "reviews": 3,
+        "rating": 9,
+        "priceTier": 4
+      }
+    },
+    {
       "asin": "B0DNMH5FW7",
       "parentAsin": "",
       "familyKey": "B0DNMH5FW7",
@@ -7971,7 +8808,13 @@
         "reviews": 0,
         "rating": 5,
         "priceTier": 4
-      }
+      },
+      "spcImported": false,
+      "spcCapturedAt": "",
+      "siblingAsins": [
+        "B0DNFDCQMS",
+        "B0FBQBP7X6"
+      ]
     },
     {
       "asin": "B0FQ8G8JH7",
@@ -8049,6 +8892,85 @@
         "demand": 4,
         "reviews": 0,
         "rating": 5,
+        "priceTier": 4
+      }
+    },
+    {
+      "asin": "B0FST7S4WR",
+      "parentAsin": "",
+      "familyKey": "B0FST7S4WR",
+      "variationCount": 0,
+      "productAgeDays": 415,
+      "title": "metabo hpt 4-pack 18 volt 2.0ah lithium ion batteries, bsl1820m, 382310m",
+      "brand": "metabo hpt",
+      "brandTier": "mid",
+      "category": "power_tools_main",
+      "keepaCategoryIds": [
+        "552354",
+        "228013",
+        "328182011",
+        "552262",
+        "8106312011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "552262",
+          "name": "power tool parts & accessories"
+        },
+        {
+          "id": "8106312011",
+          "name": "battery packs & chargers"
+        },
+        {
+          "id": "552354",
+          "name": "battery packs"
+        }
+      ],
+      "sourceStream": "power_tools_main",
+      "sources": [
+        "keepa"
+      ],
+      "price": 99,
+      "avg30": 118.72,
+      "avg90": 117.92,
+      "low365": 99,
+      "rating": 4.7,
+      "reviewCount": 18,
+      "rank": 79072,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81dKPRcfqjL.jpg",
+      "url": "https://www.amazon.com/dp/B0FST7S4WR",
+      "keepa": "https://keepa.com/#!product/1-B0FST7S4WR",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2026-12-04T00:03:35.324Z",
+      "dealScore": 58,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 24,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 8
+      },
+      "normalizedScore": 43,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 12,
+        "demand": 4,
+        "reviews": 0,
+        "rating": 9,
         "priceTier": 4
       }
     },
@@ -10462,7 +11384,7 @@
       "isHot": false,
       "isNameBrand": true,
       "updatedAt": "2026-12-02T10:49:57.770Z",
-      "dealScore": 28,
+      "dealScore": 42,
       "scoreBreakdown": {
         "rating": 0,
         "discount": 17,
@@ -10481,7 +11403,13 @@
         "reviews": 0,
         "rating": 0,
         "priceTier": 10
-      }
+      },
+      "spcImported": false,
+      "spcCapturedAt": "",
+      "siblingAsins": [
+        "B0H9NT35NF",
+        "B0G82SSPF2"
+      ]
     },
     {
       "asin": "B0H2YW8WKL",
@@ -10806,6 +11734,85 @@
         "reviews": 6,
         "rating": 9,
         "priceTier": 2
+      }
+    },
+    {
+      "asin": "B0BR8LCVC8",
+      "parentAsin": "B0HTJWQJ95",
+      "familyKey": "B0HTJWQJ95",
+      "variationCount": 3,
+      "productAgeDays": 1413,
+      "title": "wen cordless 6.5-inch track saw, brushless with variable speed, two 20v max 4.0 ah batteries, and charger (20691)",
+      "brand": "wen",
+      "brandTier": "off",
+      "category": "power_tools_main",
+      "keepaCategoryIds": [
+        "552922",
+        "228013",
+        "328182011",
+        "551236",
+        "552894"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551236",
+          "name": "power tools"
+        },
+        {
+          "id": "552894",
+          "name": "saws"
+        },
+        {
+          "id": "552922",
+          "name": "circular saws"
+        }
+      ],
+      "sourceStream": "power_tools_main",
+      "sources": [
+        "keepa"
+      ],
+      "price": 176.68,
+      "avg30": 198.9,
+      "avg90": 207.31,
+      "low365": 176.68,
+      "rating": 4.4,
+      "reviewCount": 101,
+      "rank": 39254,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71XDRnC5DWL.jpg",
+      "url": "https://www.amazon.com/dp/B0BR8LCVC8",
+      "keepa": "https://keepa.com/#!product/1-B0BR8LCVC8",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-04T00:03:35.324Z",
+      "dealScore": 52,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 22,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 35,
+      "normalizedScoreBreakdown": {
+        "discount": 10,
+        "brand": 0,
+        "demand": 8,
+        "reviews": 6,
+        "rating": 5,
+        "priceTier": 6
       }
     },
     {
@@ -11356,7 +12363,13 @@
         "reviews": 0,
         "rating": 0,
         "priceTier": 10
-      }
+      },
+      "spcImported": false,
+      "spcCapturedAt": "",
+      "siblingAsins": [
+        "B0H99S9JF9",
+        "B0H96FH7FW"
+      ]
     },
     {
       "asin": "B000P4OMM8",
@@ -11754,7 +12767,13 @@
         "reviews": 0,
         "rating": 0,
         "priceTier": 0
-      }
+      },
+      "spcImported": false,
+      "spcCapturedAt": "",
+      "siblingAsins": [
+        "B0C69WPXH7",
+        "B0C69SZB7S"
+      ]
     },
     {
       "asin": "B0CY2Q2X2Y",

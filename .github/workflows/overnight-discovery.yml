@@ -1,0 +1,90 @@
+name: Overnight discovery
+on:
+  schedule:
+    # UTC alternatives for Eastern standard/daylight time.
+    - cron: '0 5,6 * * *'
+    - cron: '30 7,8,9,10 * * *'
+  workflow_dispatch:
+    inputs:
+      task:
+        description: Task to run
+        required: true
+        type: choice
+        options:
+          - scrub-all.yml
+          - big-run.yml
+          - dad-general.yml
+          - dad-outdoors.yml
+permissions:
+  actions: write
+  contents: read
+jobs:
+  select:
+    runs-on: ubuntu-latest
+    outputs:
+      task: ${{ steps.select.outputs.task }}
+    steps:
+      - id: select
+        env:
+          CRON: ${{ github.event.schedule }}
+          MANUAL: ${{ inputs.task }}
+        run: |
+          python3 - <<'PY'
+          import os
+          from datetime import datetime, timezone
+          from zoneinfo import ZoneInfo
+          task = os.environ.get("MANUAL", "")
+          if not task:
+              minute, hours, *_ = os.environ["CRON"].split()
+              now = datetime.now(timezone.utc)
+              # Match the intended UTC slot, allowing delayed starts.
+              from datetime import timedelta
+              slots = [now.replace(hour=int(h), minute=int(minute), second=0, microsecond=0) for h in hours.split(",")]
+              slots = [s if s <= now else s - timedelta(days=1) for s in slots]
+              slot = max(slots)
+              if now - slot < timedelta(minutes=60):
+                  local = slot.astimezone(ZoneInfo("America/New_York"))
+                  task = {"01:00":"scrub-all.yml","03:30":"big-run.yml","04:30":"dad-general.yml","05:30":"dad-outdoors.yml"}.get(local.strftime("%H:%M"), "")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              print("task=" + task, file=f)
+          PY
+  dispatch:
+    needs: select
+    if: needs.select.outputs.task != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    concurrency:
+      group: scheduled-discovery-pipeline
+      cancel-in-progress: false
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GH_REPO: ${{ github.repository }}
+      TASK: ${{ needs.select.outputs.task }}
+      REF: ${{ github.ref_name }}
+    steps:
+      - name: Dispatch and monitor existing workflow
+        run: |
+          set -euo pipefail
+          # Avoid starting a scheduled cycle while a manually started parent is active.
+          for attempt in $(seq 1 120); do
+            busy=0
+            for workflow in scrub-all.yml big-run.yml dad-general.yml dad-outdoors.yml; do
+              count=$(gh run list --workflow "$workflow" --branch "$REF" --limit 30 --json status --jq '[.[] | select(.status != "completed")] | length')
+              busy=$((busy + count))
+            done
+            if (( busy == 0 )); then break; fi
+            if (( attempt == 120 )); then echo "Existing pipeline did not finish"; exit 1; fi
+            sleep 30
+          done
+          before=$(gh run list --workflow "$TASK" --branch "$REF" --limit 50 --json databaseId --jq '.[].databaseId')
+          gh workflow run "$TASK" --ref "$REF"
+          run_id=""
+          for attempt in $(seq 1 30); do
+            sleep 5
+            after=$(gh run list --workflow "$TASK" --branch "$REF" --event workflow_dispatch --limit 50 --json databaseId --jq '.[].databaseId')
+            run_id=$(comm -13 <(printf '%s\n' "$before" | sort -u) <(printf '%s\n' "$after" | sort -u) | head -n 1)
+            if [[ -n "$run_id" ]]; then break; fi
+          done
+          [[ -n "$run_id" ]] || { echo "Could not identify dispatched run"; exit 1; }
+          echo "Dispatched $TASK: $run_id" >> "$GITHUB_STEP_SUMMARY"
+          gh run watch "$run_id" --exit-status

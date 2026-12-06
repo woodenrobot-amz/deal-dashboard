@@ -1,0 +1,13 @@
+name: Overnight discovery CI
+on:
+  pull_request:
+  push:
+    branches: [automation/overnight-discovery]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/test_overnight_discovery.py

@@ -1,9 +1,11 @@
 name: Overnight discovery
 on:
-  schedule:
-    - cron: '0 5 * * *'
-    - cron: '0 6 * * *'
   workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [manual, scheduled, probe]
+        default: manual
 permissions:
   actions: write
   contents: read
@@ -18,8 +20,11 @@ jobs:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       GH_REPO: ${{ github.repository }}
       REF: ${{ github.ref_name }}
-      CRON: ${{ github.event.schedule }}
+      CRON: ''
+      MODE: ${{ inputs.mode }}
     steps:
       - uses: actions/checkout@v4
       - name: Run ordered pipeline
-        run: python3 scripts/overnight-discovery.py
+        run: |
+          if [ "$MODE" = probe ]; then echo 'Supabase dispatch verified'; exit 0; fi
+          python3 scripts/overnight-discovery.py

@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-06T12:06:35.045Z",
+  "generatedAt": "2026-12-06T12:07:18.273Z",
   "source": "keepa-enrichment",
-  "lastEnrichmentStream": "dudes_power",
-  "dealCount": 99,
+  "lastEnrichmentStream": "woodworking_test",
+  "dealCount": 137,
   "deals": [
     {
       "asin": "B00ET5VMTU",
@@ -1154,6 +1154,86 @@
       }
     },
     {
+      "asin": "B078W4PNJ4",
+      "parentAsin": "B08JDD76CW",
+      "familyKey": "B08JDD76CW",
+      "variationCount": 46,
+      "productAgeDays": 743,
+      "title": "bosch professional 2608577250 10-piece pointteq hss twist bit (for metal, 8.2 x 75 x 117 mm, drill driver accessories), 8,2 x 75 x 117 mm",
+      "brand": "bosch",
+      "brandTier": "top",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "552388",
+        "8906593011",
+        "228013",
+        "328182011",
+        "552262",
+        "552796"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "552262",
+          "name": "power tool parts & accessories"
+        },
+        {
+          "id": "552796",
+          "name": "power drill parts & accessories"
+        },
+        {
+          "id": "552388",
+          "name": "drill bits"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 31.71,
+      "avg30": 39.75,
+      "avg90": 44.55,
+      "low365": 31.71,
+      "rating": 4.7,
+      "reviewCount": 1426,
+      "rank": 347984,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71KhXnjKbAL.jpg",
+      "url": "https://www.amazon.com/dp/B078W4PNJ4",
+      "keepa": "https://keepa.com/#!product/1-B078W4PNJ4",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2026-12-06T12:07:18.273Z",
+      "dealScore": 112,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 43,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 8,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 62,
+      "normalizedScoreBreakdown": {
+        "discount": 20,
+        "brand": 20,
+        "demand": 0,
+        "reviews": 13,
+        "rating": 9,
+        "priceTier": 0
+      }
+    },
+    {
       "asin": "B07FDL1TW5",
       "parentAsin": "B0BGM4VFTJ",
       "familyKey": "B0BGM4VFTJ",
@@ -1229,6 +1309,89 @@
         "demand": 18,
         "reviews": 15,
         "rating": 7,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B014LWP8EA",
+      "parentAsin": "B0D4QZ6KM6",
+      "familyKey": "B0D4QZ6KM6",
+      "variationCount": 1,
+      "productAgeDays": 3151,
+      "title": "bosch 2607010903 jigsaw blade-set \"tough box\" with single lug shank 30 pcs",
+      "brand": "bosch",
+      "brandTier": "top",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "552936",
+        "228013",
+        "328182011",
+        "552262",
+        "8106311011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "552262",
+          "name": "power tool parts & accessories"
+        },
+        {
+          "id": "8106311011",
+          "name": "saw blades, parts & accessories"
+        },
+        {
+          "id": "13708781",
+          "name": "accessories"
+        },
+        {
+          "id": "552936",
+          "name": "jig saw accessories"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 31.77,
+      "avg30": 39.06,
+      "avg90": 41.4,
+      "low365": 31.77,
+      "rating": 4.7,
+      "reviewCount": 10399,
+      "rank": 245397,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81D1w+QuF2L.jpg",
+      "url": "https://www.amazon.com/dp/B014LWP8EA",
+      "keepa": "https://keepa.com/#!product/1-B014LWP8EA",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2026-12-06T12:07:18.273Z",
+      "dealScore": 95,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 34,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 62,
+      "normalizedScoreBreakdown": {
+        "discount": 18,
+        "brand": 20,
+        "demand": 0,
+        "reviews": 15,
+        "rating": 9,
         "priceTier": 0
       }
     },
@@ -1378,6 +1541,80 @@
         "reviews": 8,
         "rating": 7,
         "priceTier": 0
+      }
+    },
+    {
+      "asin": "B07QXWG93C",
+      "parentAsin": "B0CP79SRJT",
+      "familyKey": "B0CP79SRJT",
+      "variationCount": 1,
+      "productAgeDays": 2769,
+      "title": "craftsman cmxevbe17250 2.5 gallon 2.5 peak hp wet dry shop vacuum",
+      "brand": "craftsman",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "553022",
+        "228013",
+        "328182011",
+        "551236"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551236",
+          "name": "power tools"
+        },
+        {
+          "id": "553022",
+          "name": "wet-dry shop vacuums"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 37.99,
+      "avg30": 45.7,
+      "avg90": 49.71,
+      "low365": 37.99,
+      "rating": 4.4,
+      "reviewCount": 10403,
+      "rank": 368,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61jRJ8xWZpL.jpg",
+      "url": "https://www.amazon.com/dp/B07QXWG93C",
+      "keepa": "https://keepa.com/#!product/1-B07QXWG93C",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.271Z",
+      "dealScore": 105,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 35,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 60,
+      "normalizedScoreBreakdown": {
+        "discount": 18,
+        "brand": 0,
+        "demand": 20,
+        "reviews": 15,
+        "rating": 5,
+        "priceTier": 2
       }
     },
     {
@@ -2211,6 +2448,85 @@
       }
     },
     {
+      "asin": "B00LBHVG6I",
+      "parentAsin": "",
+      "familyKey": "B00LBHVG6I",
+      "variationCount": 0,
+      "productAgeDays": 4027,
+      "title": "milwaukee 2729-21 m18 fuel deep cut band saw 1 bat kit",
+      "brand": "milwaukee",
+      "brandTier": "top",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "552910",
+        "228013",
+        "328182011",
+        "551236",
+        "552894"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551236",
+          "name": "power tools"
+        },
+        {
+          "id": "552894",
+          "name": "saws"
+        },
+        {
+          "id": "552910",
+          "name": "band saws"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 499,
+      "avg30": 579.06,
+      "avg90": 584.62,
+      "low365": 499,
+      "rating": 4.7,
+      "reviewCount": 171,
+      "rank": 304069,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/51E2Ys1qhPL.jpg",
+      "url": "https://www.amazon.com/dp/B00LBHVG6I",
+      "keepa": "https://keepa.com/#!product/1-B00LBHVG6I",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2026-12-06T12:07:18.273Z",
+      "dealScore": 72,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 21,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 55,
+      "normalizedScoreBreakdown": {
+        "discount": 10,
+        "brand": 20,
+        "demand": 0,
+        "reviews": 6,
+        "rating": 9,
+        "priceTier": 10
+      }
+    },
+    {
       "asin": "B0D6V3KDW1",
       "parentAsin": "",
       "familyKey": "B0D6V3KDW1",
@@ -2373,6 +2689,80 @@
         "demand": 0,
         "reviews": 11,
         "rating": 8,
+        "priceTier": 8
+      }
+    },
+    {
+      "asin": "B0GF34X7FH",
+      "parentAsin": "B0H4V9PL7G",
+      "familyKey": "B0H4V9PL7G",
+      "variationCount": 8,
+      "productAgeDays": 238,
+      "title": "48\" adjustable workbench for double person with rubberwood upper shelf, spacious work surface for home office study, heavy duty shared table for 2 people",
+      "brand": "kqoya",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "553602",
+        "228013",
+        "551240",
+        "553516"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "551240",
+          "name": "building supplies"
+        },
+        {
+          "id": "553516",
+          "name": "material handling"
+        },
+        {
+          "id": "553602",
+          "name": "workbenches"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 229.99,
+      "avg30": 260.43,
+      "avg90": 319.82,
+      "low365": 229.99,
+      "rating": 4.5,
+      "reviewCount": 170,
+      "rank": 22797,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71L+NqiXPaL.jpg",
+      "url": "https://www.amazon.com/dp/B0GF34X7FH",
+      "keepa": "https://keepa.com/#!product/1-B0GF34X7FH",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.272Z",
+      "dealScore": 67,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 42,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 3,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 53,
+      "normalizedScoreBreakdown": {
+        "discount": 20,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 6,
+        "rating": 7,
         "priceTier": 8
       }
     },
@@ -2844,6 +3234,89 @@
       }
     },
     {
+      "asin": "B009AGFLD6",
+      "parentAsin": "B015Z8J9F8",
+      "familyKey": "B015Z8J9F8",
+      "variationCount": 4,
+      "productAgeDays": 4786,
+      "title": "yost vises 455 combination vise | 5.5 inch jaw width heavy-duty utility pipe and bench vise |secure grip with swivel base| made with cast iron and steel u channel bar | blue",
+      "brand": "yost tools",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "5739459011",
+        "228013",
+        "328182011",
+        "551238",
+        "979147011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551238",
+          "name": "hand tools"
+        },
+        {
+          "id": "979147011",
+          "name": "workholding devices"
+        },
+        {
+          "id": "19502224011",
+          "name": "vises"
+        },
+        {
+          "id": "5739459011",
+          "name": "bench vises"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 57.99,
+      "avg30": 71.43,
+      "avg90": 79.35,
+      "low365": 57.99,
+      "rating": 4.7,
+      "reviewCount": 1534,
+      "rank": 53747,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61tSjLtdKDL.jpg",
+      "url": "https://www.amazon.com/dp/B009AGFLD6",
+      "keepa": "https://keepa.com/#!product/1-B009AGFLD6",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.272Z",
+      "dealScore": 81,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 40,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 50,
+      "normalizedScoreBreakdown": {
+        "discount": 20,
+        "brand": 0,
+        "demand": 4,
+        "reviews": 13,
+        "rating": 9,
+        "priceTier": 4
+      }
+    },
+    {
       "asin": "B0CJBCTJKJ",
       "parentAsin": "",
       "familyKey": "B0CJBCTJKJ",
@@ -3007,6 +3480,80 @@
         "reviews": 13,
         "rating": 3,
         "priceTier": 2
+      }
+    },
+    {
+      "asin": "B0DSKDFQXD",
+      "parentAsin": "B0GX5BHKND",
+      "familyKey": "B0GX5BHKND",
+      "variationCount": 3,
+      "productAgeDays": 691,
+      "title": "avid power oscillating tool, 3.5-amp oscillating multi tool with 4.5° oscillation angle, 6 variable speeds and 13pcs saw accessories, auxiliary handle - blue",
+      "brand": "avid power",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "2445476011",
+        "228013",
+        "328182011",
+        "551236"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551236",
+          "name": "power tools"
+        },
+        {
+          "id": "2445476011",
+          "name": "oscillating tools"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 53.99,
+      "avg30": 64.11,
+      "avg90": 68.03,
+      "low365": 50.98,
+      "rating": 4.4,
+      "reviewCount": 4022,
+      "rank": 36796,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71J6x-QhFzL.jpg",
+      "url": "https://www.amazon.com/dp/B0DSKDFQXD",
+      "keepa": "https://keepa.com/#!product/1-B0DSKDFQXD",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.272Z",
+      "dealScore": 65,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 30,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 50,
+      "normalizedScoreBreakdown": {
+        "discount": 18,
+        "brand": 0,
+        "demand": 8,
+        "reviews": 15,
+        "rating": 5,
+        "priceTier": 4
       }
     },
     {
@@ -3259,6 +3806,89 @@
       }
     },
     {
+      "asin": "B08M94RSZG",
+      "parentAsin": "B0GYSJYLFD",
+      "familyKey": "B0GYSJYLFD",
+      "variationCount": 5,
+      "productAgeDays": 2067,
+      "title": "jorgensen 48-inch bar clamps, 90°cabinet master parallel jaw bar clamp set, 2-pack",
+      "brand": "jorgensen",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "3207128011",
+        "228013",
+        "328182011",
+        "551238",
+        "979147011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551238",
+          "name": "hand tools"
+        },
+        {
+          "id": "979147011",
+          "name": "workholding devices"
+        },
+        {
+          "id": "553150",
+          "name": "clamps"
+        },
+        {
+          "id": "3207128011",
+          "name": "bar clamps"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 90.99,
+      "avg30": 104.79,
+      "avg90": 108.7,
+      "low365": 90.99,
+      "rating": 4.8,
+      "reviewCount": 1392,
+      "rank": 25523,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/51Vr9QPKM8L.jpg",
+      "url": "https://www.amazon.com/dp/B08M94RSZG",
+      "keepa": "https://keepa.com/#!product/1-B08M94RSZG",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.272Z",
+      "dealScore": 66,
+      "scoreBreakdown": {
+        "rating": 24,
+        "discount": 24,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 49,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 0,
+        "demand": 8,
+        "reviews": 13,
+        "rating": 10,
+        "priceTier": 4
+      }
+    },
+    {
       "asin": "B07FHLGWZY",
       "parentAsin": "B0DG2G1637",
       "familyKey": "B0DG2G1637",
@@ -3329,6 +3959,168 @@
         "demand": 4,
         "reviews": 6,
         "rating": 7,
+        "priceTier": 6
+      }
+    },
+    {
+      "asin": "B0DXHG2M9H",
+      "parentAsin": "B0DXVVD8JV",
+      "familyKey": "B0DXVVD8JV",
+      "variationCount": 2,
+      "productAgeDays": 651,
+      "title": "yost vises 760-di multi-jaw rotating vise 6 inch jaw width | 2 in 1 multipurpose bench and pipe vise | secure grip with swivel base | made with a combination of ductile iron & hardened steel",
+      "brand": "yost tools",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "5739459011",
+        "228013",
+        "328182011",
+        "551238",
+        "979147011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551238",
+          "name": "hand tools"
+        },
+        {
+          "id": "979147011",
+          "name": "workholding devices"
+        },
+        {
+          "id": "19502224011",
+          "name": "vises"
+        },
+        {
+          "id": "5739459011",
+          "name": "bench vises"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 170.99,
+      "avg30": 261.87,
+      "avg90": 272.84,
+      "low365": 170.99,
+      "rating": 4.7,
+      "reviewCount": 911,
+      "rank": 109961,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/91OiuYnPGvL.jpg",
+      "url": "https://www.amazon.com/dp/B0DXHG2M9H",
+      "keepa": "https://keepa.com/#!product/1-B0DXHG2M9H",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.273Z",
+      "dealScore": 86,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 55,
+        "rank": 0,
+        "reviews": 5,
+        "variationFamily": 0,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 48,
+      "normalizedScoreBreakdown": {
+        "discount": 22,
+        "brand": 0,
+        "demand": 0,
+        "reviews": 11,
+        "rating": 9,
+        "priceTier": 6
+      }
+    },
+    {
+      "asin": "B0GTL2QMKK",
+      "parentAsin": "B0H26LW12X",
+      "familyKey": "B0H26LW12X",
+      "variationCount": 2,
+      "productAgeDays": 225,
+      "title": "hozo neosander premium combo – mini reciprocating detail sander kit with 64 color-coded sanding heads, charging dock & basic sandpaper set, gift idea for 3d printing, model makers & diy enthusiasts",
+      "brand": "hozo",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "552880",
+        "228013",
+        "328182011",
+        "551236",
+        "552876"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551236",
+          "name": "power tools"
+        },
+        {
+          "id": "552876",
+          "name": "sanders"
+        },
+        {
+          "id": "552880",
+          "name": "detail sanders"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 135.99,
+      "avg30": 164.17,
+      "avg90": 166.64,
+      "low365": 135.99,
+      "rating": 4.3,
+      "reviewCount": 155,
+      "rank": 1285,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61zDQ7S4DBL.jpg",
+      "url": "https://www.amazon.com/dp/B0GTL2QMKK",
+      "keepa": "https://keepa.com/#!product/1-B0GTL2QMKK",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.272Z",
+      "dealScore": 78,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 27,
+        "rank": 30,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 47,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 0,
+        "demand": 18,
+        "reviews": 6,
+        "rating": 3,
         "priceTier": 6
       }
     },
@@ -3977,6 +4769,172 @@
       }
     },
     {
+      "asin": "B07FPCCHVC",
+      "parentAsin": "B0F9B51FFF",
+      "familyKey": "B0F9B51FFF",
+      "variationCount": 5,
+      "productAgeDays": 3000,
+      "title": "wilton mechanics pro bench vise, 8\" jaw width, 8-1/2\" jaw opening, 4-1/2\" throat (model 880m), grey",
+      "brand": "wilton",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "5739459011",
+        "228013",
+        "328182011",
+        "551238",
+        "979147011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551238",
+          "name": "hand tools"
+        },
+        {
+          "id": "979147011",
+          "name": "workholding devices"
+        },
+        {
+          "id": "19502224011",
+          "name": "vises"
+        },
+        {
+          "id": "5739459011",
+          "name": "bench vises"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 628.54,
+      "avg30": 732.2,
+      "avg90": 767.23,
+      "low365": 591.26,
+      "rating": 4.7,
+      "reviewCount": 307,
+      "rank": 53769,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/619ifDcliwL.jpg",
+      "url": "https://www.amazon.com/dp/B07FPCCHVC",
+      "keepa": "https://keepa.com/#!product/1-B07FPCCHVC",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.272Z",
+      "dealScore": 58,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 27,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 45,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 0,
+        "demand": 4,
+        "reviews": 8,
+        "rating": 9,
+        "priceTier": 10
+      }
+    },
+    {
+      "asin": "B0CH15KDMX",
+      "parentAsin": "B0HCZQKW7L",
+      "familyKey": "B0HCZQKW7L",
+      "variationCount": 6,
+      "productAgeDays": 1192,
+      "title": "vevor 50\" parallel bar clamp set, 1100 lbs load limit, 2-pack",
+      "brand": "vevor",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "3207128011",
+        "228013",
+        "328182011",
+        "551238",
+        "979147011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551238",
+          "name": "hand tools"
+        },
+        {
+          "id": "979147011",
+          "name": "workholding devices"
+        },
+        {
+          "id": "553150",
+          "name": "clamps"
+        },
+        {
+          "id": "3207128011",
+          "name": "bar clamps"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 61.99,
+      "avg30": 77.25,
+      "avg90": 75.47,
+      "low365": 61.99,
+      "rating": 4.5,
+      "reviewCount": 441,
+      "rank": 11027,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/51rh7SOqwEL.jpg",
+      "url": "https://www.amazon.com/dp/B0CH15KDMX",
+      "keepa": "https://keepa.com/#!product/1-B0CH15KDMX",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.272Z",
+      "dealScore": 56,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 26,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 45,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 8,
+        "rating": 7,
+        "priceTier": 4
+      }
+    },
+    {
       "asin": "B0CV763M1S",
       "parentAsin": "B0H2BDVV2C",
       "familyKey": "B0H2BDVV2C",
@@ -4297,6 +5255,86 @@
       }
     },
     {
+      "asin": "B0BNMYCQWS",
+      "parentAsin": "B0GFPLJVQX",
+      "familyKey": "B0GFPLJVQX",
+      "variationCount": 8,
+      "productAgeDays": 1467,
+      "title": "vevor 2.6-gallon 2.5 peak hp wet dry shop vacuum with blowing function",
+      "brand": "vevor",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "3256984011",
+        "553022",
+        "16310091",
+        "317971011",
+        "16115424011",
+        "3256977011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "16310091",
+          "name": "industrial & scientific"
+        },
+        {
+          "id": "317971011",
+          "name": "janitorial & sanitation supplies"
+        },
+        {
+          "id": "16115424011",
+          "name": "vacuums & floor cleaning machines"
+        },
+        {
+          "id": "3256977011",
+          "name": "vacuums"
+        },
+        {
+          "id": "3256984011",
+          "name": "wet-dry vacuums"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 39.74,
+      "avg30": 44.15,
+      "avg90": 45.77,
+      "low365": 38.9,
+      "rating": 4.3,
+      "reviewCount": 1828,
+      "rank": 6095,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/719sgtg3XrL.jpg",
+      "url": "https://www.amazon.com/dp/B0BNMYCQWS",
+      "keepa": "https://keepa.com/#!product/1-B0BNMYCQWS",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.272Z",
+      "dealScore": 61,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 19,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 3,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 44,
+      "normalizedScoreBreakdown": {
+        "discount": 10,
+        "brand": 0,
+        "demand": 16,
+        "reviews": 13,
+        "rating": 3,
+        "priceTier": 2
+      }
+    },
+    {
       "asin": "B0CYZJ6C21",
       "parentAsin": "B0D2DCQTQT",
       "familyKey": "B0D2DCQTQT",
@@ -4373,6 +5411,80 @@
         "reviews": 6,
         "rating": 0,
         "priceTier": 4
+      }
+    },
+    {
+      "asin": "B07MPJQFX8",
+      "parentAsin": "B0D364JYKW",
+      "familyKey": "B0D364JYKW",
+      "variationCount": 1,
+      "productAgeDays": 2889,
+      "title": "craftsman cmxevbe17925 5 gallon 5.0 peak hp wet dry shop vacuum",
+      "brand": "craftsman",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "553022",
+        "228013",
+        "328182011",
+        "551236"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551236",
+          "name": "power tools"
+        },
+        {
+          "id": "553022",
+          "name": "wet-dry shop vacuums"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 101.99,
+      "avg30": 127.82,
+      "avg90": 128.97,
+      "low365": 101.99,
+      "rating": 4.5,
+      "reviewCount": 465,
+      "rank": 72406,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71D3pzvy9fL.jpg",
+      "url": "https://www.amazon.com/dp/B07MPJQFX8",
+      "keepa": "https://keepa.com/#!product/1-B07MPJQFX8",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.272Z",
+      "dealScore": 61,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 31,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 43,
+      "normalizedScoreBreakdown": {
+        "discount": 18,
+        "brand": 0,
+        "demand": 4,
+        "reviews": 8,
+        "rating": 7,
+        "priceTier": 6
       }
     },
     {
@@ -4534,6 +5646,163 @@
       }
     },
     {
+      "asin": "B0GJCLG4H1",
+      "parentAsin": "B0GTTYQD9X",
+      "familyKey": "B0GTTYQD9X",
+      "variationCount": 2,
+      "productAgeDays": 288,
+      "title": "8pcs corner clamps for woodworking (4x5.5\"& 4x3.14\") with box.",
+      "brand": "syykttd",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "553152",
+        "228013",
+        "328182011",
+        "551238",
+        "979147011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551238",
+          "name": "hand tools"
+        },
+        {
+          "id": "979147011",
+          "name": "workholding devices"
+        },
+        {
+          "id": "553150",
+          "name": "clamps"
+        },
+        {
+          "id": "553152",
+          "name": "angle clamps"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 46.99,
+      "avg30": 57.83,
+      "avg90": 56.9,
+      "low365": 46.99,
+      "rating": 4.6,
+      "reviewCount": 179,
+      "rank": 10354,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81JapzhljKL.jpg",
+      "url": "https://www.amazon.com/dp/B0GJCLG4H1",
+      "keepa": "https://keepa.com/#!product/1-B0GJCLG4H1",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.272Z",
+      "dealScore": 49,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 26,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 42,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 6,
+        "rating": 8,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B0FJ1MN4B5",
+      "parentAsin": "",
+      "familyKey": "B0FJ1MN4B5",
+      "variationCount": 0,
+      "productAgeDays": 500,
+      "title": "cammoo 60\" work bench with storage & pegboard, 2000lbs max load, storage shelf & power strip",
+      "brand": "cammoo",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "553602",
+        "228013",
+        "551240",
+        "553516"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "551240",
+          "name": "building supplies"
+        },
+        {
+          "id": "553516",
+          "name": "material handling"
+        },
+        {
+          "id": "553602",
+          "name": "workbenches"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 249.98,
+      "avg30": 282.61,
+      "avg90": 281.67,
+      "low365": 249.98,
+      "rating": 4.6,
+      "reviewCount": 256,
+      "rank": 28418,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81zoNihsMML.jpg",
+      "url": "https://www.amazon.com/dp/B0FJ1MN4B5",
+      "keepa": "https://keepa.com/#!product/1-B0FJ1MN4B5",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.272Z",
+      "dealScore": 42,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 16,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 42,
+      "normalizedScoreBreakdown": {
+        "discount": 10,
+        "brand": 0,
+        "demand": 8,
+        "reviews": 8,
+        "rating": 8,
+        "priceTier": 8
+      }
+    },
+    {
       "asin": "B01MRC6CJM",
       "parentAsin": "B0B2KJ76F8",
       "familyKey": "B0B2KJ76F8",
@@ -4691,6 +5960,154 @@
         "demand": 8,
         "reviews": 6,
         "rating": 7,
+        "priceTier": 10
+      }
+    },
+    {
+      "asin": "B0HDM3J7JV",
+      "parentAsin": "B0HPNJ989C",
+      "familyKey": "B0HPNJ989C",
+      "variationCount": 5,
+      "productAgeDays": 117,
+      "title": "teeno wood router tool for woodworking, 1.25 hp 6.5 amp with aluminum body",
+      "brand": "teeno",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "552866",
+        "228013",
+        "328182011",
+        "551236"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551236",
+          "name": "power tools"
+        },
+        {
+          "id": "552866",
+          "name": "routers"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 42.9,
+      "avg30": 52.29,
+      "avg90": 49.09,
+      "low365": 42.9,
+      "rating": 4.4,
+      "reviewCount": 483,
+      "rank": 5272,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81tJS33XkXL.jpg",
+      "url": "https://www.amazon.com/dp/B0HDM3J7JV",
+      "keepa": "https://keepa.com/#!product/1-B0HDM3J7JV",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.272Z",
+      "dealScore": 40,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 18,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 41,
+      "normalizedScoreBreakdown": {
+        "discount": 10,
+        "brand": 0,
+        "demand": 16,
+        "reviews": 8,
+        "rating": 5,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B0HG13DS31",
+      "parentAsin": "B0HSJQ4PKW",
+      "familyKey": "B0HSJQ4PKW",
+      "variationCount": 6,
+      "productAgeDays": 107,
+      "title": "roborock f25 series wet dry vacuum cleaner, 20000pa hard floor vacuum mop",
+      "brand": "roborock",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "553022",
+        "228013",
+        "328182011",
+        "551236"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551236",
+          "name": "power tools"
+        },
+        {
+          "id": "553022",
+          "name": "wet-dry shop vacuums"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 349.99,
+      "avg30": 395.57,
+      "avg90": 397.76,
+      "low365": 349.99,
+      "rating": 4.4,
+      "reviewCount": 3682,
+      "rank": 209642,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71LXfLtKY9L.jpg",
+      "url": "https://www.amazon.com/dp/B0HG13DS31",
+      "keepa": "https://keepa.com/#!product/1-B0HG13DS31",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.273Z",
+      "dealScore": 50,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 18,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 40,
+      "normalizedScoreBreakdown": {
+        "discount": 10,
+        "brand": 0,
+        "demand": 0,
+        "reviews": 15,
+        "rating": 5,
         "priceTier": 10
       }
     },
@@ -4865,6 +6282,89 @@
       }
     },
     {
+      "asin": "B07F49ZXPV",
+      "parentAsin": "B0CTKY75XY",
+      "familyKey": "B0CTKY75XY",
+      "variationCount": 4,
+      "productAgeDays": 2959,
+      "title": "bora parallel clamp set, 2 pack - 31 in woodworking clamps 571131t",
+      "brand": "bora",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "3207128011",
+        "228013",
+        "328182011",
+        "551238",
+        "979147011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551238",
+          "name": "hand tools"
+        },
+        {
+          "id": "979147011",
+          "name": "workholding devices"
+        },
+        {
+          "id": "553150",
+          "name": "clamps"
+        },
+        {
+          "id": "3207128011",
+          "name": "bar clamps"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 86.36,
+      "avg30": 101.57,
+      "avg90": 106.88,
+      "low365": 82.42,
+      "rating": 4.6,
+      "reviewCount": 1258,
+      "rank": 248882,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/51zI2DydeBL.jpg",
+      "url": "https://www.amazon.com/dp/B07F49ZXPV",
+      "keepa": "https://keepa.com/#!product/1-B07F49ZXPV",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.273Z",
+      "dealScore": 69,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 28,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 39,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 0,
+        "demand": 0,
+        "reviews": 13,
+        "rating": 8,
+        "priceTier": 4
+      }
+    },
+    {
       "asin": "B0DNFDCQMS",
       "parentAsin": "B0FH6CSWDY",
       "familyKey": "B0FH6CSWDY",
@@ -4936,6 +6436,89 @@
         "reviews": 0,
         "rating": 5,
         "priceTier": 4
+      }
+    },
+    {
+      "asin": "B0C29SPCKR",
+      "parentAsin": "B0C294XN77",
+      "familyKey": "B0C294XN77",
+      "variationCount": 2,
+      "productAgeDays": 1319,
+      "title": "aluminum block rifle smithing vise tooi (upper 15)",
+      "brand": "atg",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "5739459011",
+        "228013",
+        "328182011",
+        "551238",
+        "979147011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551238",
+          "name": "hand tools"
+        },
+        {
+          "id": "979147011",
+          "name": "workholding devices"
+        },
+        {
+          "id": "19502224011",
+          "name": "vises"
+        },
+        {
+          "id": "5739459011",
+          "name": "bench vises"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 49.99,
+      "avg30": 62.9,
+      "avg90": 64.32,
+      "low365": 49.99,
+      "rating": 4.7,
+      "reviewCount": 241,
+      "rank": 80739,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81AQ-u9PCzL.jpg",
+      "url": "https://www.amazon.com/dp/B0C29SPCKR",
+      "keepa": "https://keepa.com/#!product/1-B0C29SPCKR",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.273Z",
+      "dealScore": 64,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 33,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 39,
+      "normalizedScoreBreakdown": {
+        "discount": 18,
+        "brand": 0,
+        "demand": 4,
+        "reviews": 6,
+        "rating": 9,
+        "priceTier": 2
       }
     },
     {
@@ -5019,6 +6602,246 @@
         "demand": 0,
         "reviews": 6,
         "rating": 9,
+        "priceTier": 4
+      }
+    },
+    {
+      "asin": "B07DQB4PK9",
+      "parentAsin": "B08DG7MJVM",
+      "familyKey": "B08DG7MJVM",
+      "variationCount": 4,
+      "productAgeDays": 3094,
+      "title": "buildpro ptt956k inserta plier, table mount clamp, rear crank handle, 5/8\" insert diameter, 6-1/8\" throat depth",
+      "brand": "buildpro",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "553158",
+        "228013",
+        "328182011",
+        "551238",
+        "979147011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551238",
+          "name": "hand tools"
+        },
+        {
+          "id": "979147011",
+          "name": "workholding devices"
+        },
+        {
+          "id": "553150",
+          "name": "clamps"
+        },
+        {
+          "id": "553158",
+          "name": "c-clamps"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 34.24,
+      "avg30": 38.97,
+      "avg90": 43.62,
+      "low365": 34,
+      "rating": 4.4,
+      "reviewCount": 411,
+      "rank": 46430,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/716-Hj9xFwL.jpg",
+      "url": "https://www.amazon.com/dp/B07DQB4PK9",
+      "keepa": "https://keepa.com/#!product/1-B07DQB4PK9",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.272Z",
+      "dealScore": 62,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 32,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 39,
+      "normalizedScoreBreakdown": {
+        "discount": 18,
+        "brand": 0,
+        "demand": 8,
+        "reviews": 8,
+        "rating": 5,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0CSN3RMWT",
+      "parentAsin": "B0HQ74ZKYR",
+      "familyKey": "B0HQ74ZKYR",
+      "variationCount": 5,
+      "productAgeDays": 1044,
+      "title": "dwvo 60in heavy duty workbench with pegboard & wheels adjustable work table",
+      "brand": "dwvo",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "553602",
+        "228013",
+        "551240",
+        "553516"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "551240",
+          "name": "building supplies"
+        },
+        {
+          "id": "553516",
+          "name": "material handling"
+        },
+        {
+          "id": "553602",
+          "name": "workbenches"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 192.97,
+      "avg30": 224.39,
+      "avg90": 234.69,
+      "low365": 186.99,
+      "rating": 4.6,
+      "reviewCount": 149,
+      "rank": 74623,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81l8xo0FOQL.jpg",
+      "url": "https://www.amazon.com/dp/B0CSN3RMWT",
+      "keepa": "https://keepa.com/#!product/1-B0CSN3RMWT",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.272Z",
+      "dealScore": 57,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 26,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 38,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 0,
+        "demand": 4,
+        "reviews": 6,
+        "rating": 8,
+        "priceTier": 6
+      }
+    },
+    {
+      "asin": "B001PBJ6QM",
+      "parentAsin": "",
+      "familyKey": "B001PBJ6QM",
+      "variationCount": 0,
+      "productAgeDays": 3367,
+      "title": "pactool z-clamp adjustable - panel siding installation tool, green",
+      "brand": "pactool",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "553158",
+        "228013",
+        "328182011",
+        "551238",
+        "979147011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551238",
+          "name": "hand tools"
+        },
+        {
+          "id": "979147011",
+          "name": "workholding devices"
+        },
+        {
+          "id": "553150",
+          "name": "clamps"
+        },
+        {
+          "id": "553158",
+          "name": "c-clamps"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 61.06,
+      "avg30": 75.27,
+      "avg90": 85.15,
+      "low365": 61.06,
+      "rating": 4.5,
+      "reviewCount": 132,
+      "rank": 190371,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61aDqr6XiZL.jpg",
+      "url": "https://www.amazon.com/dp/B001PBJ6QM",
+      "keepa": "https://keepa.com/#!product/1-B001PBJ6QM",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.273Z",
+      "dealScore": 72,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 42,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 37,
+      "normalizedScoreBreakdown": {
+        "discount": 20,
+        "brand": 0,
+        "demand": 0,
+        "reviews": 6,
+        "rating": 7,
         "priceTier": 4
       }
     },
@@ -5321,6 +7144,80 @@
       }
     },
     {
+      "asin": "B07Q2BVMCT",
+      "parentAsin": "B0C9MR3V89",
+      "familyKey": "B0C9MR3V89",
+      "variationCount": 5,
+      "productAgeDays": 2773,
+      "title": "eastwood heavy duty work stand | heavy-duty folding work stand, foldable work table for garage and shop | best use for bumpers fenders doors hoods works | 750 pound capacity | 1 pack",
+      "brand": "eastwood",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "553602",
+        "228013",
+        "551240",
+        "553516"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "551240",
+          "name": "building supplies"
+        },
+        {
+          "id": "553516",
+          "name": "material handling"
+        },
+        {
+          "id": "553602",
+          "name": "workbenches"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 47.99,
+      "avg30": 59.06,
+      "avg90": 57.87,
+      "low365": 47.99,
+      "rating": 4.7,
+      "reviewCount": 586,
+      "rank": 109753,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61IbMh6U8cL.jpg",
+      "url": "https://www.amazon.com/dp/B07Q2BVMCT",
+      "keepa": "https://keepa.com/#!product/1-B07Q2BVMCT",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.273Z",
+      "dealScore": 61,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 25,
+        "rank": 0,
+        "reviews": 5,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 36,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 0,
+        "demand": 0,
+        "reviews": 11,
+        "rating": 9,
+        "priceTier": 2
+      }
+    },
+    {
       "asin": "B09253WX4H",
       "parentAsin": "B09FRFBCH1",
       "familyKey": "B09FRFBCH1",
@@ -5550,6 +7447,80 @@
         "reviews": 0,
         "rating": 0,
         "priceTier": 10
+      }
+    },
+    {
+      "asin": "B0DXPLRGZD",
+      "parentAsin": "B0GM76K4XY",
+      "familyKey": "B0GM76K4XY",
+      "variationCount": 1,
+      "productAgeDays": 654,
+      "title": "enventor oscillating tool with tool-free change, 260 w, 43 accessories",
+      "brand": "enventor",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "2445476011",
+        "228013",
+        "328182011",
+        "551236"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551236",
+          "name": "power tools"
+        },
+        {
+          "id": "2445476011",
+          "name": "oscillating tools"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 44.99,
+      "avg30": 57.73,
+      "avg90": 57.3,
+      "low365": 44.99,
+      "rating": 4.4,
+      "reviewCount": 112,
+      "rank": 88637,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71vncUbntkL.jpg",
+      "url": "https://www.amazon.com/dp/B0DXPLRGZD",
+      "keepa": "https://keepa.com/#!product/1-B0DXPLRGZD",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.273Z",
+      "dealScore": 57,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 32,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 35,
+      "normalizedScoreBreakdown": {
+        "discount": 18,
+        "brand": 0,
+        "demand": 4,
+        "reviews": 6,
+        "rating": 5,
+        "priceTier": 2
       }
     },
     {
@@ -5790,6 +7761,80 @@
       }
     },
     {
+      "asin": "B00MMOH8ZW",
+      "parentAsin": "",
+      "familyKey": "B00MMOH8ZW",
+      "variationCount": 0,
+      "productAgeDays": 3610,
+      "title": "jet rf remote control for dust collectors, 1ph 230v (dc-rc230)",
+      "brand": "jet",
+      "brandTier": "mid",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "553022",
+        "228013",
+        "328182011",
+        "551236"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551236",
+          "name": "power tools"
+        },
+        {
+          "id": "553022",
+          "name": "wet-dry shop vacuums"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 132,
+      "avg30": 148.18,
+      "avg90": 153.93,
+      "low365": 132,
+      "rating": 4.3,
+      "reviewCount": 80,
+      "rank": 304029,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71EZSvUoWRL.jpg",
+      "url": "https://www.amazon.com/dp/B00MMOH8ZW",
+      "keepa": "https://keepa.com/#!product/1-B00MMOH8ZW",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2026-12-06T12:07:18.273Z",
+      "dealScore": 58,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 21,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 8
+      },
+      "normalizedScore": 34,
+      "normalizedScoreBreakdown": {
+        "discount": 10,
+        "brand": 12,
+        "demand": 0,
+        "reviews": 3,
+        "rating": 3,
+        "priceTier": 6
+      }
+    },
+    {
       "asin": "B09MJNN4XF",
       "parentAsin": "B0GWRTX6S6",
       "familyKey": "B0GWRTX6S6",
@@ -5948,6 +7993,81 @@
         "demand": 0,
         "reviews": 8,
         "rating": 5,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0DTYNGFN5",
+      "parentAsin": "B0FB8YCM5G",
+      "familyKey": "B0FB8YCM5G",
+      "variationCount": 1,
+      "productAgeDays": 667,
+      "title": "vevor 26 inches wide under desk drawer slide out, desktop storage organizer",
+      "brand": "vevor",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "553602",
+        "1069540",
+        "228013",
+        "551240",
+        "553516"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "551240",
+          "name": "building supplies"
+        },
+        {
+          "id": "553516",
+          "name": "material handling"
+        },
+        {
+          "id": "553602",
+          "name": "workbenches"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 32.9,
+      "avg30": 43.26,
+      "avg90": 44.12,
+      "low365": 32.9,
+      "rating": 4.3,
+      "reviewCount": 135,
+      "rank": 77415,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61uFxaC9-7L.jpg",
+      "url": "https://www.amazon.com/dp/B0DTYNGFN5",
+      "keepa": "https://keepa.com/#!product/1-B0DTYNGFN5",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.272Z",
+      "dealScore": 62,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 38,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 33,
+      "normalizedScoreBreakdown": {
+        "discount": 20,
+        "brand": 0,
+        "demand": 4,
+        "reviews": 6,
+        "rating": 3,
         "priceTier": 0
       }
     },
@@ -6271,6 +8391,80 @@
       }
     },
     {
+      "asin": "B0GS5SHLRB",
+      "parentAsin": "B0HNGXYD9N",
+      "familyKey": "B0HNGXYD9N",
+      "variationCount": 2,
+      "productAgeDays": 210,
+      "title": "teeno cordless oscillating tool brushless 20v, 4.0ah battery powered oscillating multitool with 4° oscillation angle, 8500-21000 opm, 6 variable speed oscillating saw for sanding/cutting & scraping",
+      "brand": "teeno",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "2445476011",
+        "228013",
+        "328182011",
+        "551236"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551236",
+          "name": "power tools"
+        },
+        {
+          "id": "2445476011",
+          "name": "oscillating tools"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 56.69,
+      "avg30": 68.03,
+      "avg90": 67.05,
+      "low365": 56.69,
+      "rating": 4.3,
+      "reviewCount": 628,
+      "rank": 179676,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81hAOda84jL.jpg",
+      "url": "https://www.amazon.com/dp/B0GS5SHLRB",
+      "keepa": "https://keepa.com/#!product/1-B0GS5SHLRB",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.273Z",
+      "dealScore": 49,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 23,
+        "rank": 0,
+        "reviews": 5,
+        "variationFamily": 0,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 32,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 0,
+        "demand": 0,
+        "reviews": 11,
+        "rating": 3,
+        "priceTier": 4
+      }
+    },
+    {
       "asin": "B000P4OMM8",
       "parentAsin": "B0BRYJD2J4",
       "familyKey": "B0BRYJD2J4",
@@ -6434,6 +8628,320 @@
         "reviews": 6,
         "rating": 7,
         "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0CY2RCW95",
+      "parentAsin": "B0H9RX4Y1F",
+      "familyKey": "B0H9RX4Y1F",
+      "variationCount": 4,
+      "productAgeDays": 992,
+      "title": "enjoywood 48\" adjustable height workbench with storage shelf, pegboard & power outlet, 3000 lbs heavy duty workstation with solid rubberwood top for garage & workshop",
+      "brand": "enjoywood",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "553602",
+        "228013",
+        "551240",
+        "553516"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "551240",
+          "name": "building supplies"
+        },
+        {
+          "id": "553516",
+          "name": "material handling"
+        },
+        {
+          "id": "553602",
+          "name": "workbenches"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 179.99,
+      "avg30": 204.1,
+      "avg90": 208.93,
+      "low365": 179.99,
+      "rating": 4.5,
+      "reviewCount": 250,
+      "rank": 102610,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/715LtZJ-5ZL.jpg",
+      "url": "https://www.amazon.com/dp/B0CY2RCW95",
+      "keepa": "https://keepa.com/#!product/1-B0CY2RCW95",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.273Z",
+      "dealScore": 50,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 20,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 31,
+      "normalizedScoreBreakdown": {
+        "discount": 10,
+        "brand": 0,
+        "demand": 0,
+        "reviews": 8,
+        "rating": 7,
+        "priceTier": 6
+      }
+    },
+    {
+      "asin": "B001HWAD5M",
+      "parentAsin": "B0F49DP7FF",
+      "familyKey": "B0F49DP7FF",
+      "variationCount": 12,
+      "productAgeDays": 4729,
+      "title": "wilton c-clamp, 12-1/4\" opening, 6-1/4\" throat, 9300 lbs. clamping force (model 412)",
+      "brand": "wilton",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "553158",
+        "228013",
+        "328182011",
+        "551238",
+        "979147011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551238",
+          "name": "hand tools"
+        },
+        {
+          "id": "979147011",
+          "name": "workholding devices"
+        },
+        {
+          "id": "553150",
+          "name": "clamps"
+        },
+        {
+          "id": "553158",
+          "name": "c-clamps"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 163.78,
+      "avg30": 199.52,
+      "avg90": 184.22,
+      "low365": 163.78,
+      "rating": 4.7,
+      "reviewCount": 150,
+      "rank": 108257,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71nNPwNRHYL.jpg",
+      "url": "https://www.amazon.com/dp/B001HWAD5M",
+      "keepa": "https://keepa.com/#!product/1-B001HWAD5M",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.273Z",
+      "dealScore": 50,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 16,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 3,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 31,
+      "normalizedScoreBreakdown": {
+        "discount": 10,
+        "brand": 0,
+        "demand": 0,
+        "reviews": 6,
+        "rating": 9,
+        "priceTier": 6
+      }
+    },
+    {
+      "asin": "B0CS5Q7G35",
+      "parentAsin": "B0HH8Y23SW",
+      "familyKey": "B0HH8Y23SW",
+      "variationCount": 13,
+      "productAgeDays": 1054,
+      "title": "48” heavy-duty solid wood work bench work table with wheels, adjustable height portable workbench with power outlets, 3000 lbs capacity workstation for garage, workshop, office",
+      "brand": "maemttes",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "553602",
+        "228013",
+        "551240",
+        "553516"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "551240",
+          "name": "building supplies"
+        },
+        {
+          "id": "553516",
+          "name": "material handling"
+        },
+        {
+          "id": "553602",
+          "name": "workbenches"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 169.99,
+      "avg30": 195.41,
+      "avg90": 192.13,
+      "low365": 169.99,
+      "rating": 4.3,
+      "reviewCount": 297,
+      "rank": 69884,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/51gaqlION9L.jpg",
+      "url": "https://www.amazon.com/dp/B0CS5Q7G35",
+      "keepa": "https://keepa.com/#!product/1-B0CS5Q7G35",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.272Z",
+      "dealScore": 49,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 17,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 3,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 31,
+      "normalizedScoreBreakdown": {
+        "discount": 10,
+        "brand": 0,
+        "demand": 4,
+        "reviews": 8,
+        "rating": 3,
+        "priceTier": 6
+      }
+    },
+    {
+      "asin": "B07RGJJZQ6",
+      "parentAsin": "B0HPT6RB73",
+      "familyKey": "B0HPT6RB73",
+      "variationCount": 7,
+      "productAgeDays": 2747,
+      "title": "powertec 71368 24-inch parallel clamps for woodworking | 90 degree heavy duty steel bar jaw clamp spreader tool | 2pk",
+      "brand": "powertec",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "3207128011",
+        "228013",
+        "328182011",
+        "551238",
+        "979147011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551238",
+          "name": "hand tools"
+        },
+        {
+          "id": "979147011",
+          "name": "workholding devices"
+        },
+        {
+          "id": "553150",
+          "name": "clamps"
+        },
+        {
+          "id": "3207128011",
+          "name": "bar clamps"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 66.99,
+      "avg30": 75.32,
+      "avg90": 76.28,
+      "low365": 66.99,
+      "rating": 4.5,
+      "reviewCount": 191,
+      "rank": 97407,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/51QR4ojBE6L.jpg",
+      "url": "https://www.amazon.com/dp/B07RGJJZQ6",
+      "keepa": "https://keepa.com/#!product/1-B07RGJJZQ6",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.273Z",
+      "dealScore": 48,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 18,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 31,
+      "normalizedScoreBreakdown": {
+        "discount": 10,
+        "brand": 0,
+        "demand": 4,
+        "reviews": 6,
+        "rating": 7,
+        "priceTier": 4
       }
     },
     {
@@ -6757,6 +9265,86 @@
       }
     },
     {
+      "asin": "B00NPZD0MW",
+      "parentAsin": "",
+      "familyKey": "B00NPZD0MW",
+      "variationCount": 0,
+      "productAgeDays": 3362,
+      "title": "shop-vac 6 gallon 3.0 peak hp wet dry vacuum, heavy-duty shop vacuum with attachments, 5920611",
+      "brand": "shop-vac",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "3256984011",
+        "553022",
+        "16310091",
+        "317971011",
+        "16115424011",
+        "3256977011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "16310091",
+          "name": "industrial & scientific"
+        },
+        {
+          "id": "317971011",
+          "name": "janitorial & sanitation supplies"
+        },
+        {
+          "id": "16115424011",
+          "name": "vacuums & floor cleaning machines"
+        },
+        {
+          "id": "3256977011",
+          "name": "vacuums"
+        },
+        {
+          "id": "3256984011",
+          "name": "wet-dry vacuums"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 79.99,
+      "avg30": 97.38,
+      "avg90": 99.12,
+      "low365": 79.99,
+      "rating": 4.4,
+      "reviewCount": 133,
+      "rank": 143526,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71dqn1ZWAAL.jpg",
+      "url": "https://www.amazon.com/dp/B00NPZD0MW",
+      "keepa": "https://keepa.com/#!product/1-B00NPZD0MW",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.273Z",
+      "dealScore": 58,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 28,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 29,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 0,
+        "demand": 0,
+        "reviews": 6,
+        "rating": 5,
+        "priceTier": 4
+      }
+    },
+    {
       "asin": "B01426DJ78",
       "parentAsin": "",
       "familyKey": "B01426DJ78",
@@ -6999,6 +9587,80 @@
       }
     },
     {
+      "asin": "B0CY2Q2X2Y",
+      "parentAsin": "B0HB5P2C68",
+      "familyKey": "B0HB5P2C68",
+      "variationCount": 4,
+      "productAgeDays": 992,
+      "title": "enjoywood 48\" x 20\" adjustable height workbench heavy duty rubberwood work table with pegboard & power outlets for garage, workshop, home & office",
+      "brand": "enjoywood",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "553602",
+        "228013",
+        "551240",
+        "553516"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "551240",
+          "name": "building supplies"
+        },
+        {
+          "id": "553516",
+          "name": "material handling"
+        },
+        {
+          "id": "553602",
+          "name": "workbenches"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 109.99,
+      "avg30": 129.56,
+      "avg90": 132.86,
+      "low365": 109.99,
+      "rating": 4.4,
+      "reviewCount": 94,
+      "rank": 258150,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61VeYuC5p5L.jpg",
+      "url": "https://www.amazon.com/dp/B0CY2Q2X2Y",
+      "keepa": "https://keepa.com/#!product/1-B0CY2Q2X2Y",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.273Z",
+      "dealScore": 55,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 25,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 28,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 0,
+        "demand": 0,
+        "reviews": 3,
+        "rating": 5,
+        "priceTier": 6
+      }
+    },
+    {
       "asin": "B0000VUNTW",
       "parentAsin": "B0B1BHZPSL",
       "familyKey": "B0B1BHZPSL",
@@ -7154,6 +9816,307 @@
         "reviews": 3,
         "rating": 7,
         "priceTier": 8
+      }
+    },
+    {
+      "asin": "B0D7VT7786",
+      "parentAsin": "B0DFMM2FDY",
+      "familyKey": "B0DFMM2FDY",
+      "variationCount": 5,
+      "productAgeDays": 887,
+      "title": "vevor 24 x 30 x 40 inch stainless steel work table, commercial food prep worktable with casters, heavy duty prep worktable, metal work table with adjustable height for restaurant, home and hotel",
+      "brand": "vevor",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "553602",
+        "228013",
+        "551240",
+        "553516"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "551240",
+          "name": "building supplies"
+        },
+        {
+          "id": "553516",
+          "name": "material handling"
+        },
+        {
+          "id": "553602",
+          "name": "workbenches"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 84.92,
+      "avg30": 95.22,
+      "avg90": 97.92,
+      "low365": 80.99,
+      "rating": 4.5,
+      "reviewCount": 190,
+      "rank": 159335,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/51xk+ahYZ7L.jpg",
+      "url": "https://www.amazon.com/dp/B0D7VT7786",
+      "keepa": "https://keepa.com/#!product/1-B0D7VT7786",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.273Z",
+      "dealScore": 49,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 19,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 27,
+      "normalizedScoreBreakdown": {
+        "discount": 10,
+        "brand": 0,
+        "demand": 0,
+        "reviews": 6,
+        "rating": 7,
+        "priceTier": 4
+      }
+    },
+    {
+      "asin": "B0D4VCKRW2",
+      "parentAsin": "B0HS44JSMD",
+      "familyKey": "B0HS44JSMD",
+      "variationCount": 2,
+      "productAgeDays": 322,
+      "title": "toolmays 25pcs brad point drill bit set hss metric",
+      "brand": "toolmays",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "8906593011",
+        "16310091",
+        "383598011",
+        "256264011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "16310091",
+          "name": "industrial & scientific"
+        },
+        {
+          "id": "383598011",
+          "name": "cutting tools"
+        },
+        {
+          "id": "256264011",
+          "name": "industrial drill bits"
+        },
+        {
+          "id": "8906593011",
+          "name": "wood drill bit sets"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 39.9,
+      "avg30": 45.05,
+      "avg90": 45.67,
+      "low365": 39.9,
+      "rating": 4.7,
+      "reviewCount": 106,
+      "rank": 142396,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/718NE9YWJUL.jpg",
+      "url": "https://www.amazon.com/dp/B0D4VCKRW2",
+      "keepa": "https://keepa.com/#!product/1-B0D4VCKRW2",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.273Z",
+      "dealScore": 41,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 18,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 27,
+      "normalizedScoreBreakdown": {
+        "discount": 10,
+        "brand": 0,
+        "demand": 0,
+        "reviews": 6,
+        "rating": 9,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B0F2T6W7VS",
+      "parentAsin": "",
+      "familyKey": "B0F2T6W7VS",
+      "variationCount": 0,
+      "productAgeDays": 562,
+      "title": "5-inch random orbital sander with brake, 3amp electric palm sander 13000rpm",
+      "brand": "turbovolt",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "552888",
+        "228013",
+        "328182011",
+        "551236",
+        "552876"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551236",
+          "name": "power tools"
+        },
+        {
+          "id": "552876",
+          "name": "sanders"
+        },
+        {
+          "id": "552888",
+          "name": "random-orbit sanders"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 39.99,
+      "avg30": 45.17,
+      "avg90": 44.99,
+      "low365": 37.99,
+      "rating": 4.6,
+      "reviewCount": 83,
+      "rank": 330146,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71C5Cm9Zw6L.jpg",
+      "url": "https://www.amazon.com/dp/B0F2T6W7VS",
+      "keepa": "https://keepa.com/#!product/1-B0F2T6W7VS",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.273Z",
+      "dealScore": 42,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 16,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 23,
+      "normalizedScoreBreakdown": {
+        "discount": 10,
+        "brand": 0,
+        "demand": 0,
+        "reviews": 3,
+        "rating": 8,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B0014C6PSE",
+      "parentAsin": "B0FSRT132F",
+      "familyKey": "B0FSRT132F",
+      "variationCount": 2,
+      "productAgeDays": 1283,
+      "title": "silky replacement blade only f180 180mm large teeth (144-18)",
+      "brand": "silky",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "553220",
+        "228013",
+        "328182011",
+        "551238"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551238",
+          "name": "hand tools"
+        },
+        {
+          "id": "553220",
+          "name": "handsaws"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 31.97,
+      "avg30": 36.07,
+      "avg90": 38.01,
+      "low365": 31.97,
+      "rating": 4.3,
+      "reviewCount": 97,
+      "rank": 371993,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/51Rr61uqn5L.jpg",
+      "url": "https://www.amazon.com/dp/B0014C6PSE",
+      "keepa": "https://keepa.com/#!product/1-B0014C6PSE",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-06T12:07:18.273Z",
+      "dealScore": 52,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 23,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 20,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 0,
+        "demand": 0,
+        "reviews": 3,
+        "rating": 3,
+        "priceTier": 0
       }
     },
     {

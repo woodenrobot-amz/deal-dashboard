@@ -8,7 +8,7 @@ from zoneinfo import ZoneInfo
 
 ET = ZoneInfo("America/New_York")
 TASKS = [(1, 0, "scrub-all.yml"), (3, 30, "big-run.yml"),
-         (4, 30, "dad-general.yml"), (5, 30, "dad-outdoors.yml")]
+         (4, 45, "dad-general.yml"), (6, 0, "dad-outdoors.yml")]
 
 def plan(now, cron):
     local = now.astimezone(ET)
@@ -52,8 +52,11 @@ def dispatch(task, ref):
 
 def main():
     cron = os.environ.get("CRON", "")
-    for due, task in plan(datetime.now(timezone.utc), cron):
-        if cron:
+    now = datetime.now(timezone.utc)
+    if os.environ.get("MODE") == "scheduled" and not (1 <= now.astimezone(ET).hour < 3):
+        raise RuntimeError("Scheduled start outside safe scrub window")
+    for due, task in plan(now, cron):
+        if cron or os.environ.get("MODE") == "scheduled":
             delay = (due.astimezone(timezone.utc) - datetime.now(timezone.utc)).total_seconds()
             if delay > 0:
                 time.sleep(delay)

@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-08T02:39:57.843Z",
+  "generatedAt": "2026-12-08T02:41:09.029Z",
   "source": "keepa-enrichment",
-  "lastEnrichmentStream": "trusted_sellers",
-  "dealCount": 366,
+  "lastEnrichmentStream": "woodworking_test",
+  "dealCount": 371,
   "deals": [
     {
       "asin": "B00ET5VMTU",
@@ -21302,6 +21302,86 @@
       }
     },
     {
+      "asin": "B0BXS25LWS",
+      "parentAsin": "B0FMK7GC5L",
+      "familyKey": "B0FMK7GC5L",
+      "variationCount": 3,
+      "productAgeDays": 1319,
+      "title": "shop-vac 5 gallon 4.5 peak hp wet/dry vacuum, 5920588",
+      "brand": "shop-vac",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "3256984011",
+        "553022",
+        "16310091",
+        "317971011",
+        "16115424011",
+        "3256977011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "16310091",
+          "name": "industrial & scientific"
+        },
+        {
+          "id": "317971011",
+          "name": "janitorial & sanitation supplies"
+        },
+        {
+          "id": "16115424011",
+          "name": "vacuums & floor cleaning machines"
+        },
+        {
+          "id": "3256977011",
+          "name": "vacuums"
+        },
+        {
+          "id": "3256984011",
+          "name": "wet-dry vacuums"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 109.99,
+      "avg30": 129.45,
+      "avg90": 129.81,
+      "low365": 98.79,
+      "rating": 4.5,
+      "reviewCount": 221,
+      "rank": 13136,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/719T4RJC-rL.jpg",
+      "url": "https://www.amazon.com/dp/B0BXS25LWS",
+      "keepa": "https://keepa.com/#!product/1-B0BXS25LWS",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-08T02:41:09.027Z",
+      "dealScore": 52,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 22,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 45,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 6,
+        "rating": 7,
+        "priceTier": 6
+      }
+    },
+    {
       "asin": "B0B6FR9QVZ",
       "parentAsin": "B0B7MSQBQX",
       "familyKey": "B0B7MSQBQX",
@@ -22079,7 +22159,13 @@
         "reviews": 13,
         "rating": 3,
         "priceTier": 2
-      }
+      },
+      "spcImported": false,
+      "spcCapturedAt": "",
+      "siblingAsins": [
+        "B0BNMYCQWS",
+        "B0GHMS92T1"
+      ]
     },
     {
       "asin": "B07F4B9F81",
@@ -26165,6 +26251,80 @@
       }
     },
     {
+      "asin": "B007TMRNRK",
+      "parentAsin": "",
+      "familyKey": "B007TMRNRK",
+      "variationCount": 0,
+      "productAgeDays": 3871,
+      "title": "k tool international 10330 drill bit and accessory set, 326 piece bit kit, folding storage case, portable carry system, for shop, garage, and jobsite use, metal, wood, and plastic",
+      "brand": "k tool international",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "8906593011",
+        "16310091",
+        "383598011",
+        "256264011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "16310091",
+          "name": "industrial & scientific"
+        },
+        {
+          "id": "383598011",
+          "name": "cutting tools"
+        },
+        {
+          "id": "256264011",
+          "name": "industrial drill bits"
+        },
+        {
+          "id": "8906593011",
+          "name": "wood drill bit sets"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 81,
+      "avg30": 93.96,
+      "avg90": 94.33,
+      "low365": 81,
+      "rating": 4.6,
+      "reviewCount": 281,
+      "rank": 109114,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71nulNiR4oL.jpg",
+      "url": "https://www.amazon.com/dp/B007TMRNRK",
+      "keepa": "https://keepa.com/#!product/1-B007TMRNRK",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-08T02:41:09.028Z",
+      "dealScore": 52,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 21,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 30,
+      "normalizedScoreBreakdown": {
+        "discount": 10,
+        "brand": 0,
+        "demand": 0,
+        "reviews": 8,
+        "rating": 8,
+        "priceTier": 4
+      }
+    },
+    {
       "asin": "B00FNBMYBY",
       "parentAsin": "",
       "familyKey": "B00FNBMYBY",
@@ -27110,12 +27270,12 @@
       }
     },
     {
-      "asin": "B0DTKHF548",
+      "asin": "B0GZ4FS1MC",
       "parentAsin": "B0HB5P2C68",
       "familyKey": "B0HB5P2C68",
       "variationCount": 4,
-      "productAgeDays": 651,
-      "title": "enjoywood 60\" x 22\" adjustable height rolling workbench with wheels",
+      "productAgeDays": 214,
+      "title": "enjoywood 60\" x 22\" adjustable height workbench heavy duty rubberwood work table with pegboard & power outlets for garage, workshop & home",
       "brand": "enjoywood",
       "brandTier": "off",
       "category": "woodworking_test",
@@ -27148,20 +27308,20 @@
         "keepa"
       ],
       "price": 149.99,
-      "avg30": 169.55,
-      "avg90": 173.73,
+      "avg30": 170.99,
+      "avg90": 173.78,
       "low365": 149.99,
-      "rating": 4.4,
-      "reviewCount": 91,
-      "rank": 230309,
-      "img": "https://images-na.ssl-images-amazon.com/images/I/61FM9XoGtNL.jpg",
-      "url": "https://www.amazon.com/dp/B0DTKHF548",
-      "keepa": "https://keepa.com/#!product/1-B0DTKHF548",
+      "rating": 4.5,
+      "reviewCount": 93,
+      "rank": 230799,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61EflBtw4lL.jpg",
+      "url": "https://www.amazon.com/dp/B0GZ4FS1MC",
+      "keepa": "https://keepa.com/#!product/1-B0GZ4FS1MC",
       "isLowAll": false,
       "drop1Day": 0,
       "isHot": false,
       "isNameBrand": false,
-      "updatedAt": "2026-12-07T08:33:29.757Z",
+      "updatedAt": "2026-12-08T02:41:09.028Z",
       "dealScore": 45,
       "scoreBreakdown": {
         "rating": 22,
@@ -27169,18 +27329,177 @@
         "rank": 0,
         "reviews": 0,
         "variationFamily": 0,
-        "productAge": 3,
+        "productAge": 0,
         "streamFit": 0,
         "brand": 0
       },
-      "normalizedScore": 24,
+      "normalizedScore": 26,
       "normalizedScoreBreakdown": {
         "discount": 10,
         "brand": 0,
         "demand": 0,
         "reviews": 3,
-        "rating": 5,
+        "rating": 7,
         "priceTier": 6
+      },
+      "spcImported": false,
+      "spcCapturedAt": "",
+      "siblingAsins": [
+        "B0DTKHF548",
+        "B0GZ4FS1MC"
+      ]
+    },
+    {
+      "asin": "B07B4KM1T7",
+      "parentAsin": "",
+      "familyKey": "B07B4KM1T7",
+      "variationCount": 0,
+      "productAgeDays": 3195,
+      "title": "kings county tools 4-tpi western log saw, 30”",
+      "brand": "kings county tools",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "553220",
+        "228013",
+        "328182011",
+        "551238"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551238",
+          "name": "hand tools"
+        },
+        {
+          "id": "553220",
+          "name": "handsaws"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 61.27,
+      "avg30": 67.82,
+      "avg90": 68.84,
+      "low365": 57.71,
+      "rating": 4.6,
+      "reviewCount": 95,
+      "rank": 148024,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/31KLA+IFE2L.jpg",
+      "url": "https://www.amazon.com/dp/B07B4KM1T7",
+      "keepa": "https://keepa.com/#!product/1-B07B4KM1T7",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-08T02:41:09.028Z",
+      "dealScore": 47,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 16,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 25,
+      "normalizedScoreBreakdown": {
+        "discount": 10,
+        "brand": 0,
+        "demand": 0,
+        "reviews": 3,
+        "rating": 8,
+        "priceTier": 4
+      }
+    },
+    {
+      "asin": "B0F2T6W7VS",
+      "parentAsin": "",
+      "familyKey": "B0F2T6W7VS",
+      "variationCount": 0,
+      "productAgeDays": 564,
+      "title": "5-inch random orbital sander with brake, 3amp electric palm sander 13000rpm",
+      "brand": "turbovolt",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "552888",
+        "228013",
+        "328182011",
+        "551236",
+        "552876"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551236",
+          "name": "power tools"
+        },
+        {
+          "id": "552876",
+          "name": "sanders"
+        },
+        {
+          "id": "552888",
+          "name": "random-orbit sanders"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 39.99,
+      "avg30": 45.01,
+      "avg90": 44.85,
+      "low365": 37.99,
+      "rating": 4.6,
+      "reviewCount": 84,
+      "rank": 415065,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71C5Cm9Zw6L.jpg",
+      "url": "https://www.amazon.com/dp/B0F2T6W7VS",
+      "keepa": "https://keepa.com/#!product/1-B0F2T6W7VS",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-08T02:41:09.028Z",
+      "dealScore": 42,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 16,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 23,
+      "normalizedScoreBreakdown": {
+        "discount": 10,
+        "brand": 0,
+        "demand": 0,
+        "reviews": 3,
+        "rating": 8,
+        "priceTier": 2
       }
     },
     {
@@ -27818,6 +28137,80 @@
         "demand": 0,
         "reviews": 3,
         "rating": 8,
+        "priceTier": 4
+      }
+    },
+    {
+      "asin": "B0CW2LT3QT",
+      "parentAsin": "",
+      "familyKey": "B0CW2LT3QT",
+      "variationCount": 0,
+      "productAgeDays": 864,
+      "title": "ligo shop vacuum wet and dry, 4 gallon shop vac with accessories, staninless steel tank, 4hp, for workshop, garage, home and car vacuum cleaner",
+      "brand": "ligo",
+      "brandTier": "off",
+      "category": "woodworking_test",
+      "keepaCategoryIds": [
+        "553022",
+        "228013",
+        "328182011",
+        "551236"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551236",
+          "name": "power tools"
+        },
+        {
+          "id": "553022",
+          "name": "wet-dry shop vacuums"
+        }
+      ],
+      "sourceStream": "woodworking_test",
+      "sources": [
+        "keepa"
+      ],
+      "price": 71.99,
+      "avg30": 65.85,
+      "avg90": 64.89,
+      "low365": 57.59,
+      "rating": 4.4,
+      "reviewCount": 143,
+      "rank": 397332,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61Wi5NwWNqL.jpg",
+      "url": "https://www.amazon.com/dp/B0CW2LT3QT",
+      "keepa": "https://keepa.com/#!product/1-B0CW2LT3QT",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-08T02:41:09.028Z",
+      "dealScore": 30,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 0,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 15,
+      "normalizedScoreBreakdown": {
+        "discount": 0,
+        "brand": 0,
+        "demand": 0,
+        "reviews": 6,
+        "rating": 5,
         "priceTier": 4
       }
     },

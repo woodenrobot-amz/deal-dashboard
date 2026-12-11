@@ -30,6 +30,7 @@ trusted_sellers: {
     "current_BUY_BOX_SHIPPING_gte": 2000,
     "isLowest90_BUY_BOX_SHIPPING": true,
     "deltaPercent90_BUY_BOX_SHIPPING_gte": 8,
+    "deltaPercent30_BUY_BOX_SHIPPING_gte": 5,
     "buyBoxSellerId": [
         "A243EQ592JSXT3",
         "A2F8KAB7F15GZF",
@@ -330,8 +331,6 @@ dad_impulse: {
       "15684181",    // Automotive
       "172282",      // Electronics
       "2335752011",  // Cell Phones & Accessories
-      "2972638011",  // Patio, Lawn & Garden
-      "3375251",     // Sports & Outdoors
       "541966",      // Computers
       "228013"       // Tools & Home Improvement
     ],

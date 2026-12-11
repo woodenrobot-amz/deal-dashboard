@@ -483,6 +483,8 @@ function normalizeProduct(p, streamName) {
     updatedAt: new Date().toISOString()
   };
 
+  deal.priceValidationWarning = deal.avg30 > 0 && deal.price > deal.avg30
+    ? "Price above 30-day average" : null;
   const score = scoreDeal(deal);
 
   deal.dealScore = score.total;
@@ -736,6 +738,7 @@ async function run() {
       familyKey: parentAsin || asin,
       variationCount,
       enrichedAt: now,
+      lastEnrichedAt: now,
       lastEnrichedStream: STREAM_NAME
     };
   });

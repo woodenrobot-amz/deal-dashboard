@@ -1821,6 +1821,7 @@
             <div class="meta-row">
               <div class="price-stack">
                 <span class="price">${priceHtml}</span>
+                ${deal.avg30 > 0 && deal.price > deal.avg30 ? '<span role="note">⚠ Above 30-day average</span>' : ""}
                 ${avg30Html}
                 ${avg90Html}
                 ${low365Html}

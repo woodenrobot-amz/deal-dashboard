@@ -51,9 +51,31 @@ jobs:
                 --json databaseId \
                 --jq '.[0].databaseId')
 
-              gh run watch "$run_id" || true
-
-              conclusion=$(gh run view "$run_id" --json conclusion --jq '.conclusion')
+              # Poll the same run; a failed status request is not a failed job.
+              deadline=$((SECONDS + 1800))
+              conclusion=""
+              while (( SECONDS < deadline )); do
+                status=""
+                for delay in 0 5 10 20 40 60; do
+                  sleep "$delay"
+                  if status=$(gh run view "$run_id" --json status,conclusion --jq 'if .status == "completed" then .conclusion else "pending" end'); then
+                    [[ -n "$status" ]] && break
+                  fi
+                done
+                if [[ -z "$status" ]]; then
+                  echo "Unable to verify run $run_id; refusing duplicate dispatch."
+                  exit 1
+                fi
+                if [[ "$status" != "pending" ]]; then
+                  conclusion="$status"
+                  break
+                fi
+                sleep 10
+              done
+              if [[ -z "$conclusion" ]]; then
+                echo "Run $run_id completion unverified."
+                exit 1
+              fi
 
               if [[ "$conclusion" == "success" ]]; then
                 echo "$workflow complete."

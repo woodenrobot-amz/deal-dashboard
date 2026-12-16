@@ -46,21 +46,49 @@ def dispatch(task, ref):
             run_id = str(ids.pop())
             with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
                 print(f"- {task}: run {run_id}", file=f)
-            gh("run", "watch", run_id, "--exit-status")
+            wait_for_run(run_id)
             return
     raise RuntimeError("Dispatched run not found")
+
+def wait_for_run(run_id):
+    deadline = time.monotonic() + 3600
+    while time.monotonic() < deadline:
+        for delay in (0, 5, 10, 20, 40, 60):
+            time.sleep(delay)
+            try:
+                row = json.loads(gh("run", "view", run_id, "--json", "status,conclusion"))
+                break
+            except (subprocess.CalledProcessError, ValueError):
+                continue
+        else:
+            raise RuntimeError(f"Run {run_id} status unverified")
+        if row["status"] == "completed":
+            if row["conclusion"] != "success":
+                raise RuntimeError(f"Run {run_id}: {row['conclusion']}")
+            return
+        time.sleep(15)
+    raise RuntimeError(f"Run {run_id} completion timed out")
 
 def main():
     cron = os.environ.get("CRON", "")
     now = datetime.now(timezone.utc)
     if os.environ.get("MODE") == "scheduled" and not (1 <= now.astimezone(ET).hour < 3):
         raise RuntimeError("Scheduled start outside safe scrub window")
+    failures = []
     for due, task in plan(now, cron):
         if cron or os.environ.get("MODE") == "scheduled":
             delay = (due.astimezone(timezone.utc) - datetime.now(timezone.utc)).total_seconds()
             if delay > 0:
                 time.sleep(delay)
-        dispatch(task, os.environ["REF"])
+        try:
+            dispatch(task, os.environ["REF"])
+        except (RuntimeError, subprocess.CalledProcessError) as exc:
+            if task == "scrub-all.yml":
+                raise
+            failures.append(f"{task}: {exc}")
+            print(failures[-1], flush=True)
+    if failures:
+        raise RuntimeError("; ".join(failures))
 
 if __name__ == "__main__":
     main()

@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-16T08:31:49.972Z",
+  "generatedAt": "2026-12-16T19:17:55.544Z",
   "source": "keepa-enrichment",
-  "lastEnrichmentStream": "trusted_sellers",
-  "dealCount": 57,
+  "lastEnrichmentStream": "dad_impulse",
+  "dealCount": 148,
   "deals": [
     {
       "asin": "B0C3PQHGR7",
@@ -864,6 +864,236 @@
       }
     },
     {
+      "asin": "B0875KWD62",
+      "parentAsin": "",
+      "familyKey": "B0875KWD62",
+      "variationCount": 0,
+      "productAgeDays": 2272,
+      "title": "made for amazon, kids bluetooth headphones, ages (8-15)",
+      "brand": "onanoff",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "12097480011",
+        "3236443011",
+        "12097479011",
+        "166269011",
+        "172282",
+        "24046923011",
+        "172541"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "172282",
+          "name": "electronics"
+        },
+        {
+          "id": "24046923011",
+          "name": "headphones, earbuds & accessories"
+        },
+        {
+          "id": "172541",
+          "name": "headphones & earbuds"
+        },
+        {
+          "id": "12097480011",
+          "name": "on-ear headphones"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 38.99,
+      "avg30": 68.99,
+      "avg90": 77.3,
+      "low365": 15,
+      "rating": 4.5,
+      "reviewCount": 2127,
+      "rank": 911,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/613OCSannDL.jpg",
+      "url": "https://www.amazon.com/dp/B0875KWD62",
+      "keepa": "https://keepa.com/#!product/1-B0875KWD62",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 144,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 74,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 69,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 20,
+        "reviews": 15,
+        "rating": 7,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B0BFCBKXWL",
+      "parentAsin": "B0CYHSCNSY",
+      "familyKey": "B0CYHSCNSY",
+      "variationCount": 6,
+      "productAgeDays": 895,
+      "title": "amazon echo spot, great for nightstands, offices and kitchens, smart alarm clock, designed for alexa+, glacier white",
+      "brand": "amazon",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "12097482011",
+        "18238261011",
+        "3734911",
+        "172282",
+        "667846011",
+        "322215011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "172282",
+          "name": "electronics"
+        },
+        {
+          "id": "667846011",
+          "name": "home audio"
+        },
+        {
+          "id": "322215011",
+          "name": "wireless & streaming audio"
+        },
+        {
+          "id": "12097482011",
+          "name": "wireless multiroom systems"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 44.99,
+      "avg30": 60.88,
+      "avg90": 87.13,
+      "low365": 44.99,
+      "rating": 4.5,
+      "reviewCount": 48069,
+      "rank": 3,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71-DxWvydgL.jpg",
+      "url": "https://www.amazon.com/dp/B0BFCBKXWL",
+      "keepa": "https://keepa.com/#!product/1-B0BFCBKXWL",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 142,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 72,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 69,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 20,
+        "reviews": 15,
+        "rating": 7,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B0H1LMPSDF",
+      "parentAsin": "B0HW7PD5BY",
+      "familyKey": "B0HW7PD5BY",
+      "variationCount": 14,
+      "productAgeDays": 188,
+      "title": "sealight 9005 led bulbs, 96,000lm 6500k cool white, ip68 ip6x 80,000hrs long lifespan, real 1:1 size plug n play, anti flickering hb3 fog bulbs combo 99% compatible, pack of 2",
+      "brand": "sealight",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "15730121",
+        "15684181",
+        "15736321",
+        "15736341"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "15684181",
+          "name": "automotive"
+        },
+        {
+          "id": "15736321",
+          "name": "lights, bulbs & indicators"
+        },
+        {
+          "id": "15736341",
+          "name": "bulbs"
+        },
+        {
+          "id": "15730121",
+          "name": "fog lights"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 39.99,
+      "avg30": 54.89,
+      "avg90": 77.49,
+      "low365": 39.99,
+      "rating": 4.5,
+      "reviewCount": 2179,
+      "rank": 430,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71TUj4llZ5L.jpg",
+      "url": "https://www.amazon.com/dp/B0H1LMPSDF",
+      "keepa": "https://keepa.com/#!product/1-B0H1LMPSDF",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 137,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 72,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 3,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 69,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 20,
+        "reviews": 15,
+        "rating": 7,
+        "priceTier": 2
+      }
+    },
+    {
       "asin": "B07NNRW9VG",
       "parentAsin": "",
       "familyKey": "B07NNRW9VG",
@@ -1089,6 +1319,226 @@
       }
     },
     {
+      "asin": "B0GRDS4TBF",
+      "parentAsin": "B0GYYP4VCM",
+      "familyKey": "B0GYYP4VCM",
+      "variationCount": 92,
+      "productAgeDays": 123,
+      "title": "ravinte matte black square & solid cabinet handles,6-1/4 inch,1 pack",
+      "brand": "ravinte",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "511260",
+        "228013",
+        "511228",
+        "2380871011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "511228",
+          "name": "hardware"
+        },
+        {
+          "id": "2380871011",
+          "name": "cabinet hardware"
+        },
+        {
+          "id": "511260",
+          "name": "pulls"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 23.99,
+      "avg30": 67.8,
+      "avg90": 89.26,
+      "low365": 23.99,
+      "rating": 4.8,
+      "reviewCount": 2971,
+      "rank": 3141,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/31yWU4ii55L.jpg",
+      "url": "https://www.amazon.com/dp/B0GRDS4TBF",
+      "keepa": "https://keepa.com/#!product/1-B0GRDS4TBF",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.539Z",
+      "priceValidationWarning": null,
+      "dealScore": 181,
+      "scoreBreakdown": {
+        "rating": 24,
+        "discount": 109,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 8,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 68,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 18,
+        "reviews": 15,
+        "rating": 10,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0BMXJHGGT",
+      "parentAsin": "B0HLFRCTRD",
+      "familyKey": "B0HLFRCTRD",
+      "variationCount": 71,
+      "productAgeDays": 1378,
+      "title": "powerty cargo cover for buick encore 1.4l suv 2013-2017 2018 accessories",
+      "brand": "powerty",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "78990712011",
+        "15684181",
+        "15857501",
+        "15735551"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "15684181",
+          "name": "automotive"
+        },
+        {
+          "id": "15857501",
+          "name": "interior accessories"
+        },
+        {
+          "id": "15735551",
+          "name": "covers"
+        },
+        {
+          "id": "78990712011",
+          "name": "cargo covers"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 35.29,
+      "avg30": 54.89,
+      "avg90": 72.19,
+      "low365": 35.29,
+      "rating": 4.6,
+      "reviewCount": 7484,
+      "rank": 1376,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61BbYqYyEiL.jpg",
+      "url": "https://www.amazon.com/dp/B0BMXJHGGT",
+      "keepa": "https://keepa.com/#!product/1-B0BMXJHGGT",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 155,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 76,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 8,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 68,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 18,
+        "reviews": 15,
+        "rating": 8,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B0HB2DB1TG",
+      "parentAsin": "B0BHX665PH",
+      "familyKey": "B0BHX665PH",
+      "variationCount": 592,
+      "productAgeDays": 119,
+      "title": "sonix case for iphone 18 pro, 17 pro | care bears pastel",
+      "brand": "sonix",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "3081461011",
+        "2335752011",
+        "2407760011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "2335752011",
+          "name": "cell phones & accessories"
+        },
+        {
+          "id": "2407760011",
+          "name": "cases, holsters & sleeves"
+        },
+        {
+          "id": "3081461011",
+          "name": "basic cases"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 23.99,
+      "avg30": 45.89,
+      "avg90": 46.76,
+      "low365": 23.99,
+      "rating": 4.6,
+      "reviewCount": 11917,
+      "rank": 324,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/51RtD4JjyHL.jpg",
+      "url": "https://www.amazon.com/dp/B0HB2DB1TG",
+      "keepa": "https://keepa.com/#!product/1-B0HB2DB1TG",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 144,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 73,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 8,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 68,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 20,
+        "reviews": 15,
+        "rating": 8,
+        "priceTier": 0
+      }
+    },
+    {
       "asin": "B085DWK3PZ",
       "parentAsin": "",
       "familyKey": "B085DWK3PZ",
@@ -1167,6 +1617,371 @@
         "reviews": 8,
         "rating": 9,
         "priceTier": 2
+      }
+    },
+    {
+      "asin": "B0FDW35923",
+      "parentAsin": "B0HHM6CK8R",
+      "familyKey": "B0HHM6CK8R",
+      "variationCount": 31,
+      "productAgeDays": 458,
+      "title": "bhclight 75ft 1500led cluster christmas lights with remote, warm white",
+      "brand": "bhclight",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "3742221",
+        "228013",
+        "495224",
+        "495236"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "495224",
+          "name": "lighting & ceiling fans"
+        },
+        {
+          "id": "495236",
+          "name": "outdoor lighting"
+        },
+        {
+          "id": "3742221",
+          "name": "string lights"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 24.99,
+      "avg30": 37.91,
+      "avg90": 54.37,
+      "low365": 24.99,
+      "rating": 4.5,
+      "reviewCount": 3117,
+      "rank": 305,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81FlUmR3tbL.jpg",
+      "url": "https://www.amazon.com/dp/B0FDW35923",
+      "keepa": "https://keepa.com/#!product/1-B0FDW35923",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.541Z",
+      "priceValidationWarning": null,
+      "dealScore": 154,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 81,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 8,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 67,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 20,
+        "reviews": 15,
+        "rating": 7,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B08D3BWRR3",
+      "parentAsin": "B0CHS3S6FD",
+      "familyKey": "B0CHS3S6FD",
+      "variationCount": 8,
+      "productAgeDays": 2252,
+      "title": "100 pack c7 christmas replacement light bulbs, c7 clear incandescent bulb for christmas string light, e12 candelabra base, 5 watt, clear",
+      "brand": "brightown",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "328865011",
+        "228013",
+        "322525011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "322525011",
+          "name": "light bulbs"
+        },
+        {
+          "id": "328865011",
+          "name": "incandescent bulbs"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 25.99,
+      "avg30": 54.01,
+      "avg90": 54.76,
+      "low365": 25.99,
+      "rating": 4.7,
+      "reviewCount": 2915,
+      "rank": 1932,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71jeRP6gAZL.jpg",
+      "url": "https://www.amazon.com/dp/B08D3BWRR3",
+      "keepa": "https://keepa.com/#!product/1-B08D3BWRR3",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 152,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 78,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 3,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 67,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 18,
+        "reviews": 15,
+        "rating": 9,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0DNWMN2FF",
+      "parentAsin": "B0DFCQXKR7",
+      "familyKey": "B0DFCQXKR7",
+      "variationCount": 369,
+      "productAgeDays": 676,
+      "title": "walli cases wallet phone case for iphone 15 plus, card holder kickstand | card holder case & built-in kickstand, snugly holds up to 2 cards with a finger strap for secure grip & everyday convenience",
+      "brand": "walli",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "3081461011",
+        "2335752011",
+        "2407760011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "2335752011",
+          "name": "cell phones & accessories"
+        },
+        {
+          "id": "2407760011",
+          "name": "cases, holsters & sleeves"
+        },
+        {
+          "id": "3081461011",
+          "name": "basic cases"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 23.99,
+      "avg30": 45.73,
+      "avg90": 46.57,
+      "low365": 23.99,
+      "rating": 4.5,
+      "reviewCount": 2218,
+      "rank": 396,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71eLXzqP6VL.jpg",
+      "url": "https://www.amazon.com/dp/B0DNWMN2FF",
+      "keepa": "https://keepa.com/#!product/1-B0DNWMN2FF",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 145,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 72,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 8,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 67,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 20,
+        "reviews": 15,
+        "rating": 7,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0GSFV33GK",
+      "parentAsin": "B0DN1KVNLF",
+      "familyKey": "B0DN1KVNLF",
+      "variationCount": 355,
+      "productAgeDays": 217,
+      "title": "homdiy 50pack 3.75in cabinet handles champagne bronze kitchen cabinet pulls drawer pulls for dresser drawers",
+      "brand": "homdiy",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "511260",
+        "228013",
+        "511228",
+        "2380871011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "511228",
+          "name": "hardware"
+        },
+        {
+          "id": "2380871011",
+          "name": "cabinet hardware"
+        },
+        {
+          "id": "511260",
+          "name": "pulls"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 33.8,
+      "avg30": 71.21,
+      "avg90": 80.07,
+      "low365": 33.8,
+      "rating": 4.6,
+      "reviewCount": 28059,
+      "rank": 1846,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/51mWQnndYpL.jpg",
+      "url": "https://www.amazon.com/dp/B0GSFV33GK",
+      "keepa": "https://keepa.com/#!product/1-B0GSFV33GK",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.541Z",
+      "priceValidationWarning": null,
+      "dealScore": 157,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 86,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 8,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 66,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 18,
+        "reviews": 15,
+        "rating": 8,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0GCZKQCZD",
+      "parentAsin": "B0HWDQ4KMR",
+      "familyKey": "B0HWDQ4KMR",
+      "variationCount": 31,
+      "productAgeDays": 344,
+      "title": "torchbeam t8 h11 led 65w 110,000 lm 360° adjustable beam, 13,000rpm fan, 6500k cool white, 1:1 design plug and play for car, truck & suv, h8/h9 fog bulbs, 80,000+ hrs lifespan, pack of 2",
+      "brand": "torchbeam",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "15730151",
+        "15684181",
+        "15736321",
+        "15736341"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "15684181",
+          "name": "automotive"
+        },
+        {
+          "id": "15736321",
+          "name": "lights, bulbs & indicators"
+        },
+        {
+          "id": "15736341",
+          "name": "bulbs"
+        },
+        {
+          "id": "15730151",
+          "name": "headlight bulbs"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 22.02,
+      "avg30": 42.05,
+      "avg90": 42.36,
+      "low365": 22.02,
+      "rating": 4.6,
+      "reviewCount": 2451,
+      "rank": 2255,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71YoGKFOPXL.jpg",
+      "url": "https://www.amazon.com/dp/B0GCZKQCZD",
+      "keepa": "https://keepa.com/#!product/1-B0GCZKQCZD",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 143,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 72,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 8,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 66,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 18,
+        "reviews": 15,
+        "rating": 8,
+        "priceTier": 0
       }
     },
     {
@@ -1324,6 +2139,692 @@
       }
     },
     {
+      "asin": "B0HDPY2C6B",
+      "parentAsin": "B0HLL6KLB9",
+      "familyKey": "B0HLL6KLB9",
+      "variationCount": 5,
+      "productAgeDays": 127,
+      "title": "aetherauto 1300gsm car drying towels: 2-pack 36\"x24\" - greenish black",
+      "brand": "aetherauto",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "15718691",
+        "15718721",
+        "15684181",
+        "15718271",
+        "15718651",
+        "15718681"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "15684181",
+          "name": "automotive"
+        },
+        {
+          "id": "15718271",
+          "name": "car care"
+        },
+        {
+          "id": "15718651",
+          "name": "tools & equipment"
+        },
+        {
+          "id": "15718681",
+          "name": "cloths"
+        },
+        {
+          "id": "15718691",
+          "name": "chamois"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 49.98,
+      "avg30": 390.83,
+      "avg90": 529.61,
+      "low365": 49.98,
+      "rating": 4.8,
+      "reviewCount": 428,
+      "rank": 717,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/91p04nHbO3L.jpg",
+      "url": "https://www.amazon.com/dp/B0HDPY2C6B",
+      "keepa": "https://keepa.com/#!product/1-B0HDPY2C6B",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.539Z",
+      "priceValidationWarning": null,
+      "dealScore": 189,
+      "scoreBreakdown": {
+        "rating": 24,
+        "discount": 135,
+        "rank": 30,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 65,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 20,
+        "reviews": 8,
+        "rating": 10,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B0DKYZ6D8D",
+      "parentAsin": "B0FBGSDV2L",
+      "familyKey": "B0FBGSDV2L",
+      "variationCount": 38,
+      "productAgeDays": 781,
+      "title": "filtrete 25x25x1 air filter, merv 8, mpr 700, 6 hvac filters",
+      "brand": "filtrete",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "13399891",
+        "228013",
+        "551240",
+        "495346",
+        "322545011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "551240",
+          "name": "building supplies"
+        },
+        {
+          "id": "495346",
+          "name": "hvac"
+        },
+        {
+          "id": "322545011",
+          "name": "furnace parts & accessories"
+        },
+        {
+          "id": "13399891",
+          "name": "furnace filters"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 26.32,
+      "avg30": 55.1,
+      "avg90": 76.1,
+      "low365": 15.64,
+      "rating": 4.7,
+      "reviewCount": 1045,
+      "rank": 4093,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/710W58dxWFL.jpg",
+      "url": "https://www.amazon.com/dp/B0DKYZ6D8D",
+      "keepa": "https://keepa.com/#!product/1-B0DKYZ6D8D",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 177,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 98,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 8,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 65,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 18,
+        "reviews": 13,
+        "rating": 9,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0HH8715LD",
+      "parentAsin": "B0HV37Y1MF",
+      "familyKey": "B0HV37Y1MF",
+      "variationCount": 1,
+      "productAgeDays": 101,
+      "title": "hafuloky tire inflator portable air compressor, 150psi cordless air pump with digital gauge, 3x faster air compressor for car, motorcycle, bicycle and more(black)",
+      "brand": "hafuloky",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "155346011",
+        "15684181",
+        "15706571",
+        "15706581"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "15684181",
+          "name": "automotive"
+        },
+        {
+          "id": "15706571",
+          "name": "tires & wheels"
+        },
+        {
+          "id": "15706581",
+          "name": "accessories & parts"
+        },
+        {
+          "id": "155346011",
+          "name": "air compressors & inflators"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 37.99,
+      "avg30": 107.96,
+      "avg90": 107.96,
+      "low365": 37.99,
+      "rating": 4.8,
+      "reviewCount": 401,
+      "rank": 698,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71fEK2yjxYL.jpg",
+      "url": "https://www.amazon.com/dp/B0HH8715LD",
+      "keepa": "https://keepa.com/#!product/1-B0HH8715LD",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.540Z",
+      "priceValidationWarning": null,
+      "dealScore": 151,
+      "scoreBreakdown": {
+        "rating": 24,
+        "discount": 97,
+        "rank": 30,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 65,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 20,
+        "reviews": 8,
+        "rating": 10,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B001M54AYO",
+      "parentAsin": "B0GTX7W65M",
+      "familyKey": "B0GTX7W65M",
+      "variationCount": 25,
+      "productAgeDays": 5693,
+      "title": "kwikset tustin entry door handle with lock and key, secure keyed reversible lever exterior, for front entrance and bedrooms, satin nickel, pick resistant smartkey rekey security and microban",
+      "brand": "kwikset",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "573760011",
+        "228013",
+        "511228",
+        "511276"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "511228",
+          "name": "hardware"
+        },
+        {
+          "id": "511276",
+          "name": "door hardware & locks"
+        },
+        {
+          "id": "573760011",
+          "name": "door levers"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 28.59,
+      "avg30": 53.06,
+      "avg90": 54.33,
+      "low365": 28.59,
+      "rating": 4.7,
+      "reviewCount": 1646,
+      "rank": 4605,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61nADyfwXSL.jpg",
+      "url": "https://www.amazon.com/dp/B001M54AYO",
+      "keepa": "https://keepa.com/#!product/1-B001M54AYO",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 150,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 71,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 8,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 65,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 18,
+        "reviews": 13,
+        "rating": 9,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0B2164C3H",
+      "parentAsin": "B0HBQ9X7MH",
+      "familyKey": "B0HBQ9X7MH",
+      "variationCount": 21,
+      "productAgeDays": 1621,
+      "title": "cosy homeer soft stair treads non-slip carpet mat 28inx9in,10pcs black",
+      "brand": "cosy homeer",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "110761011",
+        "228013",
+        "551240",
+        "13397641",
+        "110753011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "551240",
+          "name": "building supplies"
+        },
+        {
+          "id": "13397641",
+          "name": "building materials"
+        },
+        {
+          "id": "110753011",
+          "name": "stair parts"
+        },
+        {
+          "id": "110761011",
+          "name": "treads"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 34.99,
+      "avg30": 54.67,
+      "avg90": 64.88,
+      "low365": 34.99,
+      "rating": 4.7,
+      "reviewCount": 1713,
+      "rank": 4302,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/91A4kGXgeVL.jpg",
+      "url": "https://www.amazon.com/dp/B0B2164C3H",
+      "keepa": "https://keepa.com/#!product/1-B0B2164C3H",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 148,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 69,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 8,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 65,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 18,
+        "reviews": 13,
+        "rating": 9,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0CT9TQD8D",
+      "parentAsin": "B0D26L4CB1",
+      "familyKey": "B0D26L4CB1",
+      "variationCount": 4,
+      "productAgeDays": 1042,
+      "title": "jbl tune 670nc - wireless on-ear headphones - purple",
+      "brand": "jbl",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "12097480011",
+        "172282",
+        "24046923011",
+        "172541"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "172282",
+          "name": "electronics"
+        },
+        {
+          "id": "24046923011",
+          "name": "headphones, earbuds & accessories"
+        },
+        {
+          "id": "172541",
+          "name": "headphones & earbuds"
+        },
+        {
+          "id": "12097480011",
+          "name": "on-ear headphones"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 49.95,
+      "avg30": 81.55,
+      "avg90": 92.54,
+      "low365": 49.95,
+      "rating": 4.4,
+      "reviewCount": 2543,
+      "rank": 1492,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/6151Ou7b0nL.jpg",
+      "url": "https://www.amazon.com/dp/B0CT9TQD8D",
+      "keepa": "https://keepa.com/#!product/1-B0CT9TQD8D",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 139,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 69,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 65,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 18,
+        "reviews": 15,
+        "rating": 5,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B0D6SX8VLQ",
+      "parentAsin": "B0FL8W4H7F",
+      "familyKey": "B0FL8W4H7F",
+      "variationCount": 6,
+      "productAgeDays": 442,
+      "title": "amazon echo dot max (newest model), alexa speaker with room-filling sound and nearly 2x bass, great for living rooms and medium-sized spaces, designed for alexa+, graphite",
+      "brand": "amazon",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "18238261011",
+        "172282",
+        "667846011",
+        "322215011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "172282",
+          "name": "electronics"
+        },
+        {
+          "id": "667846011",
+          "name": "home audio"
+        },
+        {
+          "id": "322215011",
+          "name": "wireless & streaming audio"
+        },
+        {
+          "id": "18238261011",
+          "name": "smart speakers"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 49.99,
+      "avg30": 68.81,
+      "avg90": 95.07,
+      "low365": 49.99,
+      "rating": 4.3,
+      "reviewCount": 6482,
+      "rank": 7,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/713I4BW4fBL.jpg",
+      "url": "https://www.amazon.com/dp/B0D6SX8VLQ",
+      "keepa": "https://keepa.com/#!product/1-B0D6SX8VLQ",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 135,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 71,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 65,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 20,
+        "reviews": 15,
+        "rating": 3,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B0FKTP17BW",
+      "parentAsin": "B0FLF5HDLC",
+      "familyKey": "B0FLF5HDLC",
+      "variationCount": 113,
+      "productAgeDays": 483,
+      "title": "tech21 evocheck with magsafe for apple iphone 17 and 18 pro electric blue",
+      "brand": "tech21",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "3081461011",
+        "2335752011",
+        "2407760011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "2335752011",
+          "name": "cell phones & accessories"
+        },
+        {
+          "id": "2407760011",
+          "name": "cases, holsters & sleeves"
+        },
+        {
+          "id": "3081461011",
+          "name": "basic cases"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 23.95,
+      "avg30": 43.28,
+      "avg90": 45.97,
+      "low365": 23.95,
+      "rating": 4.6,
+      "reviewCount": 1365,
+      "rank": 2946,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61ny2ZAMLEL.jpg",
+      "url": "https://www.amazon.com/dp/B0FKTP17BW",
+      "keepa": "https://keepa.com/#!product/1-B0FKTP17BW",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 145,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 71,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 8,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 64,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 18,
+        "reviews": 13,
+        "rating": 8,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B06XG17SZC",
+      "parentAsin": "B0HNRM11MQ",
+      "familyKey": "B0HNRM11MQ",
+      "variationCount": 30,
+      "productAgeDays": 3418,
+      "title": "heatit 7w/ft pipe heat tape with thermostat for freeze protection 40ft",
+      "brand": "heatit",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "3226899011",
+        "228013",
+        "13749581",
+        "680333011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "13749581",
+          "name": "plumbing"
+        },
+        {
+          "id": "680333011",
+          "name": "pipes, pipe fittings & accessories"
+        },
+        {
+          "id": "3226899011",
+          "name": "pipe heat cables"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 20.99,
+      "avg30": 39.95,
+      "avg90": 41.31,
+      "low365": 20.99,
+      "rating": 4.6,
+      "reviewCount": 3675,
+      "rank": 7675,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71+OHs3oxSL.jpg",
+      "url": "https://www.amazon.com/dp/B06XG17SZC",
+      "keepa": "https://keepa.com/#!product/1-B06XG17SZC",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 122,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 73,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 8,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 64,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 16,
+        "reviews": 15,
+        "rating": 8,
+        "priceTier": 0
+      }
+    },
+    {
       "asin": "B0D1TVLWPM",
       "parentAsin": "B0G1YDL2SG",
       "familyKey": "B0G1YDL2SG",
@@ -1396,6 +2897,1328 @@
         "reviews": 8,
         "rating": 8,
         "priceTier": 6
+      }
+    },
+    {
+      "asin": "B0DDLKV6G1",
+      "parentAsin": "B0FV93JJPM",
+      "familyKey": "B0FV93JJPM",
+      "variationCount": 91,
+      "productAgeDays": 825,
+      "title": "otterbox iphone 16 pro symmetry series case - spruce bark",
+      "brand": "otterbox",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "3081461011",
+        "2335752011",
+        "2407760011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "2335752011",
+          "name": "cell phones & accessories"
+        },
+        {
+          "id": "2407760011",
+          "name": "cases, holsters & sleeves"
+        },
+        {
+          "id": "3081461011",
+          "name": "basic cases"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 21.2,
+      "avg30": 38.71,
+      "avg90": 42.42,
+      "low365": 17.85,
+      "rating": 4.3,
+      "reviewCount": 7507,
+      "rank": 550,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61S9fS0QnQL.jpg",
+      "url": "https://www.amazon.com/dp/B0DDLKV6G1",
+      "keepa": "https://keepa.com/#!product/1-B0DDLKV6G1",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 152,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 75,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 8,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 63,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 20,
+        "reviews": 15,
+        "rating": 3,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0DCX23C77",
+      "parentAsin": "B0HT15BF1Y",
+      "familyKey": "B0HT15BF1Y",
+      "variationCount": 209,
+      "productAgeDays": 770,
+      "title": "popsockets iphone 14 pro phone case with magsafe, wireless charging compatible, brown - amber",
+      "brand": "popsockets",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "3081461011",
+        "2335752011",
+        "2407760011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "2335752011",
+          "name": "cell phones & accessories"
+        },
+        {
+          "id": "2407760011",
+          "name": "cases, holsters & sleeves"
+        },
+        {
+          "id": "3081461011",
+          "name": "basic cases"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 22.55,
+      "avg30": 35.65,
+      "avg90": 44.52,
+      "low365": 12.19,
+      "rating": 4.5,
+      "reviewCount": 1692,
+      "rank": 1765,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/417N9r6BIaL.jpg",
+      "url": "https://www.amazon.com/dp/B0DCX23C77",
+      "keepa": "https://keepa.com/#!product/1-B0DCX23C77",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 152,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 74,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 8,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 63,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 18,
+        "reviews": 13,
+        "rating": 7,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0HBQ3XXQ7",
+      "parentAsin": "B0HWCJQDGY",
+      "familyKey": "B0HWCJQDGY",
+      "variationCount": 1,
+      "productAgeDays": 139,
+      "title": "hafuloky tire inflator portable air compressor, 150 psi electric air pump with digital gauge & led light, 3x faster air pump for car, motorcycle, bicycle and more",
+      "brand": "hafuloky",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "155346011",
+        "15684181",
+        "15706571",
+        "15706581"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "15684181",
+          "name": "automotive"
+        },
+        {
+          "id": "15706571",
+          "name": "tires & wheels"
+        },
+        {
+          "id": "15706581",
+          "name": "accessories & parts"
+        },
+        {
+          "id": "155346011",
+          "name": "air compressors & inflators"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 35.99,
+      "avg30": 103.25,
+      "avg90": 103.25,
+      "low365": 35.99,
+      "rating": 4.8,
+      "reviewCount": 339,
+      "rank": 1414,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71pcJ1CongL.jpg",
+      "url": "https://www.amazon.com/dp/B0HBQ3XXQ7",
+      "keepa": "https://keepa.com/#!product/1-B0HBQ3XXQ7",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.540Z",
+      "priceValidationWarning": null,
+      "dealScore": 151,
+      "scoreBreakdown": {
+        "rating": 24,
+        "discount": 97,
+        "rank": 30,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 63,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 18,
+        "reviews": 8,
+        "rating": 10,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B0DP6NV9XQ",
+      "parentAsin": "B0D9JSJH8L",
+      "familyKey": "B0D9JSJH8L",
+      "variationCount": 53,
+      "productAgeDays": 693,
+      "title": "mixsuper liner 420d oxford car cover for chevy tahoe 2007-2027",
+      "brand": "mixsuper liner",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "15735581",
+        "15684181",
+        "15857511",
+        "15857521"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "15684181",
+          "name": "automotive"
+        },
+        {
+          "id": "15857511",
+          "name": "exterior accessories"
+        },
+        {
+          "id": "15857521",
+          "name": "covers"
+        },
+        {
+          "id": "15735581",
+          "name": "full car covers"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 22.65,
+      "avg30": 44.47,
+      "avg90": 46.99,
+      "low365": 22.65,
+      "rating": 4.5,
+      "reviewCount": 1261,
+      "rank": 4706,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61MPp2rzRbL.jpg",
+      "url": "https://www.amazon.com/dp/B0DP6NV9XQ",
+      "keepa": "https://keepa.com/#!product/1-B0DP6NV9XQ",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 150,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 77,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 8,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 63,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 18,
+        "reviews": 13,
+        "rating": 7,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0DFWQD37M",
+      "parentAsin": "B0DQLJ91BK",
+      "familyKey": "B0DQLJ91BK",
+      "variationCount": 45,
+      "productAgeDays": 749,
+      "title": "cholila cover insulated backflow preventer pipe pouch, 18w x 34h in, khaki",
+      "brand": "cholila cover",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "495370",
+        "228013",
+        "551240",
+        "495346",
+        "495368"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "551240",
+          "name": "building supplies"
+        },
+        {
+          "id": "495346",
+          "name": "hvac"
+        },
+        {
+          "id": "495368",
+          "name": "weatherproofing"
+        },
+        {
+          "id": "495370",
+          "name": "pipe coverings"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 25.65,
+      "avg30": 50.58,
+      "avg90": 51.94,
+      "low365": 22.73,
+      "rating": 4.7,
+      "reviewCount": 928,
+      "rank": 3159,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81dvH9XLDGL.jpg",
+      "url": "https://www.amazon.com/dp/B0DFWQD37M",
+      "keepa": "https://keepa.com/#!product/1-B0DFWQD37M",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 149,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 75,
+        "rank": 30,
+        "reviews": 5,
+        "variationFamily": 8,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 63,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 18,
+        "reviews": 11,
+        "rating": 9,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0D83F8GF9",
+      "parentAsin": "B0HW91LR46",
+      "familyKey": "B0HW91LR46",
+      "variationCount": 5,
+      "productAgeDays": 885,
+      "title": "pankoo 40x60 hd high power adult monocular with tripod and smartphone adapter - ideal for birdwatching, hiking, traveling concerts - bak4 prism, clear colors, durable and portable",
+      "brand": "pankoo",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "3168051",
+        "172282",
+        "502394",
+        "499320"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "172282",
+          "name": "electronics"
+        },
+        {
+          "id": "502394",
+          "name": "camera & photo"
+        },
+        {
+          "id": "499320",
+          "name": "binoculars & scopes"
+        },
+        {
+          "id": "3168051",
+          "name": "monoculars"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 24.49,
+      "avg30": 33.9,
+      "avg90": 48.03,
+      "low365": 24.49,
+      "rating": 4.3,
+      "reviewCount": 5342,
+      "rank": 14,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71sFIunHKsL.jpg",
+      "url": "https://www.amazon.com/dp/B0D83F8GF9",
+      "keepa": "https://keepa.com/#!product/1-B0D83F8GF9",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 142,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 73,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 63,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 20,
+        "reviews": 15,
+        "rating": 3,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0CBFKYYBF",
+      "parentAsin": "B0HQJPQBM2",
+      "familyKey": "B0HQJPQBM2",
+      "variationCount": 17,
+      "productAgeDays": 1203,
+      "title": "toodour christmas icicle lights outdoor, 1224 led 100ft 8 modes fairy icicle string light with 204 drops, led christmas lights twinkle for holiday, party, wedding, eaves, xmas decorations (white)",
+      "brand": "toodour",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "3742221",
+        "228013",
+        "495224",
+        "495236"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "495224",
+          "name": "lighting & ceiling fans"
+        },
+        {
+          "id": "495236",
+          "name": "outdoor lighting"
+        },
+        {
+          "id": "3742221",
+          "name": "string lights"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 34.99,
+      "avg30": 50.52,
+      "avg90": 64.98,
+      "low365": 34.99,
+      "rating": 4.4,
+      "reviewCount": 6675,
+      "rank": 3109,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81UpsiYY1OL.jpg",
+      "url": "https://www.amazon.com/dp/B0CBFKYYBF",
+      "keepa": "https://keepa.com/#!product/1-B0CBFKYYBF",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 142,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 69,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 3,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 63,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 18,
+        "reviews": 15,
+        "rating": 5,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0FJQMMJCB",
+      "parentAsin": "B0HJWMZR3C",
+      "familyKey": "B0HJWMZR3C",
+      "variationCount": 34,
+      "productAgeDays": 462,
+      "title": "otterbox iphone 17 symmetry series clear case - golden bloom - green",
+      "brand": "otterbox",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "3081461011",
+        "2335752011",
+        "2407760011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "2335752011",
+          "name": "cell phones & accessories"
+        },
+        {
+          "id": "2407760011",
+          "name": "cases, holsters & sleeves"
+        },
+        {
+          "id": "3081461011",
+          "name": "basic cases"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 34.99,
+      "avg30": 54.37,
+      "avg90": 64.98,
+      "low365": 34.99,
+      "rating": 4.3,
+      "reviewCount": 3142,
+      "rank": 361,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61bpTFiaSWL.jpg",
+      "url": "https://www.amazon.com/dp/B0FJQMMJCB",
+      "keepa": "https://keepa.com/#!product/1-B0FJQMMJCB",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 141,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 69,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 8,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 63,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 20,
+        "reviews": 15,
+        "rating": 3,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0F6L8JBRB",
+      "parentAsin": "B0GHNT9H53",
+      "familyKey": "B0GHNT9H53",
+      "variationCount": 52,
+      "productAgeDays": 432,
+      "title": "328ft 1000 led christmas lights outdoor, warm white christmas tree lights",
+      "brand": "nielfoi",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "3742221",
+        "228013",
+        "495224",
+        "495236"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "495224",
+          "name": "lighting & ceiling fans"
+        },
+        {
+          "id": "495236",
+          "name": "outdoor lighting"
+        },
+        {
+          "id": "3742221",
+          "name": "string lights"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 29.99,
+      "avg30": 57.12,
+      "avg90": 54.43,
+      "low365": 29.99,
+      "rating": 4.5,
+      "reviewCount": 1066,
+      "rank": 1893,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81gv1ETa+QL.jpg",
+      "url": "https://www.amazon.com/dp/B0F6L8JBRB",
+      "keepa": "https://keepa.com/#!product/1-B0F6L8JBRB",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 140,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 67,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 8,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 63,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 18,
+        "reviews": 13,
+        "rating": 7,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0GFQH35ZY",
+      "parentAsin": "B0HDRF9XNV",
+      "familyKey": "B0HDRF9XNV",
+      "variationCount": 4,
+      "productAgeDays": 97,
+      "title": "amazon echo dot (newest model), compact smart speaker with brilliant sound and smart home hub, great for apartments, bedrooms, home offices, designed for alexa+, glacier white",
+      "brand": "amazon",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "3236451011",
+        "12097482011",
+        "18238261011",
+        "172282",
+        "667846011",
+        "172563"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "172282",
+          "name": "electronics"
+        },
+        {
+          "id": "667846011",
+          "name": "home audio"
+        },
+        {
+          "id": "172563",
+          "name": "speakers"
+        },
+        {
+          "id": "3236451011",
+          "name": "bookshelf speakers"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 49.99,
+      "avg30": 63.2,
+      "avg90": 269.16,
+      "low365": 49.99,
+      "rating": 4.5,
+      "reviewCount": 270,
+      "rank": 19,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71ZuipOZ5YL.jpg",
+      "url": "https://www.amazon.com/dp/B0GFQH35ZY",
+      "keepa": "https://keepa.com/#!product/1-B0GFQH35ZY",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.539Z",
+      "priceValidationWarning": null,
+      "dealScore": 174,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 122,
+        "rank": 30,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 62,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 20,
+        "reviews": 8,
+        "rating": 7,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B0FB3D9XTF",
+      "parentAsin": "B0D2QYKF6C",
+      "familyKey": "B0D2QYKF6C",
+      "variationCount": 17,
+      "productAgeDays": 265,
+      "title": "modern table lamps set of 2 for living room 23.75\" bedroom nightstand lamps",
+      "brand": "g-safava",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "1063296",
+        "228013",
+        "495224",
+        "3736561"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "495224",
+          "name": "lighting & ceiling fans"
+        },
+        {
+          "id": "3736561",
+          "name": "lamps & shades"
+        },
+        {
+          "id": "1063296",
+          "name": "table lamps"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 39.99,
+      "avg30": 56.15,
+      "avg90": 74.39,
+      "low365": 39.99,
+      "rating": 4.6,
+      "reviewCount": 3194,
+      "rank": 11903,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71gkJp5dKUL.jpg",
+      "url": "https://www.amazon.com/dp/B0FB3D9XTF",
+      "keepa": "https://keepa.com/#!product/1-B0FB3D9XTF",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 105,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 69,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 3,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 62,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 15,
+        "rating": 8,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B0GC558YCT",
+      "parentAsin": "B0HR4TFWJX",
+      "familyKey": "B0HR4TFWJX",
+      "variationCount": 8,
+      "productAgeDays": 275,
+      "title": "gueray portable cd player bluetooth 5.3, hi-fi speaker,4000mah battery",
+      "brand": "gueray",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "465608",
+        "172282",
+        "172623"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "172282",
+          "name": "electronics"
+        },
+        {
+          "id": "172623",
+          "name": "portable audio & video"
+        },
+        {
+          "id": "465608",
+          "name": "portable cd players"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 29.99,
+      "avg30": 56.74,
+      "avg90": 67.93,
+      "low365": 29.99,
+      "rating": 4.3,
+      "reviewCount": 4587,
+      "rank": 2110,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71qJ5Qn8oOL.jpg",
+      "url": "https://www.amazon.com/dp/B0GC558YCT",
+      "keepa": "https://keepa.com/#!product/1-B0GC558YCT",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.541Z",
+      "priceValidationWarning": null,
+      "dealScore": 147,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 83,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 3,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 61,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 18,
+        "reviews": 15,
+        "rating": 3,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0CTCHPVPM",
+      "parentAsin": "B0HLL8WJ6J",
+      "familyKey": "B0HLL8WJ6J",
+      "variationCount": 56,
+      "productAgeDays": 998,
+      "title": "reniteco magnetic socket organizer set, 6-piece 1/4” 3/8” 1/2” socket rails",
+      "brand": "reniteco",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "15709201",
+        "15684181",
+        "15706941"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "15684181",
+          "name": "automotive"
+        },
+        {
+          "id": "15706941",
+          "name": "tools & equipment"
+        },
+        {
+          "id": "15709201",
+          "name": "tool trays"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 26.99,
+      "avg30": 49.4,
+      "avg90": 52.46,
+      "low365": 26.99,
+      "rating": 4.5,
+      "reviewCount": 747,
+      "rank": 1819,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81kOBwhJRyL.jpg",
+      "url": "https://www.amazon.com/dp/B0CTCHPVPM",
+      "keepa": "https://keepa.com/#!product/1-B0CTCHPVPM",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 145,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 72,
+        "rank": 30,
+        "reviews": 5,
+        "variationFamily": 8,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 61,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 18,
+        "reviews": 11,
+        "rating": 7,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0H1H9JY1N",
+      "parentAsin": "B0HHJ418TZ",
+      "familyKey": "B0HHJ418TZ",
+      "variationCount": 24,
+      "productAgeDays": 212,
+      "title": "1500 led cluster lights with remote, christmas tree lights warm white",
+      "brand": "bossern",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "3742221",
+        "228013",
+        "495224",
+        "495236"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "495224",
+          "name": "lighting & ceiling fans"
+        },
+        {
+          "id": "495236",
+          "name": "outdoor lighting"
+        },
+        {
+          "id": "3742221",
+          "name": "string lights"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 24.99,
+      "avg30": 45.99,
+      "avg90": 52.8,
+      "low365": 24.99,
+      "rating": 4.5,
+      "reviewCount": 574,
+      "rank": 1571,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81pQYTMsWxL.jpg",
+      "url": "https://www.amazon.com/dp/B0H1H9JY1N",
+      "keepa": "https://keepa.com/#!product/1-B0H1H9JY1N",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 144,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 79,
+        "rank": 30,
+        "reviews": 5,
+        "variationFamily": 8,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 61,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 18,
+        "reviews": 11,
+        "rating": 7,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0FLF6M6QN",
+      "parentAsin": "B0FV92F9N3",
+      "familyKey": "B0FV92F9N3",
+      "variationCount": 4,
+      "productAgeDays": 495,
+      "title": "16x50 binoculars for adults high powered, professional optics binoculars for bird watching, hd fmc bak4 prism lens, waterproof & fogproof for hunting traveling",
+      "brand": "bossdun",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "297842",
+        "172282",
+        "502394",
+        "499320"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "172282",
+          "name": "electronics"
+        },
+        {
+          "id": "502394",
+          "name": "camera & photo"
+        },
+        {
+          "id": "499320",
+          "name": "binoculars & scopes"
+        },
+        {
+          "id": "297842",
+          "name": "binoculars"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 29.99,
+      "avg30": 56.61,
+      "avg90": 58.66,
+      "low365": 29.99,
+      "rating": 4.4,
+      "reviewCount": 1150,
+      "rank": 1087,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71d09eTEpbL.jpg",
+      "url": "https://www.amazon.com/dp/B0FLF6M6QN",
+      "keepa": "https://keepa.com/#!product/1-B0FLF6M6QN",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 138,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 73,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 61,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 18,
+        "reviews": 13,
+        "rating": 5,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0HB58RPGH",
+      "parentAsin": "B0FR36STL4",
+      "familyKey": "B0FR36STL4",
+      "variationCount": 2,
+      "productAgeDays": 90,
+      "title": "permanent outdoor lights 100ft rgb+ic+w led christmas lights 100+ modes",
+      "brand": "jeryyen",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "495236",
+        "228013",
+        "495224"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "495224",
+          "name": "lighting & ceiling fans"
+        },
+        {
+          "id": "495236",
+          "name": "outdoor lighting"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 50,
+      "avg30": 82.66,
+      "avg90": 164.63,
+      "low365": 50,
+      "rating": 4.4,
+      "reviewCount": 2439,
+      "rank": 19016,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81oZ6ridqpL.jpg",
+      "url": "https://www.amazon.com/dp/B0HB58RPGH",
+      "keepa": "https://keepa.com/#!product/1-B0HB58RPGH",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.539Z",
+      "priceValidationWarning": null,
+      "dealScore": 136,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 104,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 61,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 15,
+        "rating": 5,
+        "priceTier": 4
+      }
+    },
+    {
+      "asin": "B0H33FLKDP",
+      "parentAsin": "B0HJ47S558",
+      "familyKey": "B0HJ47S558",
+      "variationCount": 5,
+      "productAgeDays": 97,
+      "title": "smart watch for men women, 1.27\" hd smartwatch (answer/make calls), 2 bands",
+      "brand": "aeac",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "7939901011",
+        "172282",
+        "10048700011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "172282",
+          "name": "electronics"
+        },
+        {
+          "id": "10048700011",
+          "name": "wearable technology"
+        },
+        {
+          "id": "7939901011",
+          "name": "smartwatches"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 49.98,
+      "avg30": 88.8,
+      "avg90": 96.26,
+      "low365": 49.98,
+      "rating": 4.3,
+      "reviewCount": 1618,
+      "rank": 4367,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/711FMu6fHQL.jpg",
+      "url": "https://www.amazon.com/dp/B0H33FLKDP",
+      "keepa": "https://keepa.com/#!product/1-B0H33FLKDP",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 133,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 72,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 61,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 18,
+        "reviews": 13,
+        "rating": 3,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B0HHDPCFN4",
+      "parentAsin": "B0HVJD7YLV",
+      "familyKey": "B0HVJD7YLV",
+      "variationCount": 1,
+      "productAgeDays": 102,
+      "title": "gjosyoi tire inflator portable air compressor, 150psi cordless air pump with digital pressure gauge, 2x faster tire inflator for cars, motors, bikes, balls",
+      "brand": "gjosyoi",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "155346011",
+        "15684181",
+        "15706571",
+        "15706581"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "15684181",
+          "name": "automotive"
+        },
+        {
+          "id": "15706571",
+          "name": "tires & wheels"
+        },
+        {
+          "id": "15706581",
+          "name": "accessories & parts"
+        },
+        {
+          "id": "155346011",
+          "name": "air compressors & inflators"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 37.99,
+      "avg30": 46.15,
+      "avg90": 71.21,
+      "low365": 37.99,
+      "rating": 4.9,
+      "reviewCount": 291,
+      "rank": 6478,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71twiFSn8PL.jpg",
+      "url": "https://www.amazon.com/dp/B0HHDPCFN4",
+      "keepa": "https://keepa.com/#!product/1-B0HHDPCFN4",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 93,
+      "scoreBreakdown": {
+        "rating": 24,
+        "discount": 69,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 61,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 16,
+        "reviews": 8,
+        "rating": 10,
+        "priceTier": 2
       }
     },
     {
@@ -1629,6 +4452,1294 @@
       }
     },
     {
+      "asin": "B0CQRBRBMR",
+      "parentAsin": "B0CT49NJFL",
+      "familyKey": "B0CT49NJFL",
+      "variationCount": 11,
+      "productAgeDays": 1045,
+      "title": "otterbox defender hülle für samsung galaxy s24, stoßfest, sturzsicher, ultra-robust, schützende hülle, 5x getestet nach militärstandard, schwarz",
+      "brand": "otterbox",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "3081461011",
+        "2335752011",
+        "2407760011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "2335752011",
+          "name": "cell phones & accessories"
+        },
+        {
+          "id": "2407760011",
+          "name": "cases, holsters & sleeves"
+        },
+        {
+          "id": "3081461011",
+          "name": "basic cases"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 24.99,
+      "avg30": 57.41,
+      "avg90": 80.03,
+      "low365": 24.99,
+      "rating": 4.6,
+      "reviewCount": 747,
+      "rank": 6430,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71OaQK3burL.jpg",
+      "url": "https://www.amazon.com/dp/B0CQRBRBMR",
+      "keepa": "https://keepa.com/#!product/1-B0CQRBRBMR",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.540Z",
+      "priceValidationWarning": null,
+      "dealScore": 142,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 103,
+        "rank": 0,
+        "reviews": 5,
+        "variationFamily": 3,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 60,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 16,
+        "reviews": 11,
+        "rating": 8,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0H1C2CR1J",
+      "parentAsin": "B0HD71N3NC",
+      "familyKey": "B0HD71N3NC",
+      "variationCount": 7,
+      "productAgeDays": 128,
+      "title": "2 pack 12×5ft 360 led christmas net lights outdoor mesh lights waterproof",
+      "brand": "brightown",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "3742221",
+        "228013",
+        "495224",
+        "495236"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "495224",
+          "name": "lighting & ceiling fans"
+        },
+        {
+          "id": "495236",
+          "name": "outdoor lighting"
+        },
+        {
+          "id": "3742221",
+          "name": "string lights"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 25.99,
+      "avg30": 56.44,
+      "avg90": 59.66,
+      "low365": 25.99,
+      "rating": 4.3,
+      "reviewCount": 1063,
+      "rank": 4710,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81Sholf+BjL.jpg",
+      "url": "https://www.amazon.com/dp/B0H1C2CR1J",
+      "keepa": "https://keepa.com/#!product/1-B0H1C2CR1J",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.541Z",
+      "priceValidationWarning": null,
+      "dealScore": 145,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 84,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 59,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 18,
+        "reviews": 13,
+        "rating": 3,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0F142PNJK",
+      "parentAsin": "B0HJ8FSXNC",
+      "familyKey": "B0HJ8FSXNC",
+      "variationCount": 21,
+      "productAgeDays": 94,
+      "title": "flvoecn 164ft 1512led christmas lights 8 modes plug in timer dimmable christmas decorations outdoor waterproof string lights for roof garden holiday wedding party (multicolor)",
+      "brand": "flvoecn",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "3742221",
+        "228013",
+        "495224",
+        "495236"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "495224",
+          "name": "lighting & ceiling fans"
+        },
+        {
+          "id": "495236",
+          "name": "outdoor lighting"
+        },
+        {
+          "id": "3742221",
+          "name": "string lights"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 39.55,
+      "avg30": 74.12,
+      "avg90": 88.28,
+      "low365": 39.55,
+      "rating": 4.3,
+      "reviewCount": 1434,
+      "rank": 8021,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/91Tp9cLMtTL.jpg",
+      "url": "https://www.amazon.com/dp/B0F142PNJK",
+      "keepa": "https://keepa.com/#!product/1-B0F142PNJK",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.541Z",
+      "priceValidationWarning": null,
+      "dealScore": 121,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 82,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 8,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 59,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 16,
+        "reviews": 13,
+        "rating": 3,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B0CHYHBFHJ",
+      "parentAsin": "B0F328G53T",
+      "familyKey": "B0F328G53T",
+      "variationCount": 18,
+      "productAgeDays": 1135,
+      "title": "xurisen 1280 led 132ft christmas lights outdoor with 240 drops 8 modes curtain fairy lights plug in waterproof timer memory function string lights for christmas holiday wedding party decor",
+      "brand": "xurisen",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "3742221",
+        "228013",
+        "495224",
+        "495236"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "495224",
+          "name": "lighting & ceiling fans"
+        },
+        {
+          "id": "495236",
+          "name": "outdoor lighting"
+        },
+        {
+          "id": "3742221",
+          "name": "string lights"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 42.99,
+      "avg30": 68.44,
+      "avg90": 80.22,
+      "low365": 42.99,
+      "rating": 4.4,
+      "reviewCount": 2079,
+      "rank": 12311,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/91GYrTCT9dL.jpg",
+      "url": "https://www.amazon.com/dp/B0CHYHBFHJ",
+      "keepa": "https://keepa.com/#!product/1-B0CHYHBFHJ",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 112,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 69,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 3,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 59,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 15,
+        "rating": 5,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B0F6N31X81",
+      "parentAsin": "B0DCHLFY6H",
+      "familyKey": "B0DCHLFY6H",
+      "variationCount": 88,
+      "productAgeDays": 571,
+      "title": "sksafety fr shirts for men, 7 oz hi vis flame resistant welding work shirt",
+      "brand": "sksafety",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "9764734011",
+        "228013",
+        "3180231",
+        "486555011",
+        "7459501011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "3180231",
+          "name": "safety & security"
+        },
+        {
+          "id": "486555011",
+          "name": "personal protective equipment"
+        },
+        {
+          "id": "7459501011",
+          "name": "protective workwear"
+        },
+        {
+          "id": "9764728011",
+          "name": "safety apparel"
+        },
+        {
+          "id": "9764734011",
+          "name": "shirts"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 28,
+      "avg30": 48.75,
+      "avg90": 53.57,
+      "low365": 28,
+      "rating": 4.5,
+      "reviewCount": 540,
+      "rank": 9218,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61yo8ng2xAL.jpg",
+      "url": "https://www.amazon.com/dp/B0F6N31X81",
+      "keepa": "https://keepa.com/#!product/1-B0F6N31X81",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 109,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 71,
+        "rank": 0,
+        "reviews": 5,
+        "variationFamily": 8,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 59,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 16,
+        "reviews": 11,
+        "rating": 7,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0FPM87MCD",
+      "parentAsin": "B0BXXFVLDM",
+      "familyKey": "B0BXXFVLDM",
+      "variationCount": 18,
+      "productAgeDays": 428,
+      "title": "fuloon chandelier lamp shades, clip on small sconce lamp shades, suit for candelabra bulbs in modern/european/french country/farmhouse decoration, 3.5x4.3x4.9 in(6 pack, chiffon green painted)",
+      "brand": "fuloon",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "10727221",
+        "228013",
+        "495224",
+        "3736561"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "495224",
+          "name": "lighting & ceiling fans"
+        },
+        {
+          "id": "3736561",
+          "name": "lamps & shades"
+        },
+        {
+          "id": "10727221",
+          "name": "lamp shades"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 21.49,
+      "avg30": 35.42,
+      "avg90": 40.46,
+      "low365": 21.49,
+      "rating": 4.7,
+      "reviewCount": 1588,
+      "rank": 24004,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71qOBjnQyYL.jpg",
+      "url": "https://www.amazon.com/dp/B0FPM87MCD",
+      "keepa": "https://keepa.com/#!product/1-B0FPM87MCD",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 109,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 70,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 3,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 59,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 13,
+        "rating": 9,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0DF7KT5V2",
+      "parentAsin": "B0DP3WW6LL",
+      "familyKey": "B0DP3WW6LL",
+      "variationCount": 2,
+      "productAgeDays": 235,
+      "title": "minetom 164ft 2000 led cluster christmas tree lights outdoor firecrackers string, 12 modes timer remote waterproof plug-in twinkle fairy for xmas tree garland party",
+      "brand": "minetom",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "3742221",
+        "228013",
+        "495224",
+        "495236"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "495224",
+          "name": "lighting & ceiling fans"
+        },
+        {
+          "id": "495236",
+          "name": "outdoor lighting"
+        },
+        {
+          "id": "3742221",
+          "name": "string lights"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 39.99,
+      "avg30": 74.57,
+      "avg90": 79.6,
+      "low365": 39.99,
+      "rating": 4.4,
+      "reviewCount": 2971,
+      "rank": 14772,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/91edVTeFdnL.jpg",
+      "url": "https://www.amazon.com/dp/B0DF7KT5V2",
+      "keepa": "https://keepa.com/#!product/1-B0DF7KT5V2",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 106,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 74,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 59,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 15,
+        "rating": 5,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B0919N6FVF",
+      "parentAsin": "B095NX37ZS",
+      "familyKey": "B095NX37ZS",
+      "variationCount": 5,
+      "productAgeDays": 2015,
+      "title": "carodi latest nappa leather car steering wheel cover, stylish non-slip leather car interior 15 inches universal black(red and blue signs)",
+      "brand": "carodi",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "15737161",
+        "15684181",
+        "15857501",
+        "15737141"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "15684181",
+          "name": "automotive"
+        },
+        {
+          "id": "15857501",
+          "name": "interior accessories"
+        },
+        {
+          "id": "15737141",
+          "name": "steering wheels & accessories"
+        },
+        {
+          "id": "15737161",
+          "name": "steering covers"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 23.99,
+      "avg30": 50.47,
+      "avg90": 73.59,
+      "low365": 23.99,
+      "rating": 4.6,
+      "reviewCount": 1356,
+      "rank": 23129,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61Xz2i6u45L.jpg",
+      "url": "https://www.amazon.com/dp/B0919N6FVF",
+      "keepa": "https://keepa.com/#!product/1-B0919N6FVF",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.540Z",
+      "priceValidationWarning": null,
+      "dealScore": 142,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 101,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 58,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 13,
+        "rating": 8,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0GTP4L6D3",
+      "parentAsin": "B0H8HCL6PW",
+      "familyKey": "B0H8HCL6PW",
+      "variationCount": 81,
+      "productAgeDays": 201,
+      "title": "konreco fr shirts for men 7.5oz button down durable workwear nfpa2112 hrc2",
+      "brand": "konreco",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "9764734011",
+        "228013",
+        "3180231",
+        "486555011",
+        "7459501011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "3180231",
+          "name": "safety & security"
+        },
+        {
+          "id": "486555011",
+          "name": "personal protective equipment"
+        },
+        {
+          "id": "7459501011",
+          "name": "protective workwear"
+        },
+        {
+          "id": "9764728011",
+          "name": "safety apparel"
+        },
+        {
+          "id": "9764734011",
+          "name": "shirts"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 22.49,
+      "avg30": 39.34,
+      "avg90": 43.1,
+      "low365": 22.49,
+      "rating": 4.6,
+      "reviewCount": 1050,
+      "rank": 23618,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81R5p6Q-WIL.jpg",
+      "url": "https://www.amazon.com/dp/B0GTP4L6D3",
+      "keepa": "https://keepa.com/#!product/1-B0GTP4L6D3",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 112,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 71,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 8,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 58,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 13,
+        "rating": 8,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0HJ85L58Z",
+      "parentAsin": "B0HTSVBH18",
+      "familyKey": "B0HTSVBH18",
+      "variationCount": 3,
+      "productAgeDays": 98,
+      "title": "mtnte  labor saving arm, 2 pack furniture jack lifter tool, black/amber",
+      "brand": "mtnte",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "553518",
+        "228013",
+        "551240",
+        "553516"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "551240",
+          "name": "building supplies"
+        },
+        {
+          "id": "553516",
+          "name": "material handling"
+        },
+        {
+          "id": "553518",
+          "name": "drywall lifts"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 35.99,
+      "avg30": 50.91,
+      "avg90": 89.97,
+      "low365": 35.99,
+      "rating": 4.3,
+      "reviewCount": 533,
+      "rank": 8847,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61AlQrpQD8L.jpg",
+      "url": "https://www.amazon.com/dp/B0HJ85L58Z",
+      "keepa": "https://keepa.com/#!product/1-B0HJ85L58Z",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.540Z",
+      "priceValidationWarning": null,
+      "dealScore": 115,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 89,
+        "rank": 0,
+        "reviews": 5,
+        "variationFamily": 0,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 57,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 16,
+        "reviews": 11,
+        "rating": 3,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B0F5VY5X21",
+      "parentAsin": "B0GXTQMLZ3",
+      "familyKey": "B0GXTQMLZ3",
+      "variationCount": 5,
+      "productAgeDays": 579,
+      "title": "brizled 16 pack fence solar lights, color changing christmas outdoor lights",
+      "brand": "brizled",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "5486437011",
+        "228013",
+        "495224",
+        "495236",
+        "553784"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "495224",
+          "name": "lighting & ceiling fans"
+        },
+        {
+          "id": "495236",
+          "name": "outdoor lighting"
+        },
+        {
+          "id": "553784",
+          "name": "landscape lighting"
+        },
+        {
+          "id": "5486437011",
+          "name": "deck lights"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 29.99,
+      "avg30": 57.74,
+      "avg90": 67.16,
+      "low365": 29.99,
+      "rating": 4.4,
+      "reviewCount": 539,
+      "rank": 7515,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81egY-iL4kL.jpg",
+      "url": "https://www.amazon.com/dp/B0F5VY5X21",
+      "keepa": "https://keepa.com/#!product/1-B0F5VY5X21",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.541Z",
+      "priceValidationWarning": null,
+      "dealScore": 113,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 83,
+        "rank": 0,
+        "reviews": 5,
+        "variationFamily": 0,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 57,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 16,
+        "reviews": 11,
+        "rating": 5,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0D8S7HZ8R",
+      "parentAsin": "B098746B66",
+      "familyKey": "B098746B66",
+      "variationCount": 61,
+      "productAgeDays": 709,
+      "title": "aootoch 10 pack 6.3 inch cabinet handles gold cabinet pulls kitchen cabinet handles kitchen cabinet hardware kitchen handles for cabinets gold pulls for cabinets",
+      "brand": "aootoch",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "511260",
+        "228013",
+        "511228",
+        "2380871011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "511228",
+          "name": "hardware"
+        },
+        {
+          "id": "2380871011",
+          "name": "cabinet hardware"
+        },
+        {
+          "id": "511260",
+          "name": "pulls"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 20.95,
+      "avg30": 39.82,
+      "avg90": 41.2,
+      "low365": 20.95,
+      "rating": 4.7,
+      "reviewCount": 732,
+      "rank": 24541,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61UdMxiOZiL.jpg",
+      "url": "https://www.amazon.com/dp/B0D8S7HZ8R",
+      "keepa": "https://keepa.com/#!product/1-B0D8S7HZ8R",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 112,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 73,
+        "rank": 0,
+        "reviews": 5,
+        "variationFamily": 8,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 57,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 11,
+        "rating": 9,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0CMXCR8WJ",
+      "parentAsin": "B0HDYC6SFM",
+      "familyKey": "B0HDYC6SFM",
+      "variationCount": 6,
+      "productAgeDays": 1067,
+      "title": "240w 180w 19.5v 12.31a ac adapter compatible with dell alienware 15 17 r1 r2 r3 r4 r5 m17x m18x x51 g3 g5 g7 precision 7710 7730 7520 7540 m6800 alienware laptop charger power supply cord​",
+      "brand": "ytech",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "11041841",
+        "172282",
+        "541966",
+        "3011391011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "172282",
+          "name": "electronics"
+        },
+        {
+          "id": "541966",
+          "name": "computers & accessories"
+        },
+        {
+          "id": "3011391011",
+          "name": "laptop accessories"
+        },
+        {
+          "id": "11041841",
+          "name": "chargers & adapters"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 29.99,
+      "avg30": 53.6,
+      "avg90": 57.32,
+      "low365": 29.99,
+      "rating": 4.3,
+      "reviewCount": 1556,
+      "rank": 7568,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71mRhoK09eL.jpg",
+      "url": "https://www.amazon.com/dp/B0CMXCR8WJ",
+      "keepa": "https://keepa.com/#!product/1-B0CMXCR8WJ",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 110,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 71,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 57,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 16,
+        "reviews": 13,
+        "rating": 3,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0DTHT4KHT",
+      "parentAsin": "B0DYFG7YGT",
+      "familyKey": "B0DYFG7YGT",
+      "variationCount": 15,
+      "productAgeDays": 677,
+      "title": "otterbox symmetry series clear case with magnets for samsung galaxy s25 ultra, shockproof, anti-drop, slim, supports 3x more drops than military standard, pink",
+      "brand": "otterbox",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "3081461011",
+        "2335752011",
+        "2407760011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "2335752011",
+          "name": "cell phones & accessories"
+        },
+        {
+          "id": "2407760011",
+          "name": "cases, holsters & sleeves"
+        },
+        {
+          "id": "3081461011",
+          "name": "basic cases"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 29.99,
+      "avg30": 46.67,
+      "avg90": 62.64,
+      "low365": 29.99,
+      "rating": 4.6,
+      "reviewCount": 283,
+      "rank": 8170,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71t+bT6SaZL.jpg",
+      "url": "https://www.amazon.com/dp/B0DTHT4KHT",
+      "keepa": "https://keepa.com/#!product/1-B0DTHT4KHT",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 107,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 78,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 3,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 57,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 16,
+        "reviews": 8,
+        "rating": 8,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0G29KDRW7",
+      "parentAsin": "B0DKDRWBSZ",
+      "familyKey": "B0DKDRWBSZ",
+      "variationCount": 8,
+      "productAgeDays": 342,
+      "title": "reyokale 22.4” set of 2 modern table lamps for living room with usb c+a",
+      "brand": "reyokale",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "1063296",
+        "228013",
+        "495224",
+        "3736561"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "495224",
+          "name": "lighting & ceiling fans"
+        },
+        {
+          "id": "3736561",
+          "name": "lamps & shades"
+        },
+        {
+          "id": "1063296",
+          "name": "table lamps"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 44.99,
+      "avg30": 78.69,
+      "avg90": 84.11,
+      "low365": 41.99,
+      "rating": 4.7,
+      "reviewCount": 1013,
+      "rank": 31950,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71pl+zsU7dL.jpg",
+      "url": "https://www.amazon.com/dp/B0G29KDRW7",
+      "keepa": "https://keepa.com/#!product/1-B0G29KDRW7",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 105,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 69,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 3,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 57,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 8,
+        "reviews": 13,
+        "rating": 9,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B0HH9BYD4R",
+      "parentAsin": "B0HRRJHRL9",
+      "familyKey": "B0HRRJHRL9",
+      "variationCount": 3,
+      "productAgeDays": 96,
+      "title": "cxk bone conduction headphones bluetooth 6.0 open ear wireless with mic",
+      "brand": "cxk",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "99530371011",
+        "172282",
+        "24046923011",
+        "172541"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "172282",
+          "name": "electronics"
+        },
+        {
+          "id": "24046923011",
+          "name": "headphones, earbuds & accessories"
+        },
+        {
+          "id": "172541",
+          "name": "headphones & earbuds"
+        },
+        {
+          "id": "99530371011",
+          "name": "open-ear headphones"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 27.99,
+      "avg30": 34.19,
+      "avg90": 54.32,
+      "low365": 27.99,
+      "rating": 4.4,
+      "reviewCount": 429,
+      "rank": 4587,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/51vu9A91dvL.jpg",
+      "url": "https://www.amazon.com/dp/B0HH9BYD4R",
+      "keepa": "https://keepa.com/#!product/1-B0HH9BYD4R",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 124,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 72,
+        "rank": 30,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 56,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 18,
+        "reviews": 8,
+        "rating": 5,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B09H3JCGVV",
+      "parentAsin": "B09H4G7BRF",
+      "familyKey": "B09H4G7BRF",
+      "variationCount": 12,
+      "productAgeDays": 1905,
+      "title": "rust-oleum milk paint classic white finish",
+      "brand": "rust-oleum",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "13399641",
+        "228013",
+        "228899",
+        "13399631"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "228899",
+          "name": "paint, wall treatments & supplies"
+        },
+        {
+          "id": "13399631",
+          "name": "paint & primer"
+        },
+        {
+          "id": "13399641",
+          "name": "interior & exterior house paint"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 21.86,
+      "avg30": 45.97,
+      "avg90": 44.06,
+      "low365": 21.86,
+      "rating": 4.6,
+      "reviewCount": 6878,
+      "rank": 29122,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/51nfp2v+tIL.jpg",
+      "url": "https://www.amazon.com/dp/B09H3JCGVV",
+      "keepa": "https://keepa.com/#!product/1-B09H3JCGVV",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 119,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 75,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 3,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 56,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 8,
+        "reviews": 15,
+        "rating": 8,
+        "priceTier": 0
+      }
+    },
+    {
       "asin": "B0HGR7Z817",
       "parentAsin": "B0HLFRFXFF",
       "familyKey": "B0HLFRFXFF",
@@ -1701,6 +5812,840 @@
         "reviews": 0,
         "rating": 8,
         "priceTier": 2
+      }
+    },
+    {
+      "asin": "B0HGBP6VMC",
+      "parentAsin": "B0HM7J35KP",
+      "familyKey": "B0HM7J35KP",
+      "variationCount": 6,
+      "productAgeDays": 90,
+      "title": "wireless earbuds, 2026 bluetooth 5.4 headphones hifi stereo, in earphones",
+      "brand": "kuizil",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "215743398011",
+        "172282",
+        "24046923011",
+        "172541",
+        "12097478011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "172282",
+          "name": "electronics"
+        },
+        {
+          "id": "24046923011",
+          "name": "headphones, earbuds & accessories"
+        },
+        {
+          "id": "172541",
+          "name": "headphones & earbuds"
+        },
+        {
+          "id": "12097478011",
+          "name": "earbud headphones"
+        },
+        {
+          "id": "215743398011",
+          "name": "sleep earbuds"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 23.99,
+      "avg30": 71.21,
+      "avg90": 90.39,
+      "low365": 23.99,
+      "rating": 4.3,
+      "reviewCount": 5276,
+      "rank": 10837,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71dyshjvH+L.jpg",
+      "url": "https://www.amazon.com/dp/B0HGBP6VMC",
+      "keepa": "https://keepa.com/#!product/1-B0HGBP6VMC",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.539Z",
+      "priceValidationWarning": null,
+      "dealScore": 141,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 110,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 55,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 15,
+        "rating": 3,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0HJ5WHC6C",
+      "parentAsin": "B0HT3R4HHY",
+      "familyKey": "B0HT3R4HHY",
+      "variationCount": 2,
+      "productAgeDays": 93,
+      "title": "vanzon portable bluetooth speaker wireless, 24w loud sound,24h playtime",
+      "brand": "vanzon",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "7073956011",
+        "172282",
+        "172623",
+        "689637011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "172282",
+          "name": "electronics"
+        },
+        {
+          "id": "172623",
+          "name": "portable audio & video"
+        },
+        {
+          "id": "689637011",
+          "name": "portable speakers & docks"
+        },
+        {
+          "id": "7073956011",
+          "name": "portable bluetooth speakers"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 25.99,
+      "avg30": 86.34,
+      "avg90": 95.44,
+      "low365": 25.99,
+      "rating": 4.5,
+      "reviewCount": 790,
+      "rank": 23362,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71ex8-oGYLL.jpg",
+      "url": "https://www.amazon.com/dp/B0HJ5WHC6C",
+      "keepa": "https://keepa.com/#!product/1-B0HJ5WHC6C",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.539Z",
+      "priceValidationWarning": null,
+      "dealScore": 136,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 109,
+        "rank": 0,
+        "reviews": 5,
+        "variationFamily": 0,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 55,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 11,
+        "rating": 7,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0F5WM98Y1",
+      "parentAsin": "B0HG58CC45",
+      "familyKey": "B0HG58CC45",
+      "variationCount": 53,
+      "productAgeDays": 586,
+      "title": "scitoo d710-7583 disc brake pads set semi-metal front brake pads w/hardware",
+      "brand": "scitoo",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "15721811",
+        "15684181",
+        "15719731",
+        "15721631"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "15684181",
+          "name": "automotive"
+        },
+        {
+          "id": "15719731",
+          "name": "replacement parts"
+        },
+        {
+          "id": "15721631",
+          "name": "brake system"
+        },
+        {
+          "id": "15721811",
+          "name": "brake pads"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 20.03,
+      "avg30": 43.82,
+      "avg90": 57.76,
+      "low365": 20.03,
+      "rating": 4.5,
+      "reviewCount": 779,
+      "rank": 22752,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/712VFSbLF7L.jpg",
+      "url": "https://www.amazon.com/dp/B0F5WM98Y1",
+      "keepa": "https://keepa.com/#!product/1-B0F5WM98Y1",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.540Z",
+      "priceValidationWarning": null,
+      "dealScore": 135,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 97,
+        "rank": 0,
+        "reviews": 5,
+        "variationFamily": 8,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 55,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 11,
+        "rating": 7,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0B8YLZKCY",
+      "parentAsin": "B09FLKCSSZ",
+      "familyKey": "B09FLKCSSZ",
+      "variationCount": 39,
+      "productAgeDays": 1522,
+      "title": "lingvido front car seat covers pair (2 seats) with built-in lumbar support, quilted perforated nappa faux leather waterproof bucket seat protectors for suv sedan - black & red line",
+      "brand": "lingvido",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "15736771",
+        "15684181",
+        "15857501",
+        "15736751"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "15684181",
+          "name": "automotive"
+        },
+        {
+          "id": "15857501",
+          "name": "interior accessories"
+        },
+        {
+          "id": "15736751",
+          "name": "seat covers & accessories"
+        },
+        {
+          "id": "15736771",
+          "name": "seat covers"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 45.99,
+      "avg30": 86.86,
+      "avg90": 95.61,
+      "low365": 45.99,
+      "rating": 4.3,
+      "reviewCount": 1599,
+      "rank": 24995,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81INqo9ewKL.jpg",
+      "url": "https://www.amazon.com/dp/B0B8YLZKCY",
+      "keepa": "https://keepa.com/#!product/1-B0B8YLZKCY",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 124,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 77,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 8,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 55,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 13,
+        "rating": 3,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B0DQ1RK4VX",
+      "parentAsin": "B09XBNQKXQ",
+      "familyKey": "B09XBNQKXQ",
+      "variationCount": 55,
+      "productAgeDays": 719,
+      "title": "ghostek exec iphone 16 pro max wallet case, compatible with magsafe accessories, detachable magnetic credit card holder, kickstand (6.9 inch, gray)",
+      "brand": "ghostek",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "3081461011",
+        "2335752011",
+        "2407760011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "2335752011",
+          "name": "cell phones & accessories"
+        },
+        {
+          "id": "2407760011",
+          "name": "cases, holsters & sleeves"
+        },
+        {
+          "id": "3081461011",
+          "name": "basic cases"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 29.99,
+      "avg30": 58.86,
+      "avg90": 59.6,
+      "low365": 29.99,
+      "rating": 4.3,
+      "reviewCount": 11482,
+      "rank": 15252,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61dRGEnRzkL.jpg",
+      "url": "https://www.amazon.com/dp/B0DQ1RK4VX",
+      "keepa": "https://keepa.com/#!product/1-B0DQ1RK4VX",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 116,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 74,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 8,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 55,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 15,
+        "rating": 3,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0F7L76HDF",
+      "parentAsin": "B0HVK3F6JH",
+      "familyKey": "B0HVK3F6JH",
+      "variationCount": 25,
+      "productAgeDays": 538,
+      "title": "powerty cargo cover for 2019-2025 toyota rav4, carbon fiber trunk cover privacy screen rear security shade for rav4 accessories with storage net",
+      "brand": "powerty",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "78990712011",
+        "15684181",
+        "15857501",
+        "15735551"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "15684181",
+          "name": "automotive"
+        },
+        {
+          "id": "15857501",
+          "name": "interior accessories"
+        },
+        {
+          "id": "15735551",
+          "name": "covers"
+        },
+        {
+          "id": "78990712011",
+          "name": "cargo covers"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 22.15,
+      "avg30": 35.39,
+      "avg90": 45.78,
+      "low365": 22.15,
+      "rating": 4.5,
+      "reviewCount": 882,
+      "rank": 18191,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/816t5HReBmL.jpg",
+      "url": "https://www.amazon.com/dp/B0F7L76HDF",
+      "keepa": "https://keepa.com/#!product/1-B0F7L76HDF",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 115,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 77,
+        "rank": 0,
+        "reviews": 5,
+        "variationFamily": 8,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 55,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 11,
+        "rating": 7,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B00YUU5628",
+      "parentAsin": "",
+      "familyKey": "B00YUU5628",
+      "variationCount": 0,
+      "productAgeDays": 4206,
+      "title": "arris surfboard max plus (8x4) docsis 3.0 cable modem, approved for cox, spectrum, xfinity & more",
+      "brand": "arris",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "284715",
+        "172282",
+        "541966",
+        "172504"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "172282",
+          "name": "electronics"
+        },
+        {
+          "id": "541966",
+          "name": "computers & accessories"
+        },
+        {
+          "id": "172504",
+          "name": "networking products"
+        },
+        {
+          "id": "284715",
+          "name": "modems"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 36.99,
+      "avg30": 69.18,
+      "avg90": 73.87,
+      "low365": 36.99,
+      "rating": 4.3,
+      "reviewCount": 1289,
+      "rank": 10327,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61AxSRReeUL.jpg",
+      "url": "https://www.amazon.com/dp/B00YUU5628",
+      "keepa": "https://keepa.com/#!product/1-B00YUU5628",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 113,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 74,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 55,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 13,
+        "rating": 3,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B0DKBZ8TR4",
+      "parentAsin": "B0C77PJCV3",
+      "familyKey": "B0C77PJCV3",
+      "variationCount": 88,
+      "productAgeDays": 730,
+      "title": "dpsafety high visibility hoodie for men,class3 hi vis hoodie,fleece lined reflective hooded,construction work hi-vis safety sweatshirt,black 2xl",
+      "brand": "dpsafety",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "7491824011",
+        "228013",
+        "3180231",
+        "486555011",
+        "7459501011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "3180231",
+          "name": "safety & security"
+        },
+        {
+          "id": "486555011",
+          "name": "personal protective equipment"
+        },
+        {
+          "id": "7459501011",
+          "name": "protective workwear"
+        },
+        {
+          "id": "9764728011",
+          "name": "safety apparel"
+        },
+        {
+          "id": "7491824011",
+          "name": "jackets"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 32.99,
+      "avg30": 58.3,
+      "avg90": 61.79,
+      "low365": 32.99,
+      "rating": 4.3,
+      "reviewCount": 692,
+      "rank": 7646,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71vcJ97cqlL.jpg",
+      "url": "https://www.amazon.com/dp/B0DKBZ8TR4",
+      "keepa": "https://keepa.com/#!product/1-B0DKBZ8TR4",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 111,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 69,
+        "rank": 0,
+        "reviews": 5,
+        "variationFamily": 8,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 55,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 16,
+        "reviews": 11,
+        "rating": 3,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0H2M1ZCGB",
+      "parentAsin": "B0HW7TTYN1",
+      "familyKey": "B0HW7TTYN1",
+      "variationCount": 14,
+      "productAgeDays": 182,
+      "title": "auxito h11/h8 led bulb, 80000lm 6500k white, 1:1 mini fit, non-polarity plug & play, emc ready, for fog lights, driving lamps, replacement bulbs pack of 2",
+      "brand": "auxito",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "15730111",
+        "15684181",
+        "15736321",
+        "15736341"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "15684181",
+          "name": "automotive"
+        },
+        {
+          "id": "15736321",
+          "name": "lights, bulbs & indicators"
+        },
+        {
+          "id": "15736341",
+          "name": "bulbs"
+        },
+        {
+          "id": "15730111",
+          "name": "driving lights"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 21.47,
+      "avg30": 30.36,
+      "avg90": 42.01,
+      "low365": 21.47,
+      "rating": 4.5,
+      "reviewCount": 642,
+      "rank": 21281,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71cRIxjUbpL.jpg",
+      "url": "https://www.amazon.com/dp/B0H2M1ZCGB",
+      "keepa": "https://keepa.com/#!product/1-B0H2M1ZCGB",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 103,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 73,
+        "rank": 0,
+        "reviews": 5,
+        "variationFamily": 3,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 55,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 11,
+        "rating": 7,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0FLKKK38Z",
+      "parentAsin": "B0FP8V63P9",
+      "familyKey": "B0FP8V63P9",
+      "variationCount": 9,
+      "productAgeDays": 425,
+      "title": "lzglyptics farmhouse light fixture, 4-light trapezoid flush mount light",
+      "brand": "lzglyptics",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "5538121011",
+        "228013",
+        "495224",
+        "5486428011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "495224",
+          "name": "lighting & ceiling fans"
+        },
+        {
+          "id": "5486428011",
+          "name": "ceiling lights"
+        },
+        {
+          "id": "5538121011",
+          "name": "close to ceiling lights"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 29.99,
+      "avg30": 53.92,
+      "avg90": 57.96,
+      "low365": 29.99,
+      "rating": 4.8,
+      "reviewCount": 283,
+      "rank": 13987,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71j6DE6AcwL.jpg",
+      "url": "https://www.amazon.com/dp/B0FLKKK38Z",
+      "keepa": "https://keepa.com/#!product/1-B0FLKKK38Z",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 102,
+      "scoreBreakdown": {
+        "rating": 24,
+        "discount": 72,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 3,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 55,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 8,
+        "rating": 10,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0H113MM26",
+      "parentAsin": "B0HFJ5CDK5",
+      "familyKey": "B0HFJ5CDK5",
+      "variationCount": 14,
+      "productAgeDays": 174,
+      "title": "11537549476 premium aluminum engine coolant thermostat housing assembly compatible with bmw e90 e92 e60 e83 x3 z4 – replacement for 11537536655 11537544788 902-816",
+      "brand": "c-tzu",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "15725441",
+        "15684181",
+        "15719731",
+        "2286886011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "15684181",
+          "name": "automotive"
+        },
+        {
+          "id": "15719731",
+          "name": "replacement parts"
+        },
+        {
+          "id": "2286886011",
+          "name": "engine cooling & climate control"
+        },
+        {
+          "id": "15725441",
+          "name": "thermostat housings"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 22.99,
+      "avg30": 39.96,
+      "avg90": 43.32,
+      "low365": 22.99,
+      "rating": 4.5,
+      "reviewCount": 870,
+      "rank": 10997,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81168SgUsBL.jpg",
+      "url": "https://www.amazon.com/dp/B0H113MM26",
+      "keepa": "https://keepa.com/#!product/1-B0H113MM26",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 100,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 70,
+        "rank": 0,
+        "reviews": 5,
+        "variationFamily": 3,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 55,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 11,
+        "rating": 7,
+        "priceTier": 0
       }
     },
     {
@@ -1856,6 +6801,166 @@
         "reviews": 6,
         "rating": 5,
         "priceTier": 6
+      }
+    },
+    {
+      "asin": "B00WITWQ7G",
+      "parentAsin": "B07C4BJ6JQ",
+      "familyKey": "B07C4BJ6JQ",
+      "variationCount": 3,
+      "productAgeDays": 3625,
+      "title": "monoprice planate series 16 gauge awg pure copper flat speaker wire/cable - 250ft cl2 in wall rated, jacketed in pvc material for home theater, car audio and more",
+      "brand": "monoprice",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "464416",
+        "172282",
+        "1266092011",
+        "3230976011",
+        "464418"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "172282",
+          "name": "electronics"
+        },
+        {
+          "id": "1266092011",
+          "name": "television & video"
+        },
+        {
+          "id": "3230976011",
+          "name": "accessories"
+        },
+        {
+          "id": "464418",
+          "name": "cables"
+        },
+        {
+          "id": "464416",
+          "name": "speaker"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 42.99,
+      "avg30": 65.81,
+      "avg90": 98.48,
+      "low365": 42.99,
+      "rating": 4.6,
+      "reviewCount": 701,
+      "rank": 27550,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/410zFuTTsdL.jpg",
+      "url": "https://www.amazon.com/dp/B00WITWQ7G",
+      "keepa": "https://keepa.com/#!product/1-B00WITWQ7G",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.541Z",
+      "priceValidationWarning": null,
+      "dealScore": 120,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 84,
+        "rank": 0,
+        "reviews": 5,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 54,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 8,
+        "reviews": 11,
+        "rating": 8,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B0HD65G592",
+      "parentAsin": "B0HS8CTKFR",
+      "familyKey": "B0HS8CTKFR",
+      "variationCount": 3,
+      "productAgeDays": 92,
+      "title": "hopopro rain shower head with handheld, 9\" dual magnetic shower heads combo",
+      "brand": "hopopro",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "6810469011",
+        "228013",
+        "3754161",
+        "680350011",
+        "3754221"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "3754161",
+          "name": "kitchen & bath fixtures"
+        },
+        {
+          "id": "680350011",
+          "name": "bathroom fixtures"
+        },
+        {
+          "id": "3754221",
+          "name": "showers & shower parts"
+        },
+        {
+          "id": "6810469011",
+          "name": "shower bases & pans"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 42.99,
+      "avg30": 76.62,
+      "avg90": 86.04,
+      "low365": 42.99,
+      "rating": 4.6,
+      "reviewCount": 689,
+      "rank": 40155,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/91cgw8l-7nL.jpg",
+      "url": "https://www.amazon.com/dp/B0HD65G592",
+      "keepa": "https://keepa.com/#!product/1-B0HD65G592",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 103,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 75,
+        "rank": 0,
+        "reviews": 5,
+        "variationFamily": 0,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 54,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 8,
+        "reviews": 11,
+        "rating": 8,
+        "priceTier": 2
       }
     },
     {
@@ -2086,6 +7191,405 @@
         "reviews": 0,
         "rating": 10,
         "priceTier": 6
+      }
+    },
+    {
+      "asin": "B075MWHYKH",
+      "parentAsin": "B0FHGZPPQZ",
+      "familyKey": "B0FHGZPPQZ",
+      "variationCount": 11,
+      "productAgeDays": 473,
+      "title": "beamtech 9012 bulbs, 500% brightness 6500k white, off-road used fog light",
+      "brand": "beamtech",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "15736441",
+        "9002290011",
+        "15684181",
+        "15736321",
+        "3094869011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "15684181",
+          "name": "automotive"
+        },
+        {
+          "id": "15736321",
+          "name": "lights, bulbs & indicators"
+        },
+        {
+          "id": "3094869011",
+          "name": "lighting assemblies & accessories"
+        },
+        {
+          "id": "15736441",
+          "name": "driving, fog & spot lights"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 23.99,
+      "avg30": 45.91,
+      "avg90": 54.69,
+      "low365": 23.99,
+      "rating": 4.4,
+      "reviewCount": 983,
+      "rank": 19540,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71cPhsWhQ9L.jpg",
+      "url": "https://www.amazon.com/dp/B075MWHYKH",
+      "keepa": "https://keepa.com/#!product/1-B075MWHYKH",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.541Z",
+      "priceValidationWarning": null,
+      "dealScore": 117,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 84,
+        "rank": 0,
+        "reviews": 5,
+        "variationFamily": 3,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 53,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 11,
+        "rating": 5,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0FFSFDQGR",
+      "parentAsin": "B0HVWVBJ61",
+      "familyKey": "B0HVWVBJ61",
+      "variationCount": 6,
+      "productAgeDays": 472,
+      "title": "brightown large snowflake pathway lights,total 20-pack 34\" outdoor snowflake christmas lights decor for yard, 8 modes sidewalk marker stake for driveway walkway, ip44 waterproof, blue and white",
+      "brand": "brightown",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "14193171",
+        "228013",
+        "495224",
+        "495236",
+        "553784"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "495224",
+          "name": "lighting & ceiling fans"
+        },
+        {
+          "id": "495236",
+          "name": "outdoor lighting"
+        },
+        {
+          "id": "553784",
+          "name": "landscape lighting"
+        },
+        {
+          "id": "14193171",
+          "name": "path lights"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 49.99,
+      "avg30": 111.91,
+      "avg90": 115.73,
+      "low365": 49.99,
+      "rating": 4.3,
+      "reviewCount": 784,
+      "rank": 13095,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81wUm0SdZIL.jpg",
+      "url": "https://www.amazon.com/dp/B0FFSFDQGR",
+      "keepa": "https://keepa.com/#!product/1-B0FFSFDQGR",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.541Z",
+      "priceValidationWarning": null,
+      "dealScore": 114,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 85,
+        "rank": 0,
+        "reviews": 5,
+        "variationFamily": 0,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 53,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 11,
+        "rating": 3,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B0H32LF2L3",
+      "parentAsin": "B09L4HQZ1D",
+      "familyKey": "B09L4HQZ1D",
+      "variationCount": 54,
+      "productAgeDays": 121,
+      "title": "vendace high visibility ansi class 1 reflective safety fleece sweatshirt hoodie for men with detachable hood(brown,s)",
+      "brand": "vendace",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "7491824011",
+        "228013",
+        "3180231",
+        "486555011",
+        "7459501011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "3180231",
+          "name": "safety & security"
+        },
+        {
+          "id": "486555011",
+          "name": "personal protective equipment"
+        },
+        {
+          "id": "7459501011",
+          "name": "protective workwear"
+        },
+        {
+          "id": "9764728011",
+          "name": "safety apparel"
+        },
+        {
+          "id": "7491824011",
+          "name": "jackets"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 28.49,
+      "avg30": 52.75,
+      "avg90": 55.08,
+      "low365": 28.49,
+      "rating": 4.3,
+      "reviewCount": 1241,
+      "rank": 10362,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71fXg8CtceL.jpg",
+      "url": "https://www.amazon.com/dp/B0H32LF2L3",
+      "keepa": "https://keepa.com/#!product/1-B0H32LF2L3",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 111,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 72,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 8,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 53,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 13,
+        "rating": 3,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0F6XZNXDL",
+      "parentAsin": "B0DR5Q63Z9",
+      "familyKey": "B0DR5Q63Z9",
+      "variationCount": 115,
+      "productAgeDays": 525,
+      "title": "dpsafety fr shirts for men 7oz high visibility fire resistant shirts cat2 welding shirt 100% cotton hi vis flame resistant shirt red(3x-large)",
+      "brand": "dpsafety",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "9764734011",
+        "228013",
+        "3180231",
+        "486555011",
+        "7459501011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "3180231",
+          "name": "safety & security"
+        },
+        {
+          "id": "486555011",
+          "name": "personal protective equipment"
+        },
+        {
+          "id": "7459501011",
+          "name": "protective workwear"
+        },
+        {
+          "id": "9764728011",
+          "name": "safety apparel"
+        },
+        {
+          "id": "9764734011",
+          "name": "shirts"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 22.99,
+      "avg30": 41.34,
+      "avg90": 44.7,
+      "low365": 22.99,
+      "rating": 4.6,
+      "reviewCount": 333,
+      "rank": 15701,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61NyqP+sZ4L.jpg",
+      "url": "https://www.amazon.com/dp/B0F6XZNXDL",
+      "keepa": "https://keepa.com/#!product/1-B0F6XZNXDL",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 106,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 72,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 8,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 53,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 8,
+        "rating": 8,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0FM88SMQZ",
+      "parentAsin": "B0HS4CN2ZY",
+      "familyKey": "B0HS4CN2ZY",
+      "variationCount": 11,
+      "productAgeDays": 367,
+      "title": "auxito h11 h8 led bulbs real mini size 40000lm fog light bulbs, 50,000+ hours lifespan, direct insert plug-n-play, pack of 2",
+      "brand": "auxito",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "15730111",
+        "15684181",
+        "15736321",
+        "15736341"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "15684181",
+          "name": "automotive"
+        },
+        {
+          "id": "15736321",
+          "name": "lights, bulbs & indicators"
+        },
+        {
+          "id": "15736341",
+          "name": "bulbs"
+        },
+        {
+          "id": "15730111",
+          "name": "driving lights"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 21.91,
+      "avg30": 37.86,
+      "avg90": 40.95,
+      "low365": 21.91,
+      "rating": 4.4,
+      "reviewCount": 846,
+      "rank": 11078,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71IPkBIccUL.jpg",
+      "url": "https://www.amazon.com/dp/B0FM88SMQZ",
+      "keepa": "https://keepa.com/#!product/1-B0FM88SMQZ",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 102,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 69,
+        "rank": 0,
+        "reviews": 5,
+        "variationFamily": 3,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 53,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 11,
+        "rating": 5,
+        "priceTier": 0
       }
     },
     {
@@ -2333,6 +7837,81 @@
       }
     },
     {
+      "asin": "B0BXW75XJR",
+      "parentAsin": "B0BXSX22C8",
+      "familyKey": "B0BXSX22C8",
+      "variationCount": 102,
+      "productAgeDays": 1326,
+      "title": "goldenwarm 25 pack 3in black finger edge pulls for kitchen handles",
+      "brand": "goldenwarm",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "511260",
+        "228013",
+        "511228",
+        "2380871011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "511228",
+          "name": "hardware"
+        },
+        {
+          "id": "2380871011",
+          "name": "cabinet hardware"
+        },
+        {
+          "id": "511260",
+          "name": "pulls"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 25,
+      "avg30": 44.26,
+      "avg90": 48.08,
+      "low365": 25,
+      "rating": 4.5,
+      "reviewCount": 427,
+      "rank": 12021,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/51XpjT8nWHL.jpg",
+      "url": "https://www.amazon.com/dp/B0BXW75XJR",
+      "keepa": "https://keepa.com/#!product/1-B0BXW75XJR",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 110,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 72,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 8,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 52,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 8,
+        "rating": 7,
+        "priceTier": 0
+      }
+    },
+    {
       "asin": "B0FKCZTY9Y",
       "parentAsin": "",
       "familyKey": "B0FKCZTY9Y",
@@ -2488,6 +8067,160 @@
       }
     },
     {
+      "asin": "B0CW79XVXL",
+      "parentAsin": "B0CW6NQXNF",
+      "familyKey": "B0CW6NQXNF",
+      "variationCount": 56,
+      "productAgeDays": 970,
+      "title": "jl sun shade top compatible with jeep wrangler sunshade, black, front+rear",
+      "brand": "coverspec",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "4939614011",
+        "15684181",
+        "15719731",
+        "13591417011",
+        "15709241"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "15684181",
+          "name": "automotive"
+        },
+        {
+          "id": "15719731",
+          "name": "replacement parts"
+        },
+        {
+          "id": "13591417011",
+          "name": "body & trim"
+        },
+        {
+          "id": "15709241",
+          "name": "body"
+        },
+        {
+          "id": "3095005011",
+          "name": "tops & roofs"
+        },
+        {
+          "id": "4939614011",
+          "name": "jeep soft tops"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 24.99,
+      "avg30": 43.52,
+      "avg90": 47.83,
+      "low365": 24.99,
+      "rating": 4.5,
+      "reviewCount": 640,
+      "rank": 33905,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71Zr4-dqunL.jpg",
+      "url": "https://www.amazon.com/dp/B0CW79XVXL",
+      "keepa": "https://keepa.com/#!product/1-B0CW79XVXL",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 114,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 71,
+        "rank": 0,
+        "reviews": 5,
+        "variationFamily": 8,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 51,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 8,
+        "reviews": 11,
+        "rating": 7,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0DDX7BJ27",
+      "parentAsin": "B0DDXNZ6DM",
+      "familyKey": "B0DDXNZ6DM",
+      "variationCount": 27,
+      "productAgeDays": 827,
+      "title": "native union active case – magsafe compatible with built-in magnets – rugged design – recycled materials – ultra-durable drop protection up to 10ft / 3m for iphone 16 (black)",
+      "brand": "native union",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "3081461011",
+        "2335752011",
+        "2407760011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "2335752011",
+          "name": "cell phones & accessories"
+        },
+        {
+          "id": "2407760011",
+          "name": "cases, holsters & sleeves"
+        },
+        {
+          "id": "3081461011",
+          "name": "basic cases"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 24.99,
+      "avg30": 43.85,
+      "avg90": 46.98,
+      "low365": 15,
+      "rating": 4.3,
+      "reviewCount": 586,
+      "rank": 17989,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81WVxqwrrsL.jpg",
+      "url": "https://www.amazon.com/dp/B0DDX7BJ27",
+      "keepa": "https://keepa.com/#!product/1-B0DDX7BJ27",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 112,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 70,
+        "rank": 0,
+        "reviews": 5,
+        "variationFamily": 8,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 51,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 11,
+        "rating": 3,
+        "priceTier": 0
+      }
+    },
+    {
       "asin": "B09X2CQBF1",
       "parentAsin": "B0DVH3NWFH",
       "familyKey": "B0DVH3NWFH",
@@ -2565,6 +8298,156 @@
         "reviews": 3,
         "rating": 8,
         "priceTier": 6
+      }
+    },
+    {
+      "asin": "B0CT8KHRJP",
+      "parentAsin": "B0DKJ4MK3V",
+      "familyKey": "B0DKJ4MK3V",
+      "variationCount": 17,
+      "productAgeDays": 1037,
+      "title": "acestar full titanium band compatible with apple watch ultra 4/3/2/1 49mm/ series 10 46mm, 26mm wide adjustable links with titanium magnetic clasp connectors and dlc coating",
+      "brand": "acestar",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "11591904011",
+        "2335752011",
+        "2407755011",
+        "7939902011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "2335752011",
+          "name": "cell phones & accessories"
+        },
+        {
+          "id": "2407755011",
+          "name": "accessories"
+        },
+        {
+          "id": "7939902011",
+          "name": "smartwatch accessories"
+        },
+        {
+          "id": "11591904011",
+          "name": "smartwatch bands"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 29.99,
+      "avg30": 54.06,
+      "avg90": 61.38,
+      "low365": 29.99,
+      "rating": 4.4,
+      "reviewCount": 313,
+      "rank": 23978,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71xjhnkIY2L.jpg",
+      "url": "https://www.amazon.com/dp/B0CT8KHRJP",
+      "keepa": "https://keepa.com/#!product/1-B0CT8KHRJP",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 109,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 76,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 3,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 50,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 8,
+        "rating": 5,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0H2J7HFT9",
+      "parentAsin": "B0HSNR4F1P",
+      "familyKey": "B0HSNR4F1P",
+      "variationCount": 6,
+      "productAgeDays": 165,
+      "title": "81ft 100 led c9 christmas lights outdoor with clips multi colored c9 lights",
+      "brand": "minetom",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "3742221",
+        "228013",
+        "495224",
+        "495236"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "495224",
+          "name": "lighting & ceiling fans"
+        },
+        {
+          "id": "495236",
+          "name": "outdoor lighting"
+        },
+        {
+          "id": "3742221",
+          "name": "string lights"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 39.99,
+      "avg30": 75.64,
+      "avg90": 86.05,
+      "low365": 39.99,
+      "rating": 4.3,
+      "reviewCount": 354,
+      "rank": 21068,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71hvaVJj6YL.jpg",
+      "url": "https://www.amazon.com/dp/B0H2J7HFT9",
+      "keepa": "https://keepa.com/#!product/1-B0H2J7HFT9",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 101,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 80,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 50,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 8,
+        "rating": 3,
+        "priceTier": 2
       }
     },
     {
@@ -2728,6 +8611,475 @@
       }
     },
     {
+      "asin": "B0FD43828Z",
+      "parentAsin": "B0DQ173YWQ",
+      "familyKey": "B0DQ173YWQ",
+      "variationCount": 5,
+      "productAgeDays": 382,
+      "title": "mini electric screwdriver, drilling & screwdriver precision screwdriver set",
+      "brand": "tanson",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "9022390011",
+        "228013",
+        "328182011",
+        "551236",
+        "9022389011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551236",
+          "name": "power tools"
+        },
+        {
+          "id": "9022389011",
+          "name": "screw guns & screwdrivers"
+        },
+        {
+          "id": "9022390011",
+          "name": "power screwdrivers"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 22.99,
+      "avg30": 45.54,
+      "avg90": 52.64,
+      "low365": 22.99,
+      "rating": 4.4,
+      "reviewCount": 834,
+      "rank": 33378,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71ZJ5GlDpFL.jpg",
+      "url": "https://www.amazon.com/dp/B0FD43828Z",
+      "keepa": "https://keepa.com/#!product/1-B0FD43828Z",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.541Z",
+      "priceValidationWarning": null,
+      "dealScore": 114,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 84,
+        "rank": 0,
+        "reviews": 5,
+        "variationFamily": 0,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 49,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 8,
+        "reviews": 11,
+        "rating": 5,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0FR4BJCJF",
+      "parentAsin": "B0HJQCJ3YC",
+      "familyKey": "B0HJQCJ3YC",
+      "variationCount": 12,
+      "productAgeDays": 413,
+      "title": "skydeer premium full deerskin leather soft winter gloves, extra warm 100g 3m thinsulate, thermal insulated gloves (sd2210kw/m, medium)",
+      "brand": "skydeer",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "553608",
+        "228013",
+        "3180231",
+        "486555011",
+        "4954450011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "3180231",
+          "name": "safety & security"
+        },
+        {
+          "id": "486555011",
+          "name": "personal protective equipment"
+        },
+        {
+          "id": "4954450011",
+          "name": "hand & arm protection"
+        },
+        {
+          "id": "318139011",
+          "name": "lab, safety & work gloves"
+        },
+        {
+          "id": "553608",
+          "name": "safety work gloves"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 21.99,
+      "avg30": 39.69,
+      "avg90": 42.02,
+      "low365": 19.99,
+      "rating": 4.3,
+      "reviewCount": 1608,
+      "rank": 30554,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81wjZYLVwBL.jpg",
+      "url": "https://www.amazon.com/dp/B0FR4BJCJF",
+      "keepa": "https://keepa.com/#!product/1-B0FR4BJCJF",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 108,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 71,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 3,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 49,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 8,
+        "reviews": 13,
+        "rating": 3,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B09B28DG9J",
+      "parentAsin": "B0H3V6ZYCZ",
+      "familyKey": "B0H3V6ZYCZ",
+      "variationCount": 5,
+      "productAgeDays": 1911,
+      "title": "reomoto kids full body protector youth motorcycle cycling skiing motorbike riding bike vest jacket knee elbow protectors(with shoulders red), re345218red-001, one size",
+      "brand": "reomoto",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "3270934011",
+        "15684181",
+        "346333011",
+        "404825011",
+        "3270920011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "15684181",
+          "name": "automotive"
+        },
+        {
+          "id": "346333011",
+          "name": "motorcycle & powersports"
+        },
+        {
+          "id": "404825011",
+          "name": "protective gear"
+        },
+        {
+          "id": "3270920011",
+          "name": "chest & back protectors"
+        },
+        {
+          "id": "3270934011",
+          "name": "combined chest & back protectors"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 22.99,
+      "avg30": 44.66,
+      "avg90": 45.54,
+      "low365": 22.99,
+      "rating": 4.6,
+      "reviewCount": 275,
+      "rank": 48625,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/715Qk1Gmo+L.jpg",
+      "url": "https://www.amazon.com/dp/B09B28DG9J",
+      "keepa": "https://keepa.com/#!product/1-B09B28DG9J",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 105,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 74,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 49,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 8,
+        "reviews": 8,
+        "rating": 8,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0HCXYYSML",
+      "parentAsin": "B0HN1WH9N1",
+      "familyKey": "B0HN1WH9N1",
+      "variationCount": 3,
+      "productAgeDays": 130,
+      "title": "isightguard kids headphones with foldable mic, cat ear bluetooth 6.0",
+      "brand": "isightguard",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "12097479011",
+        "172282",
+        "24046923011",
+        "172541"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "172282",
+          "name": "electronics"
+        },
+        {
+          "id": "24046923011",
+          "name": "headphones, earbuds & accessories"
+        },
+        {
+          "id": "172541",
+          "name": "headphones & earbuds"
+        },
+        {
+          "id": "12097479011",
+          "name": "over-ear headphones"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 23.99,
+      "avg30": 38.43,
+      "avg90": 45.49,
+      "low365": 23.99,
+      "rating": 4.4,
+      "reviewCount": 887,
+      "rank": 37740,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61QOGx9fNTL.jpg",
+      "url": "https://www.amazon.com/dp/B0HCXYYSML",
+      "keepa": "https://keepa.com/#!product/1-B0HCXYYSML",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 97,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 70,
+        "rank": 0,
+        "reviews": 5,
+        "variationFamily": 0,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 49,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 8,
+        "reviews": 11,
+        "rating": 5,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0GYFRWVYW",
+      "parentAsin": "B0HGY4P28J",
+      "familyKey": "B0HGY4P28J",
+      "variationCount": 7,
+      "productAgeDays": 226,
+      "title": "obabala 52 inch ceiling fan no light, modern black ceiling fan without light with remote & app, quiet reversible dc motor, 6-speeds, for living room, bedroom, patio",
+      "brand": "obabala",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "404433011",
+        "228013",
+        "495224",
+        "495362"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "495224",
+          "name": "lighting & ceiling fans"
+        },
+        {
+          "id": "495362",
+          "name": "ceiling fans & accessories"
+        },
+        {
+          "id": "404433011",
+          "name": "ceiling fans"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 28.49,
+      "avg30": 51.74,
+      "avg90": 61.7,
+      "low365": 28.49,
+      "rating": 4.5,
+      "reviewCount": 401,
+      "rank": 32175,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61WD1OP3-3L.jpg",
+      "url": "https://www.amazon.com/dp/B0GYFRWVYW",
+      "keepa": "https://keepa.com/#!product/1-B0GYFRWVYW",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 102,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 80,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 48,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 8,
+        "reviews": 8,
+        "rating": 7,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0G2PQ79SD",
+      "parentAsin": "B0GJ3VFM4R",
+      "familyKey": "B0GJ3VFM4R",
+      "variationCount": 3,
+      "productAgeDays": 393,
+      "title": "edishine 2 lampshades modern floor lamps for living room brown",
+      "brand": "edishine",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "1063294",
+        "228013",
+        "495224",
+        "3736561"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "495224",
+          "name": "lighting & ceiling fans"
+        },
+        {
+          "id": "3736561",
+          "name": "lamps & shades"
+        },
+        {
+          "id": "1063294",
+          "name": "floor lamps"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 23.99,
+      "avg30": 44.56,
+      "avg90": 48.18,
+      "low365": 23.99,
+      "rating": 4.5,
+      "reviewCount": 368,
+      "rank": 35022,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/718cQaw0-6L.jpg",
+      "url": "https://www.amazon.com/dp/B0G2PQ79SD",
+      "keepa": "https://keepa.com/#!product/1-B0G2PQ79SD",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 100,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 75,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 48,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 8,
+        "reviews": 8,
+        "rating": 7,
+        "priceTier": 0
+      }
+    },
+    {
       "asin": "B08PC9WDFV",
       "parentAsin": "B07VH24H2L",
       "familyKey": "B07VH24H2L",
@@ -2800,6 +9152,161 @@
         "reviews": 15,
         "rating": 8,
         "priceTier": 2
+      }
+    },
+    {
+      "asin": "B0FC2T1BTQ",
+      "parentAsin": "B0GX5ND7RV",
+      "familyKey": "B0GX5ND7RV",
+      "variationCount": 3,
+      "productAgeDays": 558,
+      "title": "litheli 20v cordless drill driver, electric power drill with 2 variable speed settings, 1/2 inch keyless chuck, 21+1 clutch settings with maximum torque of 443 in-lbs",
+      "brand": "litheli",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "9022404011",
+        "228013",
+        "328182011",
+        "551236",
+        "552794"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551236",
+          "name": "power tools"
+        },
+        {
+          "id": "552794",
+          "name": "drills"
+        },
+        {
+          "id": "9022404011",
+          "name": "drill drivers"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 22.7,
+      "avg30": 35.05,
+      "avg90": 47.81,
+      "low365": 21.07,
+      "rating": 4.4,
+      "reviewCount": 445,
+      "rank": 36271,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71g4d8cvgcL.jpg",
+      "url": "https://www.amazon.com/dp/B0FC2T1BTQ",
+      "keepa": "https://keepa.com/#!product/1-B0FC2T1BTQ",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 103,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 78,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 46,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 8,
+        "reviews": 8,
+        "rating": 5,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0H1W1PKYD",
+      "parentAsin": "B0HWF1P95S",
+      "familyKey": "B0HWF1P95S",
+      "variationCount": 11,
+      "productAgeDays": 215,
+      "title": "sealight 9007/hb5 light bulbs, 120000lm ultra bright 6500k cool white, 1:1 mini size 22000rpm cooling fan, ip68 error-free plug-n-play fog light pack of 2",
+      "brand": "sealight",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "15730121",
+        "15684181",
+        "15736321",
+        "15736341"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "15684181",
+          "name": "automotive"
+        },
+        {
+          "id": "15736321",
+          "name": "lights, bulbs & indicators"
+        },
+        {
+          "id": "15736341",
+          "name": "bulbs"
+        },
+        {
+          "id": "15730121",
+          "name": "fog lights"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 25.99,
+      "avg30": 37.85,
+      "avg90": 45.86,
+      "low365": 13.99,
+      "rating": 4.4,
+      "reviewCount": 472,
+      "rank": 27094,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/615Txy8k8vL.jpg",
+      "url": "https://www.amazon.com/dp/B0H1W1PKYD",
+      "keepa": "https://keepa.com/#!product/1-B0H1W1PKYD",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.542Z",
+      "priceValidationWarning": null,
+      "dealScore": 89,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 64,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 3,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 46,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 8,
+        "reviews": 8,
+        "rating": 5,
+        "priceTier": 0
       }
     },
     {
@@ -3338,6 +9845,311 @@
       }
     },
     {
+      "asin": "B0CB3YSSC9",
+      "parentAsin": "B0B7MSQBQX",
+      "familyKey": "B0B7MSQBQX",
+      "variationCount": 36,
+      "productAgeDays": 1201,
+      "title": "fonirra high visibility hoodie for men reflective ansi class 3 detachable hood safety sweatshirts hi vis construction work jackets",
+      "brand": "fonirra",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "7491824011",
+        "228013",
+        "3180231",
+        "486555011",
+        "7459501011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "3180231",
+          "name": "safety & security"
+        },
+        {
+          "id": "486555011",
+          "name": "personal protective equipment"
+        },
+        {
+          "id": "7459501011",
+          "name": "protective workwear"
+        },
+        {
+          "id": "9764728011",
+          "name": "safety apparel"
+        },
+        {
+          "id": "7491824011",
+          "name": "jackets"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 29.99,
+      "avg30": 51.21,
+      "avg90": 55.92,
+      "low365": 29.99,
+      "rating": 4.3,
+      "reviewCount": 282,
+      "rank": 37114,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71OHf-r8kqL.jpg",
+      "url": "https://www.amazon.com/dp/B0CB3YSSC9",
+      "keepa": "https://keepa.com/#!product/1-B0CB3YSSC9",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 106,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 69,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 8,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 44,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 8,
+        "reviews": 8,
+        "rating": 3,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0D9MK1P2J",
+      "parentAsin": "B0F894K552",
+      "familyKey": "B0F894K552",
+      "variationCount": 2,
+      "productAgeDays": 851,
+      "title": "otterbox google pixel 9 & 9 pro defender series case - black",
+      "brand": "otterbox",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "2407765011",
+        "3081461011",
+        "2335752011",
+        "2407760011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "2335752011",
+          "name": "cell phones & accessories"
+        },
+        {
+          "id": "2407760011",
+          "name": "cases, holsters & sleeves"
+        },
+        {
+          "id": "2407765011",
+          "name": "holsters"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 21.48,
+      "avg30": 25.52,
+      "avg90": 40.92,
+      "low365": 21.48,
+      "rating": 4.3,
+      "reviewCount": 259,
+      "rank": 47533,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71zkeRIi36L.jpg",
+      "url": "https://www.amazon.com/dp/B0D9MK1P2J",
+      "keepa": "https://keepa.com/#!product/1-B0D9MK1P2J",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 100,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 71,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 44,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 8,
+        "reviews": 8,
+        "rating": 3,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0DP4KH3DY",
+      "parentAsin": "B0CS67Q32B",
+      "familyKey": "B0CS67Q32B",
+      "variationCount": 7,
+      "productAgeDays": 688,
+      "title": "leader accessories faux linen rear bench seat cover, size s, black",
+      "brand": "leader accessories",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "15736771",
+        "15684181",
+        "15857501",
+        "15736751"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "15684181",
+          "name": "automotive"
+        },
+        {
+          "id": "15857501",
+          "name": "interior accessories"
+        },
+        {
+          "id": "15736751",
+          "name": "seat covers & accessories"
+        },
+        {
+          "id": "15736771",
+          "name": "seat covers"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 20.41,
+      "avg30": 36.08,
+      "avg90": 38.39,
+      "low365": 19.99,
+      "rating": 4.3,
+      "reviewCount": 319,
+      "rank": 33682,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/819FJ5XzyDL.jpg",
+      "url": "https://www.amazon.com/dp/B0DP4KH3DY",
+      "keepa": "https://keepa.com/#!product/1-B0DP4KH3DY",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 94,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 70,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 44,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 8,
+        "reviews": 8,
+        "rating": 3,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0DPMC17ZP",
+      "parentAsin": "B0HRY6Z1H6",
+      "familyKey": "B0HRY6Z1H6",
+      "variationCount": 10,
+      "productAgeDays": 666,
+      "title": "reno h11 bulb, high speed cool fan 6500k canbus ready h8/h9 fog bulb, 2pcs",
+      "brand": "reno",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "15730121",
+        "15684181",
+        "15736321",
+        "15736341"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "15684181",
+          "name": "automotive"
+        },
+        {
+          "id": "15736321",
+          "name": "lights, bulbs & indicators"
+        },
+        {
+          "id": "15736341",
+          "name": "bulbs"
+        },
+        {
+          "id": "15730121",
+          "name": "fog lights"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 22.53,
+      "avg30": 27.4,
+      "avg90": 41.11,
+      "low365": 22.53,
+      "rating": 4.3,
+      "reviewCount": 354,
+      "rank": 35876,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81ksKyYuIaL.jpg",
+      "url": "https://www.amazon.com/dp/B0DPMC17ZP",
+      "keepa": "https://keepa.com/#!product/1-B0DPMC17ZP",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": null,
+      "dealScore": 94,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 67,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 3,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 44,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 8,
+        "reviews": 8,
+        "rating": 3,
+        "priceTier": 0
+      }
+    },
+    {
       "asin": "B0BWS66RQT",
       "parentAsin": "B0FHV9Y1FG",
       "familyKey": "B0FHV9Y1FG",
@@ -3750,6 +10562,76 @@
         "demand": 4,
         "reviews": 0,
         "rating": 9,
+        "priceTier": 4
+      }
+    },
+    {
+      "asin": "B09YQYCZ73",
+      "parentAsin": "B0DGXHH1Z3",
+      "familyKey": "B0DGXHH1Z3",
+      "variationCount": 18,
+      "productAgeDays": 1692,
+      "title": "supcase for samsung galaxy z fold 3 case with s pen holder, ruddy",
+      "brand": "supcase",
+      "brandTier": "off",
+      "category": "dad_impulse",
+      "keepaCategoryIds": [
+        "3081461011",
+        "2335752011",
+        "2407760011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "2335752011",
+          "name": "cell phones & accessories"
+        },
+        {
+          "id": "2407760011",
+          "name": "cases, holsters & sleeves"
+        },
+        {
+          "id": "3081461011",
+          "name": "basic cases"
+        }
+      ],
+      "sourceStream": "dad_impulse",
+      "sources": [
+        "keepa"
+      ],
+      "price": 83.99,
+      "avg30": 65.73,
+      "avg90": 77.9,
+      "low365": 41.99,
+      "rating": 4.3,
+      "reviewCount": 6653,
+      "rank": 14574,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71venxodCnL.jpg",
+      "url": "https://www.amazon.com/dp/B09YQYCZ73",
+      "keepa": "https://keepa.com/#!product/1-B09YQYCZ73",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-16T19:17:55.543Z",
+      "priceValidationWarning": "Price above 30-day average",
+      "dealScore": 42,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 0,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 3,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 34,
+      "normalizedScoreBreakdown": {
+        "discount": 0,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 15,
+        "rating": 3,
         "priceTier": 4
       }
     },

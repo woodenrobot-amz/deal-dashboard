@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T08:30:51.876Z",
+  "generatedAt": "2026-12-17T08:31:35.498Z",
   "source": "keepa-enrichment",
-  "lastEnrichmentStream": "power_tools_main",
-  "dealCount": 39,
+  "lastEnrichmentStream": "trusted_sellers",
+  "dealCount": 56,
   "deals": [
     {
       "asin": "B0C3PQHGR7",
@@ -472,6 +472,81 @@
         "reviews": 11,
         "rating": 9,
         "priceTier": 4
+      }
+    },
+    {
+      "asin": "B01L2T0IDQ",
+      "parentAsin": "B07F5QBRSF",
+      "familyKey": "B07F5QBRSF",
+      "variationCount": 1,
+      "productAgeDays": 3747,
+      "title": "kreg drawer slide jig, cabinet drawer slide jig, khi-slide, set of 2",
+      "brand": "kreg",
+      "brandTier": "top",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "552488",
+        "228013",
+        "328182011",
+        "552262"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "552262",
+          "name": "power tool parts & accessories"
+        },
+        {
+          "id": "552488",
+          "name": "jig accessories"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 23.09,
+      "avg30": 30.75,
+      "avg90": 32.23,
+      "low365": 23.09,
+      "rating": 4.5,
+      "reviewCount": 5152,
+      "rank": 13708,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71Fz8EoDcSL.jpg",
+      "url": "https://www.amazon.com/dp/B01L2T0IDQ",
+      "keepa": "https://keepa.com/#!product/1-B01L2T0IDQ",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2026-12-17T08:31:35.498Z",
+      "priceValidationWarning": null,
+      "dealScore": 102,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 42,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 74,
+      "normalizedScoreBreakdown": {
+        "discount": 20,
+        "brand": 20,
+        "demand": 12,
+        "reviews": 15,
+        "rating": 7,
+        "priceTier": 0
       }
     },
     {
@@ -2179,6 +2254,82 @@
       }
     },
     {
+      "asin": "B0BDMX52BN",
+      "parentAsin": "",
+      "familyKey": "B0BDMX52BN",
+      "variationCount": 0,
+      "productAgeDays": 1553,
+      "title": "rockler portable drill guide, 0–60° angle scale, 1/2 in. chuck, depth stop",
+      "brand": "rockler",
+      "brandTier": "top",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "552488",
+        "552796",
+        "228013",
+        "328182011",
+        "552262"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "552262",
+          "name": "power tool parts & accessories"
+        },
+        {
+          "id": "552488",
+          "name": "jig accessories"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 177.05,
+      "avg30": 217.02,
+      "avg90": 217.48,
+      "low365": 159.99,
+      "rating": 4.3,
+      "reviewCount": 144,
+      "rank": 80591,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61GOnf4NtfL.jpg",
+      "url": "https://www.amazon.com/dp/B0BDMX52BN",
+      "keepa": "https://keepa.com/#!product/1-B0BDMX52BN",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2026-12-17T08:31:35.498Z",
+      "priceValidationWarning": null,
+      "dealScore": 76,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 27,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 53,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 20,
+        "demand": 4,
+        "reviews": 6,
+        "rating": 3,
+        "priceTier": 6
+      }
+    },
+    {
       "asin": "B0HGRBZ13Z",
       "parentAsin": "B0HLFL294N",
       "familyKey": "B0HLFL294N",
@@ -2251,6 +2402,81 @@
         "reviews": 0,
         "rating": 9,
         "priceTier": 2
+      }
+    },
+    {
+      "asin": "B0FKCZTY9Y",
+      "parentAsin": "",
+      "familyKey": "B0FKCZTY9Y",
+      "variationCount": 0,
+      "productAgeDays": 504,
+      "title": "kreg k4 system - with r3 jig, drilling guide & dust collection - adjustable, versatile jig - create rock-solid joints - for materials 1/2\" to 1 1/2\" thick - k4system",
+      "brand": "kreg",
+      "brandTier": "top",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "552488",
+        "228013",
+        "328182011",
+        "552262"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "552262",
+          "name": "power tool parts & accessories"
+        },
+        {
+          "id": "552488",
+          "name": "jig accessories"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 109.99,
+      "avg30": 124.7,
+      "avg90": 134.89,
+      "low365": 99.99,
+      "rating": 4.4,
+      "reviewCount": 72,
+      "rank": 70181,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71kZEK+oF1L.jpg",
+      "url": "https://www.amazon.com/dp/B0FKCZTY9Y",
+      "keepa": "https://keepa.com/#!product/1-B0FKCZTY9Y",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2026-12-17T08:31:35.498Z",
+      "priceValidationWarning": null,
+      "dealScore": 72,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 27,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 52,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 20,
+        "demand": 4,
+        "reviews": 3,
+        "rating": 5,
+        "priceTier": 6
       }
     },
     {
@@ -2569,6 +2795,156 @@
       }
     },
     {
+      "asin": "B08PC9WDFV",
+      "parentAsin": "B07VH24H2L",
+      "familyKey": "B07VH24H2L",
+      "variationCount": 16,
+      "productAgeDays": 2157,
+      "title": "tajima micro chalk, fluorescent green, 32oz/907g, ultrafine",
+      "brand": "tajima",
+      "brandTier": "off",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "553252",
+        "228013",
+        "553244",
+        "553268"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "553244",
+          "name": "measuring & layout tools"
+        },
+        {
+          "id": "553268",
+          "name": "marking tools"
+        },
+        {
+          "id": "553252",
+          "name": "chalk lines"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 35.24,
+      "avg30": 40.43,
+      "avg90": 40.39,
+      "low365": 35.24,
+      "rating": 4.6,
+      "reviewCount": 2697,
+      "rank": 21018,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/41XtUAPf1+L.jpg",
+      "url": "https://www.amazon.com/dp/B08PC9WDFV",
+      "keepa": "https://keepa.com/#!product/1-B08PC9WDFV",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-17T08:31:35.497Z",
+      "priceValidationWarning": null,
+      "dealScore": 63,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 19,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 3,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 47,
+      "normalizedScoreBreakdown": {
+        "discount": 10,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 15,
+        "rating": 8,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B07PTCBGX7",
+      "parentAsin": "B0D1L2QW1C",
+      "familyKey": "B0D1L2QW1C",
+      "variationCount": 3,
+      "productAgeDays": 2730,
+      "title": "woodpeckers slab flattening mill, basic, 38\"x56\" capacity, usa made wood slab leveling jig, includes router sled, rails, clamping dogs",
+      "brand": "woodpeckers",
+      "brandTier": "top",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "552488",
+        "228013",
+        "328182011",
+        "552262"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "552262",
+          "name": "power tool parts & accessories"
+        },
+        {
+          "id": "552488",
+          "name": "jig accessories"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 899.99,
+      "avg30": 991.51,
+      "avg90": 997.16,
+      "low365": 899.99,
+      "rating": 4.5,
+      "reviewCount": 85,
+      "rank": 688180,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61gJzlwRkyL.jpg",
+      "url": "https://www.amazon.com/dp/B07PTCBGX7",
+      "keepa": "https://keepa.com/#!product/1-B07PTCBGX7",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2026-12-17T08:31:35.498Z",
+      "priceValidationWarning": null,
+      "dealScore": 64,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 14,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 46,
+      "normalizedScoreBreakdown": {
+        "discount": 6,
+        "brand": 20,
+        "demand": 0,
+        "reviews": 3,
+        "rating": 7,
+        "priceTier": 10
+      }
+    },
+    {
       "asin": "B0CV765SH1",
       "parentAsin": "B0H2BDVV2C",
       "familyKey": "B0H2BDVV2C",
@@ -2643,6 +3019,81 @@
         "discount": 22,
         "brand": 12,
         "demand": 4,
+        "reviews": 3,
+        "rating": 0,
+        "priceTier": 4
+      }
+    },
+    {
+      "asin": "B0FL9HW3PP",
+      "parentAsin": "",
+      "familyKey": "B0FL9HW3PP",
+      "variationCount": 0,
+      "productAgeDays": 497,
+      "title": "kreg cabinet hardware jig xl - install drawer pulls up to 38\" and knobs faster",
+      "brand": "kreg",
+      "brandTier": "top",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "552488",
+        "228013",
+        "328182011",
+        "552262"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "552262",
+          "name": "power tool parts & accessories"
+        },
+        {
+          "id": "552488",
+          "name": "jig accessories"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 74.99,
+      "avg30": 96.35,
+      "avg90": 98.77,
+      "low365": 74.99,
+      "rating": 4.2,
+      "reviewCount": 66,
+      "rank": 118637,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61ki8SWscKL.jpg",
+      "url": "https://www.amazon.com/dp/B0FL9HW3PP",
+      "keepa": "https://keepa.com/#!product/1-B0FL9HW3PP",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2026-12-17T08:31:35.498Z",
+      "priceValidationWarning": null,
+      "dealScore": 80,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 36,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 45,
+      "normalizedScoreBreakdown": {
+        "discount": 18,
+        "brand": 20,
+        "demand": 0,
         "reviews": 3,
         "rating": 0,
         "priceTier": 4
@@ -2724,6 +3175,90 @@
       }
     },
     {
+      "asin": "B0BWS66RQT",
+      "parentAsin": "B0FHV9Y1FG",
+      "familyKey": "B0FHV9Y1FG",
+      "variationCount": 11,
+      "productAgeDays": 1336,
+      "title": "wera - 05057778001 - bit set, bit-box 20 tx hf, tx 25 x 25 mm, 20 pieces",
+      "brand": "wera",
+      "brandTier": "top",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "8107047011",
+        "552262",
+        "228013",
+        "328182011",
+        "21481432011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "552262",
+          "name": "power tool parts & accessories"
+        },
+        {
+          "id": "21481432011",
+          "name": "screwdriver accessories"
+        },
+        {
+          "id": "552598",
+          "name": "screwdriver bits"
+        },
+        {
+          "id": "8107047011",
+          "name": "specialty bits"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 35.57,
+      "avg30": 35.57,
+      "avg90": 35.57,
+      "low365": 12.65,
+      "rating": 4.6,
+      "reviewCount": 1308,
+      "rank": 107084,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71MQlF-v3CL.jpg",
+      "url": "https://www.amazon.com/dp/B0BWS66RQT",
+      "keepa": "https://keepa.com/#!product/1-B0BWS66RQT",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2026-12-17T08:31:35.498Z",
+      "priceValidationWarning": null,
+      "dealScore": 64,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 0,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 3,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 43,
+      "normalizedScoreBreakdown": {
+        "discount": 0,
+        "brand": 20,
+        "demand": 0,
+        "reviews": 13,
+        "rating": 8,
+        "priceTier": 2
+      }
+    },
+    {
       "asin": "B0FST7S4WR",
       "parentAsin": "",
       "familyKey": "B0FST7S4WR",
@@ -2801,6 +3336,90 @@
         "reviews": 0,
         "rating": 9,
         "priceTier": 4
+      }
+    },
+    {
+      "asin": "B004INGN4W",
+      "parentAsin": "B0D8MQ7PPY",
+      "familyKey": "B0D8MQ7PPY",
+      "variationCount": 9,
+      "productAgeDays": 5737,
+      "title": "festool 497119 granat p80 grit rts (80x133mm) rectangular abrasive sanding sheets, 50-pack",
+      "brand": "festool",
+      "brandTier": "top",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "552594",
+        "228013",
+        "328182011",
+        "552262",
+        "8106314011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "552262",
+          "name": "power tool parts & accessories"
+        },
+        {
+          "id": "8106314011",
+          "name": "power finishing tool parts & accessories"
+        },
+        {
+          "id": "552582",
+          "name": "power sander parts & accessories"
+        },
+        {
+          "id": "552594",
+          "name": "sanding sheets"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 31,
+      "avg30": 32.14,
+      "avg90": 33.25,
+      "low365": 30.98,
+      "rating": 4.7,
+      "reviewCount": 326,
+      "rank": 55534,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/716KcAEZhqL.jpg",
+      "url": "https://www.amazon.com/dp/B004INGN4W",
+      "keepa": "https://keepa.com/#!product/1-B004INGN4W",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2026-12-17T08:31:35.498Z",
+      "priceValidationWarning": null,
+      "dealScore": 64,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 10,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 3,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 41,
+      "normalizedScoreBreakdown": {
+        "discount": 0,
+        "brand": 20,
+        "demand": 4,
+        "reviews": 8,
+        "rating": 9,
+        "priceTier": 0
       }
     },
     {
@@ -2888,6 +3507,90 @@
       }
     },
     {
+      "asin": "B007I799IC",
+      "parentAsin": "B0B6HJGX6N",
+      "familyKey": "B0B6HJGX6N",
+      "variationCount": 3,
+      "productAgeDays": 1062,
+      "title": "west chester 2920 industrial grade powder-free nitrile gloves - [pack of 100] medium, silicone free, beaded cuff, ambidextrous posishield gloves in black",
+      "brand": "west chester",
+      "brandTier": "off",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "553608",
+        "228013",
+        "3180231",
+        "486555011",
+        "4954450011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "3180231",
+          "name": "safety & security"
+        },
+        {
+          "id": "486555011",
+          "name": "personal protective equipment"
+        },
+        {
+          "id": "4954450011",
+          "name": "hand & arm protection"
+        },
+        {
+          "id": "318139011",
+          "name": "lab, safety & work gloves"
+        },
+        {
+          "id": "553608",
+          "name": "safety work gloves"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 22.48,
+      "avg30": 35.52,
+      "avg90": 40.53,
+      "low365": 18.99,
+      "rating": 4.6,
+      "reviewCount": 151,
+      "rank": 812423,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81kcsmx41LL.jpg",
+      "url": "https://www.amazon.com/dp/B007I799IC",
+      "keepa": "https://keepa.com/#!product/1-B007I799IC",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-17T08:31:35.498Z",
+      "priceValidationWarning": null,
+      "dealScore": 97,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 66,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 39,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 0,
+        "reviews": 6,
+        "rating": 8,
+        "priceTier": 0
+      }
+    },
+    {
       "asin": "B0B9HS4JGS",
       "parentAsin": "",
       "familyKey": "B0B9HS4JGS",
@@ -2964,6 +3667,324 @@
         "demand": 4,
         "reviews": 3,
         "rating": 8,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B00UM5GC00",
+      "parentAsin": "",
+      "familyKey": "B00UM5GC00",
+      "variationCount": 0,
+      "productAgeDays": 4236,
+      "title": "3423vpc 93.5\" by 3/4\" timber wolf bandsaw silicone steel low tension resaw blade",
+      "brand": "timberwolf",
+      "brandTier": "off",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "552288",
+        "228013",
+        "328182011",
+        "552262",
+        "8106311011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "552262",
+          "name": "power tool parts & accessories"
+        },
+        {
+          "id": "8106311011",
+          "name": "saw blades, parts & accessories"
+        },
+        {
+          "id": "552286",
+          "name": "blades"
+        },
+        {
+          "id": "552288",
+          "name": "band saw blades"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 25.88,
+      "avg30": 29.93,
+      "avg90": 31.91,
+      "low365": 23.99,
+      "rating": 4.6,
+      "reviewCount": 337,
+      "rank": 97406,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61ioipCzOUL.jpg",
+      "url": "https://www.amazon.com/dp/B00UM5GC00",
+      "keepa": "https://keepa.com/#!product/1-B00UM5GC00",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-17T08:31:35.498Z",
+      "priceValidationWarning": null,
+      "dealScore": 59,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 28,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 34,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 0,
+        "demand": 4,
+        "reviews": 8,
+        "rating": 8,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0BRD2Z6R6",
+      "parentAsin": "",
+      "familyKey": "B0BRD2Z6R6",
+      "variationCount": 0,
+      "productAgeDays": 1196,
+      "title": "proxxon thermocut fence with integrated t-slot and additional angle stop for intricate cuts - accessory for thermocut 115/e - ta 300-27078",
+      "brand": "proxxon",
+      "brandTier": "off",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "8106320011",
+        "228013",
+        "328182011",
+        "552262",
+        "8106311011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "552262",
+          "name": "power tool parts & accessories"
+        },
+        {
+          "id": "8106311011",
+          "name": "saw blades, parts & accessories"
+        },
+        {
+          "id": "13708781",
+          "name": "accessories"
+        },
+        {
+          "id": "8106320011",
+          "name": "saw fences"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 57.73,
+      "avg30": 68.69,
+      "avg90": 69.53,
+      "low365": 54.8,
+      "rating": 4.5,
+      "reviewCount": 275,
+      "rank": 142183,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61EcHmbHrvL.jpg",
+      "url": "https://www.amazon.com/dp/B0BRD2Z6R6",
+      "keepa": "https://keepa.com/#!product/1-B0BRD2Z6R6",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-17T08:31:35.497Z",
+      "priceValidationWarning": null,
+      "dealScore": 55,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 25,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 33,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 0,
+        "demand": 0,
+        "reviews": 8,
+        "rating": 7,
+        "priceTier": 4
+      }
+    },
+    {
+      "asin": "B01DCKSTOS",
+      "parentAsin": "",
+      "familyKey": "B01DCKSTOS",
+      "variationCount": 0,
+      "productAgeDays": 2919,
+      "title": "hobart portable folding welding table- 35inl x 19.5inw x 34inh steel",
+      "brand": "hobart",
+      "brandTier": "off",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "552796",
+        "228013",
+        "328182011",
+        "552262"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "552262",
+          "name": "power tool parts & accessories"
+        },
+        {
+          "id": "552796",
+          "name": "power drill parts & accessories"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 185.48,
+      "avg30": 230.21,
+      "avg90": 230.57,
+      "low365": 164.99,
+      "rating": 4.7,
+      "reviewCount": 62,
+      "rank": 924222,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61iMchfvPcL.jpg",
+      "url": "https://www.amazon.com/dp/B01DCKSTOS",
+      "keepa": "https://keepa.com/#!product/1-B01DCKSTOS",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-17T08:31:35.497Z",
+      "priceValidationWarning": null,
+      "dealScore": 60,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 29,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 32,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 0,
+        "demand": 0,
+        "reviews": 3,
+        "rating": 9,
+        "priceTier": 6
+      }
+    },
+    {
+      "asin": "B0000683BT",
+      "parentAsin": "B0D4M4XMWX",
+      "familyKey": "B0D4M4XMWX",
+      "variationCount": 1,
+      "productAgeDays": 5746,
+      "title": "laserjamb - pms-25 laserjamb procarpenter pms25 pad metric standard tape measure black rubber case, yellow accent",
+      "brand": "laserjamb",
+      "brandTier": "off",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "553284",
+        "228013",
+        "553244",
+        "11646393011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "553244",
+          "name": "measuring & layout tools"
+        },
+        {
+          "id": "11646393011",
+          "name": "linear measurement"
+        },
+        {
+          "id": "553284",
+          "name": "tape measures"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 20.45,
+      "avg30": 23.89,
+      "avg90": 24.41,
+      "low365": 10.99,
+      "rating": 4.7,
+      "reviewCount": 391,
+      "rank": 227792,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/717csM5OdZL.jpg",
+      "url": "https://www.amazon.com/dp/B0000683BT",
+      "keepa": "https://keepa.com/#!product/1-B0000683BT",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-17T08:31:35.497Z",
+      "priceValidationWarning": null,
+      "dealScore": 55,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 24,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 31,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 0,
+        "demand": 0,
+        "reviews": 8,
+        "rating": 9,
         "priceTier": 0
       }
     },
@@ -3049,6 +4070,339 @@
         "reviews": 8,
         "rating": 5,
         "priceTier": 0
+      }
+    },
+    {
+      "asin": "B00BKAF7QQ",
+      "parentAsin": "",
+      "familyKey": "B00BKAF7QQ",
+      "variationCount": 0,
+      "productAgeDays": 3665,
+      "title": "timber wolf bandsaw blade 1/2\" x 105\", 4 tpi",
+      "brand": "timber wolf",
+      "brandTier": "off",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "552288",
+        "228013",
+        "328182011",
+        "552262",
+        "8106311011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "552262",
+          "name": "power tool parts & accessories"
+        },
+        {
+          "id": "8106311011",
+          "name": "saw blades, parts & accessories"
+        },
+        {
+          "id": "552286",
+          "name": "blades"
+        },
+        {
+          "id": "552288",
+          "name": "band saw blades"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 26,
+      "avg30": 29.82,
+      "avg90": 31.55,
+      "low365": 22.99,
+      "rating": 4.5,
+      "reviewCount": 224,
+      "rank": 101797,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71dBTOlySmL.jpg",
+      "url": "https://www.amazon.com/dp/B00BKAF7QQ",
+      "keepa": "https://keepa.com/#!product/1-B00BKAF7QQ",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-17T08:31:35.498Z",
+      "priceValidationWarning": null,
+      "dealScore": 56,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 26,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 27,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 0,
+        "demand": 0,
+        "reviews": 6,
+        "rating": 7,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B000ZRXOBK",
+      "parentAsin": "B0C8479F5Q",
+      "familyKey": "B0C8479F5Q",
+      "variationCount": 45,
+      "productAgeDays": 3047,
+      "title": "flexcut #6 palm sweep, high carbon steel, solid ash handle, 1/2 inch (fr446)",
+      "brand": "flexcut",
+      "brandTier": "off",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "553148",
+        "228013",
+        "328182011",
+        "551238",
+        "553142"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551238",
+          "name": "hand tools"
+        },
+        {
+          "id": "553142",
+          "name": "chisels"
+        },
+        {
+          "id": "553148",
+          "name": "wood chisels"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 25.95,
+      "avg30": 26.91,
+      "avg90": 27.6,
+      "low365": 24.45,
+      "rating": 4.8,
+      "reviewCount": 144,
+      "rank": 39571,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/31c9StdQdaL.jpg",
+      "url": "https://www.amazon.com/dp/B000ZRXOBK",
+      "keepa": "https://keepa.com/#!product/1-B000ZRXOBK",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-17T08:31:35.498Z",
+      "priceValidationWarning": null,
+      "dealScore": 48,
+      "scoreBreakdown": {
+        "rating": 24,
+        "discount": 8,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 8,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 24,
+      "normalizedScoreBreakdown": {
+        "discount": 0,
+        "brand": 0,
+        "demand": 8,
+        "reviews": 6,
+        "rating": 10,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0017O4DEW",
+      "parentAsin": "",
+      "familyKey": "B0017O4DEW",
+      "variationCount": 0,
+      "productAgeDays": 5746,
+      "title": "proxxon 28987 80-grit/150-grit sanding pad with 10 sanding discs",
+      "brand": "proxxon",
+      "brandTier": "off",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "552594",
+        "256167011",
+        "228013",
+        "328182011",
+        "552262",
+        "8106314011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "552262",
+          "name": "power tool parts & accessories"
+        },
+        {
+          "id": "8106314011",
+          "name": "power finishing tool parts & accessories"
+        },
+        {
+          "id": "552582",
+          "name": "power sander parts & accessories"
+        },
+        {
+          "id": "552594",
+          "name": "sanding sheets"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 25.4,
+      "avg30": 30.09,
+      "avg90": 31.71,
+      "low365": 20.5,
+      "rating": 4,
+      "reviewCount": 193,
+      "rank": 199950,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61V7H0sxD4L.jpg",
+      "url": "https://www.amazon.com/dp/B0017O4DEW",
+      "keepa": "https://keepa.com/#!product/1-B0017O4DEW",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-17T08:31:35.497Z",
+      "priceValidationWarning": null,
+      "dealScore": 57,
+      "scoreBreakdown": {
+        "rating": 20,
+        "discount": 29,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 20,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 0,
+        "demand": 0,
+        "reviews": 6,
+        "rating": 0,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B00DXOZ0FU",
+      "parentAsin": "",
+      "familyKey": "B00DXOZ0FU",
+      "variationCount": 0,
+      "productAgeDays": 3689,
+      "title": "timber wolf bandsaw blade 1/2\" x 131 1/2\", 4 tpi",
+      "brand": "timber wolf",
+      "brandTier": "off",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "552288",
+        "228013",
+        "328182011",
+        "552262",
+        "8106311011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "552262",
+          "name": "power tool parts & accessories"
+        },
+        {
+          "id": "8106311011",
+          "name": "saw blades, parts & accessories"
+        },
+        {
+          "id": "552286",
+          "name": "blades"
+        },
+        {
+          "id": "552288",
+          "name": "band saw blades"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 41.99,
+      "avg30": 41.99,
+      "avg90": 43.95,
+      "low365": 36,
+      "rating": 4.5,
+      "reviewCount": 65,
+      "rank": 154143,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71dBTOlySmL.jpg",
+      "url": "https://www.amazon.com/dp/B00DXOZ0FU",
+      "keepa": "https://keepa.com/#!product/1-B00DXOZ0FU",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-17T08:31:35.498Z",
+      "priceValidationWarning": null,
+      "dealScore": 36,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 6,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 12,
+      "normalizedScoreBreakdown": {
+        "discount": 0,
+        "brand": 0,
+        "demand": 0,
+        "reviews": 3,
+        "rating": 7,
+        "priceTier": 2
       }
     }
   ]

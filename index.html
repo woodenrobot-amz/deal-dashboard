@@ -994,6 +994,12 @@
       render();
       await loadKeepaStatus();
       window.setInterval(renderKeepaTokenStatus, 15000);
+      window.setInterval(function() {
+        if (state.deals.some(deal => deal.lightningDeal && !activeLightningDeal(deal))) {
+          state.deals = state.deals.filter(activeLightningDeal);
+          render();
+        }
+      }, 60000);
       resumeActiveWorkflow();
 
       if ("serviceWorker" in navigator) {
@@ -1749,8 +1755,13 @@
       els.dealGrid.after(button);
     }
 
+    function activeLightningDeal(deal) {
+      return !deal.lightningDeal || Date.parse(deal.expiresAt) > Date.now();
+    }
+
     function renderDeals() {
       let filtered = state.deals.filter(function(deal) {
+        if (!activeLightningDeal(deal)) return false;
         if (state.ignoredAsins.has(deal.asin) || state.hiddenAsins.has(deal.asin)) return false;
         if (state.showBookmarksOnly && !state.bookmarkedAsins.has(deal.asin)) return false;
         if (state.selectedTag !== "All" && !deal.tags.includes(state.selectedTag)) return false;
@@ -1821,6 +1832,7 @@
             <div class="meta-row">
               <div class="price-stack">
                 <span class="price">${priceHtml}</span>
+                ${deal.lightningDeal ? '<span class="mini-tag">⚡ Lightning · ends ' + escapeHtml(new Date(deal.expiresAt).toLocaleTimeString([], {hour: "numeric", minute: "2-digit"})) + '</span>' : ""}
                 ${deal.avg30 > 0 && deal.price > deal.avg30 ? '<span role="note">⚠ Above 30-day average</span>' : ""}
                 ${avg30Html}
                 ${avg90Html}
@@ -1885,7 +1897,7 @@
 
     function renderTags() {
       const tagsMap = {};
-      state.deals.forEach(function(deal) {
+      state.deals.filter(activeLightningDeal).forEach(function(deal) {
         deal.tags.forEach(function(tag) {
           tagsMap[tag] = (tagsMap[tag] || 0) + 1;
         });
@@ -1894,7 +1906,7 @@
       const sortedTags = Object.keys(tagsMap).sort();
       const allActive = state.selectedTag === "All" ? "active" : "";
 
-      let html = `<div class="tag-pill ${allActive}" onclick="setTag('All')">All (${state.deals.length})</div>`;
+      let html = `<div class="tag-pill ${allActive}" onclick="setTag('All')">All (${state.deals.filter(activeLightningDeal).length})</div>`;
       html += sortedTags.map(function(tag) {
         const active = state.selectedTag === tag ? "active" : "";
         return `<div class="tag-pill ${active}" onclick="setTag('${escapeJs(tag)}')">${escapeHtml(tag)} (${tagsMap[tag]})</div>`;
@@ -1976,3 +1988,4 @@
   </script>
 </body>
 </html>
+

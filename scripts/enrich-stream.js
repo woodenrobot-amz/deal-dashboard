@@ -10,6 +10,7 @@ const ENRICH_LIMITS = {
   dudes_power: 125,
   dad_impulse: 125,
   dad_outdoors: 125,
+  lightning_deals: 125,
   three_d_printing: 125,
   
   deals_for_dudes: 125,
@@ -510,6 +511,12 @@ function mergeSources(a = [], b = []) {
 }
 
 function chooseBetterDeal(existing, incoming) {
+  // A still-live Lightning Deal must retain its actual promotional price.
+  const existingLightning = Boolean(existing.lightningDeal && Date.parse(existing.expiresAt) > Date.now());
+  const incomingLightning = Boolean(incoming.lightningDeal && Date.parse(incoming.expiresAt) > Date.now());
+  if (existingLightning !== incomingLightning) return incomingLightning ? incoming : existing;
+  if (existingLightning && incomingLightning) return Date.parse(incoming.updatedAt) >= Date.parse(existing.updatedAt) ? incoming : existing;
+
   if ((incoming.normalizedScore || 0) > (existing.normalizedScore || 0)) return incoming;
   if ((incoming.normalizedScore || 0) < (existing.normalizedScore || 0)) return existing;
 
@@ -542,7 +549,7 @@ function dedupeDeals(deals) {
       ...better,
       category: mergeCategories(existing.category, deal.category),
       sources: mergeSources(existing.sources, deal.sources),
-      dealScore: Math.max(existing.dealScore || 0, deal.dealScore || 0)
+      dealScore: better.lightningDeal ? better.dealScore : Math.max(existing.dealScore || 0, deal.dealScore || 0)
     });
   }
 
@@ -573,7 +580,7 @@ function dedupeDeals(deals) {
           deal.asin
         ].filter(Boolean))
       ],
-      dealScore: Math.max(existing.dealScore || 0, deal.dealScore || 0)
+      dealScore: better.lightningDeal ? better.dealScore : Math.max(existing.dealScore || 0, deal.dealScore || 0)
     });
   }
 
@@ -588,19 +595,21 @@ function removeExpiredDeals(deals) {
   const cutoff = Date.now() - MAX_DEAL_AGE_HOURS * 60 * 60 * 1000;
 
   return deals.filter(deal => {
+    if (deal.lightningDeal && !(Date.parse(deal.expiresAt) > Date.now())) return false;
     if (!deal.updatedAt) return false;
     return new Date(deal.updatedAt).getTime() > cutoff;
   });
 }
 
 function isActiveDeal(deal) {
+  if (deal.lightningDeal && !(Date.parse(deal.expiresAt) > Date.now())) return false;
   if (!deal.updatedAt) return false;
 
   const cutoff = Date.now() - MAX_DEAL_AGE_HOURS * 60 * 60 * 1000;
   return new Date(deal.updatedAt).getTime() > cutoff;
 }
 
-async function fetchProducts(asins) {
+async function fetchProducts(asins, initialStatus = null) {
   if (!asins.length) {
     return {
       products: [],
@@ -611,7 +620,7 @@ async function fetchProducts(asins) {
   const MAX_BATCH_SIZE = 100;
   const allProducts = [];
   let latestTokensLeft = null;
-  let previousStatus = null;
+  let previousStatus = initialStatus;
 
   for (let i = 0; i < asins.length; i += MAX_BATCH_SIZE) {
     const batch = asins.slice(i, i + MAX_BATCH_SIZE);
@@ -639,11 +648,65 @@ async function fetchProducts(asins) {
 
   return {
     products: allProducts,
-    tokensLeft: latestTokensLeft
+    tokensLeft: latestTokensLeft,
+    status: previousStatus
   };
 }
 
+async function runLightning() {
+  const { discover, verify, isExpired } = require("./lightning-deals");
+  const ignoredAsins = readIgnoredAsins();
+  const ignoredParents = readIgnoredParentAsins();
+  const ignored = new Set([...ignoredAsins, ...ignoredParents]);
+  const result = await discover(KEEPA_API_KEY, ignored);
+  console.log(`Lightning discovery: ${result.found} returned, ${result.rows.length} selected.`);
+  const asins = result.rows.map(row => normalizeAsin(row.asin));
+  const { products, status } = await fetchProducts(asins, result.status);
+  let previousStatus = status || result.status;
+  const newDeals = [];
+  for (const product of products) {
+    const asin = normalizeAsin(product.asin);
+    if (!asins.includes(asin) || ignored.has(asin) || ignoredParents.has(getParentAsin(product))) continue;
+    // Retain only the requested rating floor; no history, price, reviews,
+    // discount, or rank threshold in this tuning run.
+    if (!(getRating(product) >= 4)) continue;
+    const verified = await verify(KEEPA_API_KEY, asin, previousStatus);
+    previousStatus = verified.status;
+    if (!verified.offer) continue;
+    const deal = {
+      ...normalizeProduct(product, STREAM_NAME),
+      ...verified.offer,
+      lightningDeal: true,
+      category: "lightning_deals"
+    };
+    if (!deal.title) continue;
+    deal.priceValidationWarning = deal.avg30 > 0 && deal.price > deal.avg30 ? "Price above 30-day average" : null;
+    const score = scoreDeal(deal);
+    Object.assign(deal, {
+      dealScore: score.total, scoreBreakdown: score.breakdown,
+      normalizedScore: score.normalizedTotal, normalizedScoreBreakdown: score.normalizedBreakdown
+    });
+    newDeals.push(deal);
+  }
+  const existingFile = readJson("data/deals.json", { deals: [] });
+  // A prior same-day offer that was checked again but is no longer available
+  // must not survive the merge. Preserve unrelated deals.
+  const checked = new Set(products.map(product => normalizeAsin(product.asin)));
+  const existing = (existingFile.deals || []).filter(deal =>
+    !isExpired(deal) && !(deal.lightningDeal && checked.has(deal.asin))
+  );
+  const merged = removeExpiredDeals(dedupeDeals([...existing, ...newDeals]))
+    .filter(deal => !ignoredAsins.has(normalizeAsin(deal.asin)))
+    .filter(deal => !deal.parentAsin || !ignoredParents.has(normalizeAsin(deal.parentAsin)));
+  writeJson("data/deals.json", {
+    generatedAt: new Date().toISOString(), source: "keepa-enrichment",
+    lastEnrichmentStream: STREAM_NAME, dealCount: merged.length, deals: merged
+  });
+  console.log(`Lightning sweep: ${asins.length} selected, ${products.length} enriched, ${newDeals.length} verified available; tokens left: ${previousStatus?.tokensLeft ?? "unknown"}.`);
+}
+
 async function run() {
+  if (STREAM_NAME === "lightning_deals") return runLightning();
   const ignoredAsins = readIgnoredAsins();
   const ignoredParentAsins = readIgnoredParentAsins();
 
@@ -698,7 +761,7 @@ async function run() {
 
   const mergedDeals = removeExpiredDeals(
     dedupeDeals([
-      ...existingDeals,
+      ...removeExpiredDeals(existingDeals),
       ...newDeals
     ])
   )
@@ -767,3 +830,4 @@ run().catch(err => {
   console.error(err);
   process.exit(1);
 });
+

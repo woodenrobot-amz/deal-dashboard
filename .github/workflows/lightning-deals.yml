@@ -23,7 +23,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Discover, enrich and verify active Lightning Deals
+      - name: Discover and enrich Lightning Deals
         env:
           KEEPA_API_KEY: ${{ secrets.KEEPA_API_KEY }}
           CAPTURE_KEEPA_STATUS: "1"

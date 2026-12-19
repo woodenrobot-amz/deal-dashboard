@@ -57,31 +57,17 @@ async function discover(key, ignored, request = requestKeepa, now = Date.now) {
   return { rows: [...selected.values()], status, found };
 }
 
-function availableOffer(rows, asin, now) {
-  return rows.find(row => normalizeAsin(row.asin) === asin &&
-    row.dealState === "AVAILABLE" && Number(row.dealPrice) > 0 &&
-    expiry(row.startTime) > 0 && expiry(row.startTime) <= now &&
-    expiry(row.endTime) > now) || null;
-}
-
-// The browsing endpoint does not expose sold-out state. Verify the exact
-// offer before saving it; a regular Buy Box price is never a fallback.
-async function verify(key, asin, previousStatus, request = requestKeepa, now = Date.now) {
-  const status = await request(apiUrl("lightningdeal", key, { domain: 1, asin, state: "AVAILABLE" }), {
-    source: "verify:lightning_deals", minimumTokens: 1 + TOKEN_FLOOR, previousStatus
-  });
-  if (!Array.isArray(status.lightningDeals)) throw new Error("Keepa Lightning response missing lightningDeals");
-  const offer = availableOffer(status.lightningDeals, asin, now());
-  return { status, offer: offer ? {
-    price: Number(offer.dealPrice) / 100,
-    expiresAt: new Date(expiry(offer.endTime)).toISOString(),
-    lightningDealId: offer.dealId || null,
-    percentClaimed: offer.percentClaimed ?? null
-  } : null };
+// Use the category-filtered discovery response; no per-ASIN API calls.
+function discoveryOffer(row, now = Date.now()) {
+  if (!row || !activeDiscovery(row, now)) return null;
+  return {
+    price: Number(row.current[8]) / 100,
+    expiresAt: new Date(expiry(row.lightningEnd)).toISOString()
+  };
 }
 
 function isExpired(deal, now = Date.now()) {
   return Boolean(deal.lightningDeal && !(Date.parse(deal.expiresAt) > now));
 }
 
-module.exports = { ROOT_CATEGORIES, LIMIT, selection, expiry, activeDiscovery, discover, availableOffer, verify, isExpired };
+module.exports = { ROOT_CATEGORIES, LIMIT, selection, expiry, activeDiscovery, discover, discoveryOffer, isExpired };

@@ -5,6 +5,9 @@ on:
     paths:
       - 'scripts/keepa-request.js'
       - 'scripts/enrich-stream.js'
+      - 'scripts/lightning-deals.js'
+      - 'scripts/tests/lightning-deals.test.js'
+      - '.github/workflows/lightning-deals.yml'
       - 'scripts/keepa-discovery.js'
       - 'scripts/tests/keepa-enrichment.test.js'
       - '.github/workflows/test-keepa-requests.yml'
@@ -13,6 +16,9 @@ on:
     paths:
       - 'scripts/keepa-request.js'
       - 'scripts/enrich-stream.js'
+      - 'scripts/lightning-deals.js'
+      - 'scripts/tests/lightning-deals.test.js'
+      - '.github/workflows/lightning-deals.yml'
       - 'scripts/keepa-discovery.js'
       - 'scripts/tests/keepa-enrichment.test.js'
       - '.github/workflows/test-keepa-requests.yml'
@@ -30,4 +36,6 @@ jobs:
           node-version: 22
       - run: node --check scripts/enrich-stream.js
       - run: node --check scripts/keepa-discovery.js
-      - run: node --test scripts/tests/keepa-enrichment.test.js
+      - run: node --check scripts/lightning-deals.js
+      - run: node --test scripts/tests/keepa-enrichment.test.js scripts/tests/lightning-deals.test.js
+

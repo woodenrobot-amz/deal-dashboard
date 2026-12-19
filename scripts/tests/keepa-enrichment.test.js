@@ -105,3 +105,39 @@ test('125 candidates continue to the second batch after crossing the token floor
   const marked = JSON.parse(r.files.get('data/discovered-asins.json')).asins.filter(i => i.enrichedAt && i.enrichedAt !== 'existing');
   assert.equal(marked.length, 2);
 });
+
+
+test('combined lightning sweep overrides regular price and removes expired offers', async () => {
+  const now = Date.now();
+  const product = {asin:'B000000001', title:'Test tool', brand:'dewalt',
+    stats:{current:Array(19).fill(1000), avg90:Array(19).fill(5000)}, rating:40};
+  const files = new Map([['data/deals.json', JSON.stringify({deals:[
+    {asin:'B000000001', title:'regular', price:10, updatedAt:new Date(now).toISOString(), normalizedScore:99},
+    {asin:'B000000002', lightningDeal:true, expiresAt:new Date(now-1000).toISOString(), updatedAt:new Date(now).toISOString()}
+  ]})]]);
+  const errors = [];
+  const context = {
+    require(name) {
+      if (name === 'fs') return { existsSync: p => files.has(p), readFileSync:p=>files.get(p),
+        mkdirSync:()=>{}, writeFileSync:(p,s)=>files.set(p,s) };
+      if (name === './keepa-request') return {requestKeepa:async()=>({products:[product],tokensLeft:100})};
+      if (name === './lightning-deals') return {
+        discover:async()=>({found:1,rows:[{asin:product.asin}],status:{tokensLeft:400}}),
+        verify:async()=>({status:{tokensLeft:99},offer:{price:1,expiresAt:new Date(now+60000).toISOString()}}),
+        isExpired:deal=>deal.lightningDeal && Date.parse(deal.expiresAt)<=now
+      };
+      throw Error(name);
+    },
+    process:{env:{KEEPA_API_KEY:'test'},argv:['node','script','lightning_deals'],exit:c=>errors.push(c)},
+    console:{log:()=>{},error:e=>errors.push(e)}, URL, URLSearchParams, Date, Set, Map
+  };
+  vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../enrich-stream.js'),'utf8'),context);
+  await new Promise(setImmediate);
+  assert.deepEqual(errors,[]);
+  const {deals} = JSON.parse(files.get('data/deals.json'));
+  assert.equal(deals.length,1);
+  assert.equal(deals[0].price,1);
+  assert.equal(deals[0].lightningDeal,true);
+  assert.ok(deals[0].category.includes('lightning_deals'));
+  assert.equal(deals[0].avg90,50);
+});

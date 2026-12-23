@@ -122,8 +122,9 @@ test('combined lightning sweep overrides regular price and removes expired offer
         mkdirSync:()=>{}, writeFileSync:(p,s)=>files.set(p,s) };
       if (name === './keepa-request') return {requestKeepa:async()=>({products:[product],tokensLeft:100})};
       if (name === './lightning-deals') return {
-        discover:async()=>({found:1,rows:[{asin:product.asin}],status:{tokensLeft:400}}),
-        verify:async()=>({status:{tokensLeft:99},offer:{price:1,expiresAt:new Date(now+60000).toISOString()}}),
+        selection:()=>({}), LIMIT:125,
+        discover:async(_key,_ignored,_request,_now,onPage)=>{onPage({page:0,events:[{asin:product.asin,reason:"selected"}]});return {found:1,rows:[{asin:product.asin}],status:{tokensLeft:400},stopReason:"last_page"};},
+        discoveryOffer:()=>({price:1,expiresAt:new Date(now+60000).toISOString()}),
         isExpired:deal=>deal.lightningDeal && Date.parse(deal.expiresAt)<=now
       };
       throw Error(name);
@@ -140,4 +141,8 @@ test('combined lightning sweep overrides regular price and removes expired offer
   assert.equal(deals[0].lightningDeal,true);
   assert.ok(deals[0].category.includes('lightning_deals'));
   assert.equal(deals[0].avg90,50);
+  const audit = JSON.parse(files.get('data/lightning-audit.json'));
+  assert.equal(audit.stage,'complete');
+  assert.equal(audit.enrichment[0].reason,'eligible');
+  assert.equal(audit.merge[0].reason,'saved');
 });

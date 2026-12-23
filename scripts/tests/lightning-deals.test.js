@@ -1,6 +1,6 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const { selection, discover, verify, isExpired, ROOT_CATEGORIES, LIMIT } = require("../lightning-deals");
+const { selection, discover, verify, discoveryOffer, isExpired, ROOT_CATEGORIES, LIMIT } = require("../lightning-deals");
 
 const now = Date.UTC(2026, 11, 19, 19, 30);
 const minute = (now - Date.UTC(2011, 0, 1)) / 60000;
@@ -65,4 +65,50 @@ test("verification returns the actual cents price and exact end, excludes sold o
 test("malformed API data fails closed", async () => {
   await assert.rejects(discover("test", new Set(), async () => ({ deals: {} }), clock), /missing deals.dr/);
   await assert.rejects(verify("test", asin(1), null, async () => ({}), clock), /missing lightningDeals/);
+});
+
+test("audit includes rejected rows, duplicates and rows beyond the selection cap", async () => {
+  const pages = [];
+  const rows = [row(1), row(1), row(2, { rootCat: 1 }), row(3, {lightningEnd: minute}),
+    row(4), ...Array.from({length:145}, (_,i)=>row(i+5))];
+  const result = await discover("test", new Set([asin(4)]), async () => ({deals:{dr:rows}}), clock, p=>pages.push(p));
+  assert.equal(result.rows.length, 125);
+  assert.equal(result.stopReason, "selection_cap");
+  assert.equal(pages[0].events.length,150);
+  assert.deepEqual(pages[0].events.slice(0,5).map(e=>e.reason), ["selected","duplicate","root_category","expired_or_missing_end","ignored_asin"]);
+  assert.equal(pages[0].events.at(-1).reason,"limit_reached");
+  assert.deepEqual(discoveryOffer(row(1),now), {price:.01, expiresAt:new Date(now+60000).toISOString()});
+});
+
+test("historical diagnostic distinguishes missing data, capped search and family dedupe", () => {
+  const {auditResult} = require("../asin-diagnostic");
+  assert.equal(auditResult(null,asin(1)).reason,"no_historical_audit");
+  const audit={stage:"complete", discovery:{stopReason:"selection_cap"}, pages:[], enrichment:[], merge:[]};
+  assert.equal(auditResult(audit,asin(1)).reason,"not_returned_in_fetched_pages");
+  audit.discovery.stopReason="last_page";
+  assert.equal(auditResult(audit,asin(1)).reason,"not_returned_in_completed_query");
+  audit.merge.push({asin:asin(1),reason:"family_deduped",winnerAsin:asin(2)});
+  assert.equal(auditResult(audit,asin(1)).merge[0].winnerAsin,asin(2));
+  assert.equal(auditResult(audit,asin(1)).reason,"family_deduped");
+});
+
+test("diagnostic checks the exact ASIN without changing deal files and compares live discovery", async () => {
+  const {diagnose} = require("../asin-diagnostic");
+  const calls=[];
+  const report=await diagnose({asin:asin(1), key:"test", now:clock, request:async url=>{
+    const u=new URL(url); calls.push(u.pathname);
+    if(u.pathname==="/product") return {products:[{asin:asin(1),rootCategory:228013,rating:45}],tokensLeft:100};
+    if(u.pathname==="/lightningdeal") {
+      assert.equal(u.searchParams.has("state"),false);
+      assert.equal(u.searchParams.get("asin"),asin(1));
+      return {lightningDeals:[{asin:asin(1),dealState:"SOLDOUT",startTime:minute-1,endTime:minute+1,dealPrice:100}],tokensLeft:100};
+    }
+    return {deals:{dr:[row(2)]},tokensLeft:100};
+  }});
+  assert.deepEqual(calls,["/product","/lightningdeal","/deal"]);
+  assert.equal(report.live.product.categoryAllowed,true);
+  assert.equal(report.live.lightningOffers.offers[0].state,"SOLDOUT");
+  assert.equal(report.live.discoveryReplay.reason,"not_returned_in_completed_query");
+  assert.equal(report.live.discoveryReplay.selectedNow,false);
+  assert.deepEqual(report.errors,[]);
 });

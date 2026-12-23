@@ -1,0 +1,39 @@
+name: ASIN Diagnostic
+
+on:
+  workflow_dispatch:
+    inputs:
+      asin:
+        description: Amazon US ASIN to investigate
+        required: true
+        type: string
+        default: B0HNK24MBS
+      replay:
+        description: Replay the current Lightning discovery query (additional Keepa tokens)
+        default: true
+        type: boolean
+
+permissions:
+  contents: read
+
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Diagnose ASIN without changing deals
+        env:
+          KEEPA_API_KEY: ${{ secrets.KEEPA_API_KEY }}
+          DIAGNOSTIC_ASIN: ${{ inputs.asin }}
+          DIAGNOSTIC_REPLAY: ${{ inputs.replay }}
+        run: node scripts/asin-diagnostic.js
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: asin-diagnostic-${{ github.run_id }}-${{ github.run_attempt }}
+          path: asin-diagnostic.json
+          if-no-files-found: ignore

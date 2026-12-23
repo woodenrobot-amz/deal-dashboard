@@ -24,18 +24,35 @@ function apiUrl(endpoint, key, params) {
   return url.toString();
 }
 
-function activeDiscovery(row, now) {
-  return ROOT_CATEGORIES.includes(Number(row.rootCat)) &&
-    Number(row.current?.[8]) > 0 && expiry(row.lightningEnd) > now &&
-    /^[A-Z0-9]{10}$/.test(normalizeAsin(row.asin));
+function discoveryOffer(row, now = Date.now()) {
+  const cents = Number(row.current?.[8]);
+  const end = expiry(row.lightningEnd);
+  return cents > 0 && end > now
+    ? { price: cents / 100, expiresAt: new Date(end).toISOString() }
+    : null;
 }
 
-// One category-filtered query, paging only as necessary. Never carry an old
-// Lightning Deal into a future run through the ordinary pending ASIN pool.
-async function discover(key, ignored, request = requestKeepa, now = Date.now) {
+function discoveryReason(row, ignored, now) {
+  if (!/^[A-Z0-9]{10}$/.test(normalizeAsin(row.asin))) return "invalid_asin";
+  if (!ROOT_CATEGORIES.includes(Number(row.rootCat))) return "root_category";
+  if (!(Number(row.current?.[8]) > 0)) return "no_lightning_price";
+  if (!(expiry(row.lightningEnd) > now)) return "expired_or_missing_end";
+  if (ignored.has(normalizeAsin(row.asin))) return "ignored_asin";
+  if (ignored.has(normalizeAsin(row.parentAsin))) return "ignored_parent";
+  return "selected";
+}
+
+function activeDiscovery(row, now) {
+  return discoveryReason(row, new Set(), now) === "selected";
+}
+
+// Capture every returned row, including those beyond the selection cap.
+async function discover(key, ignored, request = requestKeepa, now = Date.now, onPage = () => {}) {
   const selected = new Map();
   let status = null;
   let found = 0;
+  let stopReason = "page_limit";
+  let pages = 0;
   for (let page = 0; page < 10 && selected.size < LIMIT; page++) {
     status = await request(apiUrl("deal", key, { selection: JSON.stringify(selection(page)) }), {
       source: "discovery:lightning_deals", minimumTokens: 5 + TOKEN_FLOOR,
@@ -44,17 +61,25 @@ async function discover(key, ignored, request = requestKeepa, now = Date.now) {
     const rows = status.deals?.dr;
     if (!Array.isArray(rows)) throw new Error("Keepa Deals response missing deals.dr");
     found += rows.length;
+    const events = [];
     for (const row of rows) {
       const asin = normalizeAsin(row.asin);
-      if (activeDiscovery(row, now()) && !ignored.has(asin) &&
-          !ignored.has(normalizeAsin(row.parentAsin))) {
-        if (!selected.has(asin)) selected.set(asin, row);
-        if (selected.size === LIMIT) break;
+      let reason = discoveryReason(row, ignored, now());
+      if (reason === "selected") {
+        if (selected.has(asin)) reason = "duplicate";
+        else if (selected.size >= LIMIT) reason = "limit_reached";
+        else selected.set(asin, row);
       }
+      events.push({ asin, parentAsin: normalizeAsin(row.parentAsin), page,
+        rootCategory: row.rootCat ?? null, lightningPriceCents: row.current?.[8] ?? null,
+        lightningEndKeepaMinutes: row.lightningEnd ?? null, reason });
     }
-    if (rows.length < 150) break;
+    pages++;
+    onPage({ page, returned: rows.length, events });
+    if (rows.length < 150) { stopReason = "last_page"; break; }
+    if (selected.size >= LIMIT) { stopReason = "selection_cap"; break; }
   }
-  return { rows: [...selected.values()], status, found };
+  return { rows: [...selected.values()], status, found, pages, stopReason };
 }
 
 function availableOffer(rows, asin, now) {
@@ -84,4 +109,4 @@ function isExpired(deal, now = Date.now()) {
   return Boolean(deal.lightningDeal && !(Date.parse(deal.expiresAt) > now));
 }
 
-module.exports = { ROOT_CATEGORIES, LIMIT, selection, expiry, activeDiscovery, discover, availableOffer, verify, isExpired };
+module.exports = { ROOT_CATEGORIES, LIMIT, selection, expiry, apiUrl, discoveryOffer, discoveryReason, activeDiscovery, discover, availableOffer, verify, isExpired };

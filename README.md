@@ -24,3 +24,15 @@ In the app, use Set / Replace Token to save a token and Forget Token to
 remove it from the device. Forget Token is disabled while a workflow run is
 being tracked. Because any script on the origin can read `localStorage`,
 keep the token scoped as above and rotate it promptly if it may have leaked.
+
+
+## ASIN Diagnostic
+
+In **Actions**, enter an ASIN, optionally replay the Lightning discovery query,
+and tap **Diagnose ASIN**. The existing Actions-only token dispatches and tracks
+the job. The PWA matches a unique request identifier to its run and reads that
+run's ASIN-scoped report from the public check annotations (no additional token
+permissions); the full JSON remains available as a run artifact. Results from
+the most recent diagnostic are retained on this device. The run does not write
+deal data. Live findings are not historical proof; the audit section refers to
+the last saved Lightning sweep.

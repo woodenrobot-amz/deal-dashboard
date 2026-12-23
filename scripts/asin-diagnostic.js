@@ -96,6 +96,25 @@ async function diagnose({ asin, key, replay = true, request = requestKeepa, now 
   return report;
 }
 
+// Compact, ASIN-scoped report for the public check annotation. Full details
+// remain in the existing JSON artifact; no diagnostic data is committed.
+function pwaReport(report, runId, runAttempt) {
+  const deal = report.storage.deal;
+  const ordinary = report.storage.ordinaryDiscovery;
+  return {
+    ...report, runId: String(runId || ""), runAttempt: String(runAttempt || ""),
+    storage: { ...report.storage,
+      deal: deal ? { asin: deal.asin, title: deal.title, category: deal.category,
+        price: deal.price, lightningDeal: deal.lightningDeal, updatedAt: deal.updatedAt } : null,
+      ordinaryDiscovery: ordinary ? { asin: ordinary.asin, streams: ordinary.streams,
+        enrichedAt: ordinary.enrichedAt } : null }
+  };
+}
+
+function annotationMessage(report) {
+  return JSON.stringify(report).replace(/%/g, "%25").replace(/\r/g, "%0D").replace(/\n/g, "%0A");
+}
+
 async function main() {
   // This workflow is read-only: no production data files or token status writes.
   process.env.CAPTURE_KEEPA_STATUS = "0";
@@ -104,6 +123,10 @@ async function main() {
   const output = JSON.stringify(report, null, 2);
   console.log(output);
   fs.writeFileSync("asin-diagnostic.json", output);
+  if (process.env.GITHUB_ACTIONS === "true") {
+    console.log("::notice file=scripts/asin-diagnostic.js,line=1,title=ASIN Diagnostic Result::" +
+      annotationMessage(pwaReport(report, process.env.GITHUB_RUN_ID, process.env.GITHUB_RUN_ATTEMPT)));
+  }
   if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,
     "## ASIN diagnostic: " + report.asin + "\n\n" +
     "Historical audit: **" + report.historic.reason + "** (latest recorded sweep only).\n\n" +
@@ -116,4 +139,4 @@ if (require.main === module) main().catch(error => {
   console.error(error.message);
   process.exitCode = 1;
 });
-module.exports = { diagnose, auditResult };
+module.exports = { diagnose, auditResult, pwaReport, annotationMessage };

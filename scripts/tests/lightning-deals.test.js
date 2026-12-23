@@ -1,6 +1,6 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const { selection, discover, verify, isExpired, ROOT_CATEGORIES, LIMIT } = require("../lightning-deals");
+const { selection, discover, discoveryOffer, isExpired, ROOT_CATEGORIES, LIMIT } = require("../lightning-deals");
 
 const now = Date.UTC(2026, 11, 19, 19, 30);
 const minute = (now - Date.UTC(2011, 0, 1)) / 60000;
@@ -42,27 +42,16 @@ test("discovery pages when needed and never exceeds 125 unique ASINs", async () 
   assert.deepEqual(pages,[0,1]);
 });
 
-test("verification returns the actual cents price and exact end, excludes sold out or expired offers", async () => {
-  const offers = [
-    {asin:asin(1), dealState:"SOLDOUT", dealPrice:999, startTime:minute-60,endTime:minute+60},
-    {asin:asin(1), dealState:"AVAILABLE",dealPrice:2000,startTime:minute-60,endTime:minute},
-    {asin:asin(1), dealState:"AVAILABLE",dealPrice:99,startTime:minute-60,endTime:minute+1,percentClaimed:20}
-  ];
-  const result = await verify("test", asin(1), null, async url => {
-    assert.equal(new URL(url).searchParams.get("state"), "AVAILABLE");
-    assert.equal(new URL(url).searchParams.get("asin"), asin(1));
-    return {lightningDeals:offers};
-  }, clock);
-  assert.equal(result.offer.price, .99);
-  assert.equal(result.offer.expiresAt, new Date(now+60000).toISOString());
-  assert.equal(isExpired({lightningDeal:true, expiresAt:result.offer.expiresAt}, now+60000),true);
-  assert.equal(isExpired({lightningDeal:true, expiresAt:result.offer.expiresAt},now),false);
-  assert.equal(isExpired({updatedAt: "yesterday"},now),false);
-  const sold = await verify("test", asin(1), null, async () => ({lightningDeals:[offers[0]]}),clock);
-  assert.equal(sold.offer,null);
+test("discovery supplies actual price and expiry without any extra API calls", () => {
+  const offer = discoveryOffer(row(1, {current:Array(8).fill(-1).concat(99)}), now);
+  assert.equal(offer.price, .99);
+  assert.equal(offer.expiresAt, new Date(now+60000).toISOString());
+  assert.equal(isExpired({lightningDeal:true, expiresAt:offer.expiresAt}, now+60000),true);
+  assert.equal(isExpired({lightningDeal:true, expiresAt:offer.expiresAt},now),false);
+  assert.equal(isExpired({updatedAt:"yesterday"},now),false);
+  assert.equal(discoveryOffer(row(2, {lightningEnd:minute}),now),null);
 });
 
 test("malformed API data fails closed", async () => {
   await assert.rejects(discover("test", new Set(), async () => ({ deals: {} }), clock), /missing deals.dr/);
-  await assert.rejects(verify("test", asin(1), null, async () => ({}), clock), /missing lightningDeals/);
 });

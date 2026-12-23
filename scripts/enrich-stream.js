@@ -654,15 +654,16 @@ async function fetchProducts(asins, initialStatus = null) {
 }
 
 async function runLightning() {
-  const { discover, verify, isExpired } = require("./lightning-deals");
+  const { discover, discoveryOffer, isExpired } = require("./lightning-deals");
   const ignoredAsins = readIgnoredAsins();
   const ignoredParents = readIgnoredParentAsins();
   const ignored = new Set([...ignoredAsins, ...ignoredParents]);
   const result = await discover(KEEPA_API_KEY, ignored);
   console.log(`Lightning discovery: ${result.found} returned, ${result.rows.length} selected.`);
-  const asins = result.rows.map(row => normalizeAsin(row.asin));
+  const rowsByAsin = new Map(result.rows.map(row => [normalizeAsin(row.asin), row]));
+  const asins = [...rowsByAsin.keys()];
   const { products, status } = await fetchProducts(asins, result.status);
-  let previousStatus = status || result.status;
+  const lastStatus = status || result.status;
   const newDeals = [];
   for (const product of products) {
     const asin = normalizeAsin(product.asin);
@@ -670,12 +671,11 @@ async function runLightning() {
     // Retain only the requested rating floor; no history, price, reviews,
     // discount, or rank threshold in this tuning run.
     if (!(getRating(product) >= 4)) continue;
-    const verified = await verify(KEEPA_API_KEY, asin, previousStatus);
-    previousStatus = verified.status;
-    if (!verified.offer) continue;
+    const offer = discoveryOffer(rowsByAsin.get(asin), Date.now());
+    if (!offer) continue;
     const deal = {
       ...normalizeProduct(product, STREAM_NAME),
-      ...verified.offer,
+      ...offer,
       lightningDeal: true,
       category: "lightning_deals"
     };
@@ -689,8 +689,7 @@ async function runLightning() {
     newDeals.push(deal);
   }
   const existingFile = readJson("data/deals.json", { deals: [] });
-  // A prior same-day offer that was checked again but is no longer available
-  // must not survive the merge. Preserve unrelated deals.
+  // Replace same-ASIN Lightning entries with the latest discovery snapshot.
   const checked = new Set(products.map(product => normalizeAsin(product.asin)));
   const existing = (existingFile.deals || []).filter(deal =>
     !isExpired(deal) && !(deal.lightningDeal && checked.has(deal.asin))
@@ -702,7 +701,7 @@ async function runLightning() {
     generatedAt: new Date().toISOString(), source: "keepa-enrichment",
     lastEnrichmentStream: STREAM_NAME, dealCount: merged.length, deals: merged
   });
-  console.log(`Lightning sweep: ${asins.length} selected, ${products.length} enriched, ${newDeals.length} verified available; tokens left: ${previousStatus?.tokensLeft ?? "unknown"}.`);
+  console.log(`Lightning sweep: ${asins.length} selected, ${products.length} enriched, ${newDeals.length} Lightning candidates; tokens left: ${lastStatus?.tokensLeft ?? "unknown"}.`);
 }
 
 async function run() {

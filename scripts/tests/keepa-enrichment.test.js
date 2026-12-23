@@ -123,7 +123,7 @@ test('combined lightning sweep overrides regular price and removes expired offer
       if (name === './keepa-request') return {requestKeepa:async()=>({products:[product],tokensLeft:100})};
       if (name === './lightning-deals') return {
         discover:async()=>({found:1,rows:[{asin:product.asin}],status:{tokensLeft:400}}),
-        verify:async()=>({status:{tokensLeft:99},offer:{price:1,expiresAt:new Date(now+60000).toISOString()}}),
+        discoveryOffer:()=>({price:1,expiresAt:new Date(now+60000).toISOString()}),
         isExpired:deal=>deal.lightningDeal && Date.parse(deal.expiresAt)<=now
       };
       throw Error(name);

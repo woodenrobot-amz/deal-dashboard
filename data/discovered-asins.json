@@ -1,7 +1,591 @@
 {
-  "generatedAt": "2026-12-23T08:32:49.552Z",
-  "totalDiscovered": 48,
+  "generatedAt": "2026-12-23T08:33:14.434Z",
+  "lastDiscoveryStream": "woodworking_test",
+  "maxPoolAgeDays": 30,
+  "totalDiscovered": 77,
+  "tokensConsumed": 11,
+  "tokensLeft": 175,
   "asins": [
+    {
+      "asin": "B0D1TLYC7C",
+      "streams": [
+        "power_tools_main",
+        "woodworking_test"
+      ],
+      "discoveredAt": "2026-12-23T08:30:39.552Z",
+      "lastSeenAt": "2026-12-23T08:33:14.434Z",
+      "timesSeen": 2,
+      "streamStats": {
+        "power_tools_main": {
+          "firstSeenAt": "2026-12-23T08:30:39.552Z",
+          "lastSeenAt": "2026-12-23T08:30:39.552Z",
+          "timesSeen": 1
+        },
+        "woodworking_test": {
+          "firstSeenAt": "2026-12-23T08:33:14.434Z",
+          "lastSeenAt": "2026-12-23T08:33:14.434Z",
+          "timesSeen": 1
+        }
+      },
+      "ignored": false,
+      "lastEnrichedAt": "2026-12-23T08:31:09.212Z",
+      "enrichedAt": "2026-12-23T08:31:09.212Z",
+      "lastEnrichedStream": "power_tools_main",
+      "parentAsin": "B0GMPZNL9Z",
+      "familyKey": "B0GMPZNL9Z",
+      "variationCount": 2
+    },
+    {
+      "asin": "B0DWFBSPKQ",
+      "streams": [
+        "power_tools_main",
+        "woodworking_test"
+      ],
+      "discoveredAt": "2026-12-23T08:30:39.552Z",
+      "lastSeenAt": "2026-12-23T08:33:14.434Z",
+      "timesSeen": 2,
+      "streamStats": {
+        "power_tools_main": {
+          "firstSeenAt": "2026-12-23T08:30:39.552Z",
+          "lastSeenAt": "2026-12-23T08:30:39.552Z",
+          "timesSeen": 1
+        },
+        "woodworking_test": {
+          "firstSeenAt": "2026-12-23T08:33:14.434Z",
+          "lastSeenAt": "2026-12-23T08:33:14.434Z",
+          "timesSeen": 1
+        }
+      },
+      "ignored": false,
+      "lastEnrichedAt": "2026-12-23T08:31:09.212Z",
+      "enrichedAt": "2026-12-23T08:31:09.212Z",
+      "lastEnrichedStream": "power_tools_main",
+      "parentAsin": "",
+      "familyKey": "B0DWFBSPKQ",
+      "variationCount": 0
+    },
+    {
+      "asin": "B072X4T8BF",
+      "streams": [
+        "woodworking_test"
+      ],
+      "discoveredAt": "2026-12-23T08:33:14.434Z",
+      "lastSeenAt": "2026-12-23T08:33:14.434Z",
+      "timesSeen": 1,
+      "streamStats": {
+        "woodworking_test": {
+          "firstSeenAt": "2026-12-23T08:33:14.434Z",
+          "lastSeenAt": "2026-12-23T08:33:14.434Z",
+          "timesSeen": 1
+        }
+      },
+      "ignored": false,
+      "lastEnrichedAt": null
+    },
+    {
+      "asin": "B084GL3W55",
+      "streams": [
+        "woodworking_test"
+      ],
+      "discoveredAt": "2026-12-23T08:33:14.434Z",
+      "lastSeenAt": "2026-12-23T08:33:14.434Z",
+      "timesSeen": 1,
+      "streamStats": {
+        "woodworking_test": {
+          "firstSeenAt": "2026-12-23T08:33:14.434Z",
+          "lastSeenAt": "2026-12-23T08:33:14.434Z",
+          "timesSeen": 1
+        }
+      },
+      "ignored": false,
+      "lastEnrichedAt": null
+    },
+    {
+      "asin": "B07H7YTV8Z",
+      "streams": [
+        "woodworking_test"
+      ],
+      "discoveredAt": "2026-12-23T08:33:14.434Z",
+      "lastSeenAt": "2026-12-23T08:33:14.434Z",
+      "timesSeen": 1,
+      "streamStats": {
+        "woodworking_test": {
+          "firstSeenAt": "2026-12-23T08:33:14.434Z",
+          "lastSeenAt": "2026-12-23T08:33:14.434Z",
+          "timesSeen": 1
+        }
+      },
+      "ignored": false,
+      "lastEnrichedAt": null
+    },
+    {
+      "asin": "B0BYLWY57C",
+      "streams": [
+        "woodworking_test"
+      ],
+      "discoveredAt": "2026-12-23T08:33:14.434Z",
+      "lastSeenAt": "2026-12-23T08:33:14.434Z",
+      "timesSeen": 1,
+      "streamStats": {
+        "woodworking_test": {
+          "firstSeenAt": "2026-12-23T08:33:14.434Z",
+          "lastSeenAt": "2026-12-23T08:33:14.434Z",
+          "timesSeen": 1
+        }
+      },
+      "ignored": false,
+      "lastEnrichedAt": null
+    },
+    {
+      "asin": "B0CX92K884",
+      "streams": [
+        "woodworking_test"
+      ],
+      "discoveredAt": "2026-12-23T08:33:14.434Z",
+      "lastSeenAt": "2026-12-23T08:33:14.434Z",
+      "timesSeen": 1,
+      "streamStats": {
+        "woodworking_test": {
+          "firstSeenAt": "2026-12-23T08:33:14.434Z",
+          "lastSeenAt": "2026-12-23T08:33:14.434Z",
+          "timesSeen": 1
+        }
+      },
+      "ignored": false,
+      "lastEnrichedAt": null
+    },
+    {
+      "asin": "B0C3D31HJT",
+      "streams": [
+        "woodworking_test"
+      ],
+      "discoveredAt": "2026-12-23T08:33:14.434Z",
+      "lastSeenAt": "2026-12-23T08:33:14.434Z",
+      "timesSeen": 1,
+      "streamStats": {
+        "woodworking_test": {
+          "firstSeenAt": "2026-12-23T08:33:14.434Z",
+          "lastSeenAt": "2026-12-23T08:33:14.434Z",
+          "timesSeen": 1
+        }
+      },
+      "ignored": false,
+      "lastEnrichedAt": null
+    },
+    {
+      "asin": "B0HR9C8NFJ",
+      "streams": [
+        "woodworking_test"
+      ],
+      "discoveredAt": "2026-12-23T08:33:14.434Z",
+      "lastSeenAt": "2026-12-23T08:33:14.434Z",
+      "timesSeen": 1,
+      "streamStats": {
+        "woodworking_test": {
+          "firstSeenAt": "2026-12-23T08:33:14.434Z",
+          "lastSeenAt": "2026-12-23T08:33:14.434Z",
+          "timesSeen": 1
+        }
+      },
+      "ignored": false,
+      "lastEnrichedAt": null
+    },
+    {
+      "asin": "B0CH15KDMX",
+      "streams": [
+        "woodworking_test"
+      ],
+      "discoveredAt": "2026-12-23T08:33:14.434Z",
+      "lastSeenAt": "2026-12-23T08:33:14.434Z",
+      "timesSeen": 1,
+      "streamStats": {
+        "woodworking_test": {
+          "firstSeenAt": "2026-12-23T08:33:14.434Z",
+          "lastSeenAt": "2026-12-23T08:33:14.434Z",
+          "timesSeen": 1
+        }
+      },
+      "ignored": false,
+      "lastEnrichedAt": null
+    },
+    {
+      "asin": "B0GJX3FLCK",
+      "streams": [
+        "woodworking_test"
+      ],
+      "discoveredAt": "2026-12-23T08:33:14.434Z",
+      "lastSeenAt": "2026-12-23T08:33:14.434Z",
+      "timesSeen": 1,
+      "streamStats": {
+        "woodworking_test": {
+          "firstSeenAt": "2026-12-23T08:33:14.434Z",
+          "lastSeenAt": "2026-12-23T08:33:14.434Z",
+          "timesSeen": 1
+        }
+      },
+      "ignored": false,
+      "lastEnrichedAt": null
+    },
+    {
+      "asin": "B0G3288QGL",
+      "streams": [
+        "woodworking_test"
+      ],
+      "discoveredAt": "2026-12-23T08:33:14.434Z",
+      "lastSeenAt": "2026-12-23T08:33:14.434Z",
+      "timesSeen": 1,
+      "streamStats": {
+        "woodworking_test": {
+          "firstSeenAt": "2026-12-23T08:33:14.434Z",
+          "lastSeenAt": "2026-12-23T08:33:14.434Z",
+          "timesSeen": 1
+        }
+      },
+      "ignored": false,
+      "lastEnrichedAt": null
+    },
+    {
+      "asin": "B0D7VWCNJW",
+      "streams": [
+        "woodworking_test"
+      ],
+      "discoveredAt": "2026-12-23T08:33:14.434Z",
+      "lastSeenAt": "2026-12-23T08:33:14.434Z",
+      "timesSeen": 1,
+      "streamStats": {
+        "woodworking_test": {
+          "firstSeenAt": "2026-12-23T08:33:14.434Z",
+          "lastSeenAt": "2026-12-23T08:33:14.434Z",
+          "timesSeen": 1
+        }
+      },
+      "ignored": false,
+      "lastEnrichedAt": null
+    },
+    {
+      "asin": "B0FJ1MN4B5",
+      "streams": [
+        "woodworking_test"
+      ],
+      "discoveredAt": "2026-12-23T08:33:14.434Z",
+      "lastSeenAt": "2026-12-23T08:33:14.434Z",
+      "timesSeen": 1,
+      "streamStats": {
+        "woodworking_test": {
+          "firstSeenAt": "2026-12-23T08:33:14.434Z",
+          "lastSeenAt": "2026-12-23T08:33:14.434Z",
+          "timesSeen": 1
+        }
+      },
+      "ignored": false,
+      "lastEnrichedAt": null
+    },
+    {
+      "asin": "B0H5QZCYKW",
+      "streams": [
+        "woodworking_test"
+      ],
+      "discoveredAt": "2026-12-23T08:33:14.434Z",
+      "lastSeenAt": "2026-12-23T08:33:14.434Z",
+      "timesSeen": 1,
+      "streamStats": {
+        "woodworking_test": {
+          "firstSeenAt": "2026-12-23T08:33:14.434Z",
+          "lastSeenAt": "2026-12-23T08:33:14.434Z",
+          "timesSeen": 1
+        }
+      },
+      "ignored": false,
+      "lastEnrichedAt": null
+    },
+    {
+      "asin": "B0GS5PF3VM",
+      "streams": [
+        "woodworking_test"
+      ],
+      "discoveredAt": "2026-12-23T08:33:14.434Z",
+      "lastSeenAt": "2026-12-23T08:33:14.434Z",
+      "timesSeen": 1,
+      "streamStats": {
+        "woodworking_test": {
+          "firstSeenAt": "2026-12-23T08:33:14.434Z",
+          "lastSeenAt": "2026-12-23T08:33:14.434Z",
+          "timesSeen": 1
+        }
+      },
+      "ignored": false,
+      "lastEnrichedAt": null
+    },
+    {
+      "asin": "B0GY8VLB99",
+      "streams": [
+        "woodworking_test"
+      ],
+      "discoveredAt": "2026-12-23T08:33:14.434Z",
+      "lastSeenAt": "2026-12-23T08:33:14.434Z",
+      "timesSeen": 1,
+      "streamStats": {
+        "woodworking_test": {
+          "firstSeenAt": "2026-12-23T08:33:14.434Z",
+          "lastSeenAt": "2026-12-23T08:33:14.434Z",
+          "timesSeen": 1
+        }
+      },
+      "ignored": false,
+      "lastEnrichedAt": null
+    },
+    {
+      "asin": "B00NPZD0MW",
+      "streams": [
+        "woodworking_test"
+      ],
+      "discoveredAt": "2026-12-23T08:33:14.434Z",
+      "lastSeenAt": "2026-12-23T08:33:14.434Z",
+      "timesSeen": 1,
+      "streamStats": {
+        "woodworking_test": {
+          "firstSeenAt": "2026-12-23T08:33:14.434Z",
+          "lastSeenAt": "2026-12-23T08:33:14.434Z",
+          "timesSeen": 1
+        }
+      },
+      "ignored": false,
+      "lastEnrichedAt": null
+    },
+    {
+      "asin": "B0CSW5VCFY",
+      "streams": [
+        "woodworking_test"
+      ],
+      "discoveredAt": "2026-12-23T08:33:14.434Z",
+      "lastSeenAt": "2026-12-23T08:33:14.434Z",
+      "timesSeen": 1,
+      "streamStats": {
+        "woodworking_test": {
+          "firstSeenAt": "2026-12-23T08:33:14.434Z",
+          "lastSeenAt": "2026-12-23T08:33:14.434Z",
+          "timesSeen": 1
+        }
+      },
+      "ignored": false,
+      "lastEnrichedAt": null
+    },
+    {
+      "asin": "B07MPJQFX8",
+      "streams": [
+        "woodworking_test"
+      ],
+      "discoveredAt": "2026-12-23T08:33:14.434Z",
+      "lastSeenAt": "2026-12-23T08:33:14.434Z",
+      "timesSeen": 1,
+      "streamStats": {
+        "woodworking_test": {
+          "firstSeenAt": "2026-12-23T08:33:14.434Z",
+          "lastSeenAt": "2026-12-23T08:33:14.434Z",
+          "timesSeen": 1
+        }
+      },
+      "ignored": false,
+      "lastEnrichedAt": null
+    },
+    {
+      "asin": "B0FBRSYCY5",
+      "streams": [
+        "woodworking_test"
+      ],
+      "discoveredAt": "2026-12-23T08:33:14.434Z",
+      "lastSeenAt": "2026-12-23T08:33:14.434Z",
+      "timesSeen": 1,
+      "streamStats": {
+        "woodworking_test": {
+          "firstSeenAt": "2026-12-23T08:33:14.434Z",
+          "lastSeenAt": "2026-12-23T08:33:14.434Z",
+          "timesSeen": 1
+        }
+      },
+      "ignored": false,
+      "lastEnrichedAt": null
+    },
+    {
+      "asin": "B0009E6JHK",
+      "streams": [
+        "woodworking_test"
+      ],
+      "discoveredAt": "2026-12-23T08:33:14.434Z",
+      "lastSeenAt": "2026-12-23T08:33:14.434Z",
+      "timesSeen": 1,
+      "streamStats": {
+        "woodworking_test": {
+          "firstSeenAt": "2026-12-23T08:33:14.434Z",
+          "lastSeenAt": "2026-12-23T08:33:14.434Z",
+          "timesSeen": 1
+        }
+      },
+      "ignored": false,
+      "lastEnrichedAt": null
+    },
+    {
+      "asin": "B08LD3GBZS",
+      "streams": [
+        "woodworking_test"
+      ],
+      "discoveredAt": "2026-12-23T08:33:14.434Z",
+      "lastSeenAt": "2026-12-23T08:33:14.434Z",
+      "timesSeen": 1,
+      "streamStats": {
+        "woodworking_test": {
+          "firstSeenAt": "2026-12-23T08:33:14.434Z",
+          "lastSeenAt": "2026-12-23T08:33:14.434Z",
+          "timesSeen": 1
+        }
+      },
+      "ignored": false,
+      "lastEnrichedAt": null
+    },
+    {
+      "asin": "B0H4Z7KD3Y",
+      "streams": [
+        "woodworking_test"
+      ],
+      "discoveredAt": "2026-12-23T08:33:14.434Z",
+      "lastSeenAt": "2026-12-23T08:33:14.434Z",
+      "timesSeen": 1,
+      "streamStats": {
+        "woodworking_test": {
+          "firstSeenAt": "2026-12-23T08:33:14.434Z",
+          "lastSeenAt": "2026-12-23T08:33:14.434Z",
+          "timesSeen": 1
+        }
+      },
+      "ignored": false,
+      "lastEnrichedAt": null
+    },
+    {
+      "asin": "B0BVT88DMS",
+      "streams": [
+        "woodworking_test"
+      ],
+      "discoveredAt": "2026-12-23T08:33:14.434Z",
+      "lastSeenAt": "2026-12-23T08:33:14.434Z",
+      "timesSeen": 1,
+      "streamStats": {
+        "woodworking_test": {
+          "firstSeenAt": "2026-12-23T08:33:14.434Z",
+          "lastSeenAt": "2026-12-23T08:33:14.434Z",
+          "timesSeen": 1
+        }
+      },
+      "ignored": false,
+      "lastEnrichedAt": null
+    },
+    {
+      "asin": "B001HWAD5M",
+      "streams": [
+        "woodworking_test"
+      ],
+      "discoveredAt": "2026-12-23T08:33:14.434Z",
+      "lastSeenAt": "2026-12-23T08:33:14.434Z",
+      "timesSeen": 1,
+      "streamStats": {
+        "woodworking_test": {
+          "firstSeenAt": "2026-12-23T08:33:14.434Z",
+          "lastSeenAt": "2026-12-23T08:33:14.434Z",
+          "timesSeen": 1
+        }
+      },
+      "ignored": false,
+      "lastEnrichedAt": null
+    },
+    {
+      "asin": "B0CT84WFFD",
+      "streams": [
+        "woodworking_test"
+      ],
+      "discoveredAt": "2026-12-23T08:33:14.434Z",
+      "lastSeenAt": "2026-12-23T08:33:14.434Z",
+      "timesSeen": 1,
+      "streamStats": {
+        "woodworking_test": {
+          "firstSeenAt": "2026-12-23T08:33:14.434Z",
+          "lastSeenAt": "2026-12-23T08:33:14.434Z",
+          "timesSeen": 1
+        }
+      },
+      "ignored": false,
+      "lastEnrichedAt": null
+    },
+    {
+      "asin": "B09BLHNNQD",
+      "streams": [
+        "woodworking_test"
+      ],
+      "discoveredAt": "2026-12-23T08:33:14.434Z",
+      "lastSeenAt": "2026-12-23T08:33:14.434Z",
+      "timesSeen": 1,
+      "streamStats": {
+        "woodworking_test": {
+          "firstSeenAt": "2026-12-23T08:33:14.434Z",
+          "lastSeenAt": "2026-12-23T08:33:14.434Z",
+          "timesSeen": 1
+        }
+      },
+      "ignored": false,
+      "lastEnrichedAt": null
+    },
+    {
+      "asin": "B091BM3X81",
+      "streams": [
+        "woodworking_test"
+      ],
+      "discoveredAt": "2026-12-23T08:33:14.434Z",
+      "lastSeenAt": "2026-12-23T08:33:14.434Z",
+      "timesSeen": 1,
+      "streamStats": {
+        "woodworking_test": {
+          "firstSeenAt": "2026-12-23T08:33:14.434Z",
+          "lastSeenAt": "2026-12-23T08:33:14.434Z",
+          "timesSeen": 1
+        }
+      },
+      "ignored": false,
+      "lastEnrichedAt": null
+    },
+    {
+      "asin": "B01N7F6N20",
+      "streams": [
+        "woodworking_test"
+      ],
+      "discoveredAt": "2026-12-23T08:33:14.434Z",
+      "lastSeenAt": "2026-12-23T08:33:14.434Z",
+      "timesSeen": 1,
+      "streamStats": {
+        "woodworking_test": {
+          "firstSeenAt": "2026-12-23T08:33:14.434Z",
+          "lastSeenAt": "2026-12-23T08:33:14.434Z",
+          "timesSeen": 1
+        }
+      },
+      "ignored": false,
+      "lastEnrichedAt": null
+    },
+    {
+      "asin": "B0CW2LT3QT",
+      "streams": [
+        "woodworking_test"
+      ],
+      "discoveredAt": "2026-12-23T08:33:14.434Z",
+      "lastSeenAt": "2026-12-23T08:33:14.434Z",
+      "timesSeen": 1,
+      "streamStats": {
+        "woodworking_test": {
+          "firstSeenAt": "2026-12-23T08:33:14.434Z",
+          "lastSeenAt": "2026-12-23T08:33:14.434Z",
+          "timesSeen": 1
+        }
+      },
+      "ignored": false,
+      "lastEnrichedAt": null
+    },
     {
       "asin": "B0HRV8W8WV",
       "streams": [
@@ -19,11 +603,11 @@
       },
       "ignored": false,
       "lastEnrichedAt": "2026-12-23T08:32:49.552Z",
+      "enrichedAt": "2026-12-23T08:32:49.552Z",
+      "lastEnrichedStream": "dudes_power",
       "parentAsin": "B0HW8CCGJS",
       "familyKey": "B0HW8CCGJS",
-      "variationCount": 12,
-      "enrichedAt": "2026-12-23T08:32:49.552Z",
-      "lastEnrichedStream": "dudes_power"
+      "variationCount": 12
     },
     {
       "asin": "B0HQBV1QTL",
@@ -42,11 +626,11 @@
       },
       "ignored": false,
       "lastEnrichedAt": "2026-12-23T08:32:49.552Z",
+      "enrichedAt": "2026-12-23T08:32:49.552Z",
+      "lastEnrichedStream": "dudes_power",
       "parentAsin": "B0HQBZNG1C",
       "familyKey": "B0HQBZNG1C",
-      "variationCount": 1,
-      "enrichedAt": "2026-12-23T08:32:49.552Z",
-      "lastEnrichedStream": "dudes_power"
+      "variationCount": 1
     },
     {
       "asin": "B000K2FI96",
@@ -601,29 +1185,6 @@
       "variationCount": 2
     },
     {
-      "asin": "B0D1TLYC7C",
-      "streams": [
-        "power_tools_main"
-      ],
-      "discoveredAt": "2026-12-23T08:30:39.552Z",
-      "lastSeenAt": "2026-12-23T08:30:39.552Z",
-      "timesSeen": 1,
-      "streamStats": {
-        "power_tools_main": {
-          "firstSeenAt": "2026-12-23T08:30:39.552Z",
-          "lastSeenAt": "2026-12-23T08:30:39.552Z",
-          "timesSeen": 1
-        }
-      },
-      "ignored": false,
-      "lastEnrichedAt": "2026-12-23T08:31:09.212Z",
-      "enrichedAt": "2026-12-23T08:31:09.212Z",
-      "lastEnrichedStream": "power_tools_main",
-      "parentAsin": "B0GMPZNL9Z",
-      "familyKey": "B0GMPZNL9Z",
-      "variationCount": 2
-    },
-    {
       "asin": "B01NA7V3X0",
       "streams": [
         "power_tools_main"
@@ -667,29 +1228,6 @@
       "lastEnrichedStream": "power_tools_main",
       "parentAsin": "",
       "familyKey": "B0CL7ZHTJN",
-      "variationCount": 0
-    },
-    {
-      "asin": "B0DWFBSPKQ",
-      "streams": [
-        "power_tools_main"
-      ],
-      "discoveredAt": "2026-12-23T08:30:39.552Z",
-      "lastSeenAt": "2026-12-23T08:30:39.552Z",
-      "timesSeen": 1,
-      "streamStats": {
-        "power_tools_main": {
-          "firstSeenAt": "2026-12-23T08:30:39.552Z",
-          "lastSeenAt": "2026-12-23T08:30:39.552Z",
-          "timesSeen": 1
-        }
-      },
-      "ignored": false,
-      "lastEnrichedAt": "2026-12-23T08:31:09.212Z",
-      "enrichedAt": "2026-12-23T08:31:09.212Z",
-      "lastEnrichedStream": "power_tools_main",
-      "parentAsin": "",
-      "familyKey": "B0DWFBSPKQ",
       "variationCount": 0
     },
     {

@@ -1,4 +1,5 @@
 name: ASIN Diagnostic
+run-name: ASIN Diagnostic ${{ inputs.asin }} ${{ inputs.request_id }}
 
 on:
   workflow_dispatch:
@@ -8,6 +9,10 @@ on:
         required: true
         type: string
         default: B0HNK24MBS
+      request_id:
+        description: PWA request identifier (leave blank when running manually)
+        required: false
+        type: string
       replay:
         description: Replay the current Lightning discovery query (additional Keepa tokens)
         default: true

@@ -7,6 +7,8 @@ on:
       - 'scripts/enrich-stream.js'
       - 'scripts/lightning-deals.js'
       - 'scripts/asin-diagnostic.js'
+      - 'scripts/tests/pwa-diagnostic.test.js'
+      - 'index.html'
       - '.github/workflows/asin-diagnostic.yml'
       - 'scripts/tests/lightning-deals.test.js'
       - '.github/workflows/lightning-deals.yml'
@@ -20,6 +22,8 @@ on:
       - 'scripts/enrich-stream.js'
       - 'scripts/lightning-deals.js'
       - 'scripts/asin-diagnostic.js'
+      - 'scripts/tests/pwa-diagnostic.test.js'
+      - 'index.html'
       - '.github/workflows/asin-diagnostic.yml'
       - 'scripts/tests/lightning-deals.test.js'
       - '.github/workflows/lightning-deals.yml'
@@ -42,5 +46,5 @@ jobs:
       - run: node --check scripts/keepa-discovery.js
       - run: node --check scripts/lightning-deals.js
       - run: node --check scripts/asin-diagnostic.js
-      - run: node --test scripts/tests/keepa-enrichment.test.js scripts/tests/lightning-deals.test.js
+      - run: node --test scripts/tests/keepa-enrichment.test.js scripts/tests/lightning-deals.test.js scripts/tests/pwa-diagnostic.test.js
 

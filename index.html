@@ -614,6 +614,31 @@
 
     .workflow-card,
     .github-access-card,
+    .diagnostic-card {
+      margin-top: 16px;
+      border: 1px solid var(--border);
+      background: var(--panel);
+      border-radius: 14px;
+      padding: 16px;
+    }
+
+    .diagnostic-card h2 { margin: 0 0 8px; font-size: 1.1rem; }
+    .diagnostic-card p { color: var(--muted); margin: 8px 0; }
+    .diagnostic-card input[type="text"] {
+      display: block; width: 100%; min-height: 46px; margin: 8px 0 12px;
+      padding: 10px 12px; border: 1px solid var(--border); border-radius: 10px;
+      background: var(--panel-2); color: var(--text); font-size: 1rem;
+      text-transform: uppercase;
+    }
+    .diagnostic-option { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: .9rem; }
+    .diagnostic-results { margin-top: 16px; overflow-wrap: anywhere; }
+    .diagnostic-results dl { margin: 10px 0; }
+    .diagnostic-results dt { color: var(--muted); font-size: .85rem; margin-top: 10px; }
+    .diagnostic-results dd { margin: 3px 0 0; color: var(--text); font-weight: 650; }
+    .diagnostic-results pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: .8rem; color: var(--muted); }
+    .diagnostic-results summary { cursor: pointer; color: var(--accent); margin-top: 12px; }
+    .diagnostic-results .small-control { margin-top: 12px; }
+
     .workflow-status {
       border: 1px solid var(--border);
       background: var(--panel);
@@ -900,6 +925,23 @@
         </article>
       </section>
 
+      <section class="diagnostic-card" aria-label="ASIN diagnostic">
+        <h2>ASIN Diagnostic</h2>
+        <p>Find why an ASIN was missed by the Lightning Deal sweep.</p>
+        <label for="diagnosticAsin">ASIN</label>
+        <input id="diagnosticAsin" type="text" maxlength="10" placeholder="B0HNK24MBS" value="B0HNK24MBS" autocomplete="off" autocapitalize="characters" spellcheck="false">
+        <label class="diagnostic-option">
+          <input id="diagnosticReplay" type="checkbox" checked>
+          Replay Lightning discovery (additional Keepa tokens)
+        </label>
+        <button id="diagnosticRunBtn" class="workflow-trigger" type="button" data-workflow="asin-diagnostic.yml" data-label="Diagnose ASIN">Diagnose ASIN</button>
+        <div id="diagnosticResults" class="diagnostic-results" aria-live="polite" hidden>
+          <p id="diagnosticMessage"></p>
+          <div id="diagnosticReport"></div>
+          <button id="diagnosticReloadBtn" class="small-control" type="button" hidden>Retry loading report</button>
+        </div>
+      </section>
+
       <section id="workflowStatus" class="workflow-status" aria-live="polite">
         <strong>Status:</strong> Ready.
       </section>
@@ -934,7 +976,8 @@
       selectedTag: "woodenRobot.selectedTag.v1",
       sortBy: "woodenRobot.sortBy.v1",
       githubActionsToken: "woodenRobot.githubActionsToken.v1",
-      activeWorkflow: "woodenRobot.activeWorkflow.v1"
+      activeWorkflow: "woodenRobot.activeWorkflow.v1",
+      lastDiagnostic: "woodenRobot.lastDiagnostic.v1"
     };
 
     const GITHUB_REPO = "woodenrobot-amz/deal-dashboard";
@@ -965,6 +1008,12 @@
       setGithubTokenBtn: document.getElementById("setGithubTokenBtn"),
       forgetGithubTokenBtn: document.getElementById("forgetGithubTokenBtn"),
       workflowStatus: document.getElementById("workflowStatus"),
+      diagnosticAsin: document.getElementById("diagnosticAsin"),
+      diagnosticReplay: document.getElementById("diagnosticReplay"),
+      diagnosticResults: document.getElementById("diagnosticResults"),
+      diagnosticMessage: document.getElementById("diagnosticMessage"),
+      diagnosticReport: document.getElementById("diagnosticReport"),
+      diagnosticReloadBtn: document.getElementById("diagnosticReloadBtn"),
       workflowButtons: Array.from(document.querySelectorAll(".workflow-trigger, #refreshKeepaTokensBtn")),
       searchInput: document.getElementById("searchInput"),
       clearSearchBtn: document.getElementById("clearSearchBtn"),
@@ -983,6 +1032,8 @@
     const DEALS_PER_PAGE = 250;
     let visibleDealLimit = DEALS_PER_PAGE;
     let activeTrackingPromise = null;
+    let dispatchInProgress = false;
+    let diagnosticLoading = false;
 
     init();
 
@@ -990,6 +1041,7 @@
       els.sortBySelect.value = state.sortBy;
       bindEvents();
       updateGithubAccessState();
+      restoreDiagnostic();
       state.deals = normalizeDeals(await getDeals());
       render();
       await loadKeepaStatus();
@@ -1014,10 +1066,27 @@
       els.actionsTabBtn.addEventListener("click", function() { setAppTab("actions"); });
       els.setGithubTokenBtn.addEventListener("click", setGithubToken);
       els.forgetGithubTokenBtn.addEventListener("click", forgetGithubToken);
+      els.diagnosticReloadBtn.addEventListener("click", function() {
+        const last = readLastDiagnostic();
+        if (last && last.runId) loadDiagnosticReport(last);
+      });
 
       els.workflowButtons.forEach(function(button) {
         button.addEventListener("click", function() {
-          runWorkflow(button.dataset.workflow, button.dataset.label, button);
+          if (button.dataset.workflow === "asin-diagnostic.yml") {
+            const asin = els.diagnosticAsin.value.trim().toUpperCase();
+            if (!/^[A-Z0-9]{10}$/.test(asin)) {
+              showToast("Enter a valid 10-character ASIN.");
+              els.diagnosticAsin.focus();
+              return;
+            }
+            const requestId = crypto.randomUUID();
+            runWorkflow(button.dataset.workflow, button.dataset.label, {
+              asin: asin, replay: String(els.diagnosticReplay.checked), request_id: requestId
+            });
+          } else {
+            runWorkflow(button.dataset.workflow, button.dataset.label);
+          }
         });
       });
 
@@ -1092,6 +1161,150 @@
       els.dealsTabBtn.classList.toggle("active", !showActions);
       els.actionsTabBtn.classList.toggle("active", showActions);
       window.scrollTo({ top: 0, behavior: "auto" });
+    }
+
+    function readLastDiagnostic() {
+      try { return JSON.parse(localStorage.getItem(STORAGE_KEYS.lastDiagnostic) || "null"); }
+      catch (error) { return null; }
+    }
+
+    function saveLastDiagnostic(last) {
+      try { localStorage.setItem(STORAGE_KEYS.lastDiagnostic, JSON.stringify(last)); }
+      catch (error) { /* Results still render if local storage is unavailable. */ }
+    }
+
+    function restoreDiagnostic() {
+      const last = readLastDiagnostic();
+      els.diagnosticResults.hidden = !last;
+      els.diagnosticReport.replaceChildren();
+      els.diagnosticReloadBtn.hidden = !last || Boolean(last.report);
+      if (!last) return;
+      els.diagnosticAsin.value = last.asin || "";
+      if (last.report) renderDiagnosticReport(last.report);
+      else els.diagnosticMessage.textContent = "Report for " + last.asin + " is not yet loaded.";
+    }
+
+    function diagnosticReason(reason) {
+      const labels = {
+        no_historical_audit: "No recorded audit for the previous sweep",
+        not_returned_in_completed_query: "Keepa did not return this ASIN in the completed query",
+        not_returned_in_fetched_pages: "Not returned in the pages searched (search stopped early)",
+        discovery_incomplete: "Discovery was interrupted",
+        selected_no_later_decision: "Selected; no later decision recorded",
+        root_category: "Outside the five target categories",
+        no_lightning_price: "No Lightning price was returned",
+        expired_or_missing_end: "Offer expired or missing end date",
+        expired_or_missing_offer: "Offer expired or missing during enrichment",
+        ignored_asin: "ASIN is ignored",
+        ignored_parent: "Parent ASIN is ignored",
+        duplicate: "Duplicate discovery result",
+        limit_reached: "Discovery reached its 125-ASIN limit",
+        selected: "Selected",
+        product_not_returned: "Keepa did not return enrichment data",
+        rating_below_4_or_missing: "Rating below 4.0 or unavailable",
+        missing_title: "Product title unavailable",
+        eligible: "Passed enrichment",
+        family_deduped: "Replaced by a sibling variation",
+        removed_at_merge: "Removed during merge",
+        saved: "Saved to the deal list",
+        invalid_asin: "Invalid ASIN"
+      };
+      return labels[reason] || reason || "Unknown";
+    }
+
+    function renderDiagnosticReport(report) {
+      els.diagnosticResults.hidden = false;
+      els.diagnosticMessage.textContent = report.asin + " · " +
+        (report.errors?.length ? "Partial results (one or more API checks failed)" : "Diagnostic results") +
+        " · " + new Date(report.checkedAt).toLocaleString();
+      const rows = [];
+      const hist = report.historic || {};
+      const live = report.live || {};
+      const product = live.product;
+      const offers = live.lightningOffers?.offers;
+      const replay = live.discoveryReplay;
+      const storage = report.storage || {};
+      rows.push(["Last recorded sweep", diagnosticReason(hist.reason)]);
+      if (hist.startedAt) rows.push(["Sweep date", new Date(hist.startedAt).toLocaleString()]);
+      if (hist.merge?.at(-1)?.winnerAsin && hist.merge.at(-1).winnerAsin !== report.asin) {
+        rows.push(["Family winner", hist.merge.at(-1).winnerAsin]);
+      }
+      if (product?.returned) {
+        rows.push(["Product", product.title || report.asin]);
+        rows.push(["Category", [product.categoryTree?.[0]?.name || product.rootCategory,
+          product.categoryAllowed === true ? "eligible" : product.categoryAllowed === false ? "outside target categories" : "unknown"].filter(v => v != null).join(" · ")]);
+        rows.push(["Rating", product.rating == null ? "Unavailable" : product.rating.toFixed(1) + " / 5" + (product.ratingAllowed ? " · eligible" : " · below minimum")]);
+      } else rows.push(["Product", product ? "Not returned by Keepa" : "Check unavailable"]);
+      rows.push(["Live Lightning offer", Array.isArray(offers) ? (offers.length ? offers.map(o =>
+        (o.state || "Unknown state") + (o.priceCents > 0 ? " · $" + (o.priceCents / 100).toFixed(2) : "") +
+        (o.end ? " · ends " + new Date(o.end).toLocaleString() : "")).join(" | ") : "No offer returned") : "Check unavailable"]);
+      rows.push(["Live discovery replay", replay ? (replay.selectedNow ? "Selected by Lightning search" : diagnosticReason(replay.reason)) : "Not run or unavailable"]);
+      if (replay) rows.push(["Replay counts", replay.returned + " returned · " + replay.selected + " selected"]);
+      rows.push(["Saved deal", storage.deal ? "Present" + (storage.deal.lightningDeal ? " · Lightning" : "") : "Not present"]);
+      rows.push(["Ignored", storage.ignoredAsin || storage.ignoredParent || product?.ignoredFamily ? "Yes" : "No repository ignore match"]);
+      if (storage.familyMatches?.length) rows.push(["Related saved ASINs", storage.familyMatches.map(d => d.asin).join(", ")]);
+      if (report.errors?.length) rows.push(["API errors", report.errors.map(e => e.check + ": " + e.message).join(" | ")]);
+      const dl = document.createElement("dl");
+      rows.forEach(function(row) {
+        const dt = document.createElement("dt");
+        const dd = document.createElement("dd");
+        dt.textContent = row[0]; dd.textContent = row[1];
+        dl.append(dt, dd);
+      });
+      const note = document.createElement("p");
+      note.textContent = "Live checks show the current state, not proof of what Keepa returned at an earlier time.";
+      const details = document.createElement("details");
+      const summary = document.createElement("summary");
+      summary.textContent = "Full diagnostic details";
+      const pre = document.createElement("pre");
+      pre.textContent = JSON.stringify(report, null, 2);
+      details.append(summary, pre);
+      els.diagnosticReport.replaceChildren(dl, note, details);
+      els.diagnosticReloadBtn.hidden = true;
+    }
+
+    async function loadDiagnosticReport(last) {
+      if (diagnosticLoading) return;
+      diagnosticLoading = true;
+      els.diagnosticResults.hidden = false;
+      els.diagnosticReloadBtn.disabled = true;
+      els.diagnosticReloadBtn.hidden = true;
+      els.diagnosticMessage.textContent = "Loading report for " + last.asin + "…";
+      els.diagnosticReport.replaceChildren();
+      try {
+        const jobs = await githubActionsRequest("/actions/runs/" + encodeURIComponent(last.runId) +
+          "/attempts/" + encodeURIComponent(last.runAttempt) + "/jobs");
+        const job = (jobs.jobs || []).find(j => j.name === "diagnose");
+        const id = String(job?.check_run_url || "").match(/\/check-runs\/(\d+)$/)?.[1];
+        if (!id) throw new Error("Diagnostic check is not available.");
+        const path = "/check-runs/" + id + "/annotations?per_page=100";
+        let report = null;
+        for (let attempt = 0; attempt < 3; attempt++) {
+          // The repository is public. Reading the check without a token avoids
+          // requiring users to expand their existing Actions-only PAT scope.
+          const response = await fetch("https://api.github.com/repos/" + GITHUB_REPO + path, {
+            headers: { Accept: "application/vnd.github+json" }, cache: "no-store"
+          });
+          const annotations = response.ok ? await response.json() : await githubActionsRequest(path);
+          const annotation = (annotations || []).find(a => a.title === "ASIN Diagnostic Result");
+          if (annotation) {
+            report = JSON.parse(annotation.message);
+            break;
+          }
+          if (attempt < 2) await delay(2000);
+        }
+        if (!report) throw new Error("No report was published by this run.");
+        if (report.asin !== last.asin || String(report.runId) !== String(last.runId) ||
+            String(report.runAttempt) !== String(last.runAttempt)) throw new Error("Report does not match this run.");
+        saveLastDiagnostic({ ...last, report: report });
+        renderDiagnosticReport(report);
+      } catch (error) {
+        els.diagnosticMessage.textContent = "Report unavailable for " + last.asin + ": " + error.message;
+        els.diagnosticReloadBtn.hidden = false;
+      } finally {
+        diagnosticLoading = false;
+        els.diagnosticReloadBtn.disabled = Boolean(getActiveWorkflow());
+      }
     }
 
     function getGithubToken() {
@@ -1172,6 +1385,9 @@
         }
       });
 
+      els.diagnosticAsin.disabled = locked;
+      els.diagnosticReplay.disabled = locked;
+      els.diagnosticReloadBtn.disabled = locked || diagnosticLoading;
       els.forgetGithubTokenBtn.disabled = locked || !Boolean(getGithubToken());
       renderKeepaTokenStatus();
     }
@@ -1213,7 +1429,8 @@
       return Array.isArray(data && data.workflow_runs) ? data.workflow_runs : [];
     }
 
-    async function runWorkflow(workflowFile, label) {
+    async function runWorkflow(workflowFile, label, inputs) {
+      if (dispatchInProgress) return;
       const existing = getActiveWorkflow();
       if (existing) {
         setWorkflowControlsLocked(true, existing.workflowFile, existing.runId ? "running" : "queued");
@@ -1226,11 +1443,15 @@
         if (!saved) return;
       }
 
+      dispatchInProgress = true;
+      setWorkflowControlsLocked(true, workflowFile, "queued");
       let previousRuns;
       try {
         previousRuns = await listWorkflowRuns(workflowFile);
       } catch (error) {
         console.error(error);
+        dispatchInProgress = false;
+        setWorkflowControlsLocked(false);
         setWorkflowStatus("Could not check GitHub before starting " + label + ": " + error.message, "error");
         return;
       }
@@ -1241,23 +1462,32 @@
         dispatchStartedAt: new Date().toISOString(),
         knownRunIds: previousRuns.map(function(run) { return run.id; }),
         runId: null,
-        htmlUrl: ""
+        htmlUrl: "",
+        inputs: inputs || null
       };
 
       saveActiveWorkflow(active);
+      dispatchInProgress = false;
+      if (inputs && inputs.asin) {
+        els.diagnosticResults.hidden = false;
+        els.diagnosticMessage.textContent = "Running diagnostic for " + inputs.asin + "…";
+        els.diagnosticReport.replaceChildren();
+        els.diagnosticReloadBtn.hidden = true;
+      }
       setWorkflowControlsLocked(true, workflowFile, "queued");
       setWorkflowStatus("Queuing " + label + " in GitHub...", "running");
 
       try {
         await githubActionsRequest(
           "/actions/workflows/" + encodeURIComponent(workflowFile) + "/dispatches",
-          { method: "POST", body: { ref: GITHUB_REF } }
+          { method: "POST", body: inputs ? { ref: GITHUB_REF, inputs: inputs } : { ref: GITHUB_REF } }
         );
       } catch (error) {
         console.error(error);
         clearActiveWorkflow();
         setWorkflowControlsLocked(false);
         setWorkflowStatus(label + " could not be triggered: " + error.message, "error");
+        if (inputs && inputs.asin) restoreDiagnostic();
         showToast("Could not start " + label + ".");
         return;
       }
@@ -1289,6 +1519,14 @@
       }
 
       setWorkflowControlsLocked(true, active.workflowFile, active.runId ? "running" : "queued");
+      if (active.inputs && active.inputs.asin) {
+        els.diagnosticAsin.value = active.inputs.asin;
+        els.diagnosticReplay.checked = active.inputs.replay === "true";
+        els.diagnosticResults.hidden = false;
+        els.diagnosticMessage.textContent = "Reconnecting to diagnostic for " + active.inputs.asin + "…";
+        els.diagnosticReport.replaceChildren();
+        els.diagnosticReloadBtn.hidden = true;
+      }
 
       if (!getGithubToken()) {
         setWorkflowStatus(active.label + " may still be running. Add the GitHub token again to resume status checks.", "error", active.htmlUrl);
@@ -1311,7 +1549,9 @@
       for (let attempt = 0; attempt < 24; attempt++) {
         const runs = await listWorkflowRuns(active.workflowFile);
         const matches = runs.filter(function(run) {
-          return !knownIds.has(run.id) && Date.parse(run.created_at) >= earliest;
+          return !knownIds.has(run.id) && Date.parse(run.created_at) >= earliest &&
+            (!active.inputs?.request_id ||
+              run.display_title === "ASIN Diagnostic " + active.inputs.asin + " " + active.inputs.request_id);
         }).sort(function(a, b) {
           return Date.parse(a.created_at) - Date.parse(b.created_at);
         });
@@ -1343,6 +1583,11 @@
 
           if (run.status === "completed") {
             const succeeded = run.conclusion === "success";
+            if (active.workflowFile === "asin-diagnostic.yml") {
+              const last = { asin: active.inputs?.asin, runId: run.id, runAttempt: run.run_attempt || 1 };
+              saveLastDiagnostic(last);
+              await loadDiagnosticReport(last);
+            }
             clearActiveWorkflow();
             setWorkflowControlsLocked(false);
             await loadKeepaStatus(true);
@@ -1988,4 +2233,5 @@
   </script>
 </body>
 </html>
+
 

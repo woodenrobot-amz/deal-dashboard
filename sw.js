@@ -5,7 +5,7 @@
 // are shown when the network is unavailable. Bump CACHE_VERSION when a
 // shell file changes so the activate handler drops the old caches.
 
-var CACHE_VERSION = "v2";
+var CACHE_VERSION = "v3";
 var SHELL_CACHE = "wr-deal-command-shell-" + CACHE_VERSION;
 var DATA_CACHE = "wr-deal-command-data-" + CACHE_VERSION;
 
@@ -142,3 +142,4 @@ function storeInDataCache(cacheRequest, responseCopy) {
       // Ignore cache store failures.
     });
 }
+

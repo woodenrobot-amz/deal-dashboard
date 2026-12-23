@@ -654,55 +654,84 @@ async function fetchProducts(asins, initialStatus = null) {
 }
 
 async function runLightning() {
-  const { discover, verify, isExpired } = require("./lightning-deals");
+  const { discover, discoveryOffer, isExpired, selection, LIMIT } = require("./lightning-deals");
   const ignoredAsins = readIgnoredAsins();
   const ignoredParents = readIgnoredParentAsins();
   const ignored = new Set([...ignoredAsins, ...ignoredParents]);
-  const result = await discover(KEEPA_API_KEY, ignored);
+  const audit = { schemaVersion: 1, stream: STREAM_NAME,
+    runId: process.env.GITHUB_RUN_ID || null, runAttempt: process.env.GITHUB_RUN_ATTEMPT || null,
+    startedAt: new Date().toISOString(), stage: "discovery", selection: selection(0),
+    limit: LIMIT, pages: [], enrichment: [], merge: [] };
+  const saveAudit = () => writeJson("data/lightning-audit.json", audit);
+  saveAudit();
+  const result = await discover(KEEPA_API_KEY, ignored, undefined, undefined, page => {
+    audit.pages.push(page);
+    saveAudit();
+  });
+  audit.discovery = { returned: result.found, selected: result.rows.length, stopReason: result.stopReason };
+  audit.stage = "enrichment";
+  saveAudit();
   console.log(`Lightning discovery: ${result.found} returned, ${result.rows.length} selected.`);
-  const asins = result.rows.map(row => normalizeAsin(row.asin));
+  const byAsin = new Map(result.rows.map(row => [normalizeAsin(row.asin), row]));
+  const asins = [...byAsin.keys()];
   const { products, status } = await fetchProducts(asins, result.status);
-  let previousStatus = status || result.status;
+  const returned = new Set(products.map(product => normalizeAsin(product.asin)));
+  for (const asin of asins) {
+    if (!returned.has(asin)) audit.enrichment.push({ asin, reason: "product_not_returned" });
+  }
   const newDeals = [];
   for (const product of products) {
     const asin = normalizeAsin(product.asin);
-    if (!asins.includes(asin) || ignored.has(asin) || ignoredParents.has(getParentAsin(product))) continue;
-    // Retain only the requested rating floor; no history, price, reviews,
-    // discount, or rank threshold in this tuning run.
-    if (!(getRating(product) >= 4)) continue;
-    const verified = await verify(KEEPA_API_KEY, asin, previousStatus);
-    previousStatus = verified.status;
-    if (!verified.offer) continue;
+    const parentAsin = getParentAsin(product);
+    const event = { asin, parentAsin, rating: getRating(product), rootCategory: product.rootCategory ?? null };
+    audit.enrichment.push(event);
+    if (!byAsin.has(asin)) { event.reason = "unexpected_product"; continue; }
+    if (ignored.has(asin)) { event.reason = "ignored_asin"; continue; }
+    if (ignoredParents.has(parentAsin)) { event.reason = "ignored_parent"; continue; }
+    if (!(event.rating >= 4)) { event.reason = "rating_below_4_or_missing"; continue; }
+    const offer = discoveryOffer(byAsin.get(asin));
+    if (!offer) { event.reason = "expired_or_missing_offer"; continue; }
     const deal = {
       ...normalizeProduct(product, STREAM_NAME),
-      ...verified.offer,
+      ...offer,
       lightningDeal: true,
       category: "lightning_deals"
     };
-    if (!deal.title) continue;
+    if (!deal.title) { event.reason = "missing_title"; continue; }
     deal.priceValidationWarning = deal.avg30 > 0 && deal.price > deal.avg30 ? "Price above 30-day average" : null;
     const score = scoreDeal(deal);
     Object.assign(deal, {
       dealScore: score.total, scoreBreakdown: score.breakdown,
       normalizedScore: score.normalizedTotal, normalizedScoreBreakdown: score.normalizedBreakdown
     });
+    event.reason = "eligible";
     newDeals.push(deal);
   }
+  audit.stage = "merge";
+  saveAudit();
   const existingFile = readJson("data/deals.json", { deals: [] });
-  // A prior same-day offer that was checked again but is no longer available
-  // must not survive the merge. Preserve unrelated deals.
-  const checked = new Set(products.map(product => normalizeAsin(product.asin)));
   const existing = (existingFile.deals || []).filter(deal =>
-    !isExpired(deal) && !(deal.lightningDeal && checked.has(deal.asin))
+    !isExpired(deal) && !(deal.lightningDeal && returned.has(deal.asin))
   );
   const merged = removeExpiredDeals(dedupeDeals([...existing, ...newDeals]))
     .filter(deal => !ignoredAsins.has(normalizeAsin(deal.asin)))
     .filter(deal => !deal.parentAsin || !ignoredParents.has(normalizeAsin(deal.parentAsin)));
+  const family = deal => deal.familyKey || deal.parentAsin || deal.asin;
+  const winners = new Map(merged.map(deal => [family(deal), deal]));
+  for (const deal of newDeals) {
+    const winner = winners.get(family(deal));
+    audit.merge.push({ asin: deal.asin, familyKey: family(deal),
+      reason: winner?.asin === deal.asin ? "saved" : winner ? "family_deduped" : "removed_at_merge",
+      winnerAsin: winner?.asin ?? null });
+  }
   writeJson("data/deals.json", {
     generatedAt: new Date().toISOString(), source: "keepa-enrichment",
     lastEnrichmentStream: STREAM_NAME, dealCount: merged.length, deals: merged
   });
-  console.log(`Lightning sweep: ${asins.length} selected, ${products.length} enriched, ${newDeals.length} verified available; tokens left: ${previousStatus?.tokensLeft ?? "unknown"}.`);
+  audit.stage = "complete";
+  audit.completedAt = new Date().toISOString();
+  saveAudit();
+  console.log(`Lightning sweep: ${asins.length} selected, ${products.length} enriched, ${newDeals.length} eligible; tokens left: ${(status || result.status)?.tokensLeft ?? "unknown"}.`);
 }
 
 async function run() {

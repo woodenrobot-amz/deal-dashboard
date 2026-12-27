@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "stream": "lightning_deals",
-  "runId": "51997317568",
+  "runId": "52159966359",
   "runAttempt": "1",
-  "startedAt": "2026-12-26T19:30:16.172Z",
+  "startedAt": "2026-12-27T19:30:15.513Z",
   "stage": "complete",
   "selection": {
     "page": 0,
@@ -27,267 +27,528 @@
   "pages": [
     {
       "page": 0,
-      "returned": 29,
+      "returned": 58,
       "events": [
         {
-          "asin": "B0BW96568C",
-          "parentAsin": "B0BJFCKRGT",
-          "page": 0,
-          "rootCategory": 2617941011,
-          "lightningPriceCents": 1359,
-          "lightningEndKeepaMinutes": 8408510,
-          "reason": "selected"
-        },
-        {
-          "asin": "B0C3H4LPQ4",
-          "parentAsin": "B0CKDVZ4RQ",
-          "page": 0,
-          "rootCategory": 2972638011,
-          "lightningPriceCents": 4749,
-          "lightningEndKeepaMinutes": 8408505,
-          "reason": "selected"
-        },
-        {
-          "asin": "B0CRSY7JNS",
-          "parentAsin": "B0GR97V2Q9",
+          "asin": "B0DRF87124",
+          "parentAsin": "B0FS2114Y4",
           "page": 0,
           "rootCategory": 228013,
-          "lightningPriceCents": 6799,
-          "lightningEndKeepaMinutes": 8408495,
+          "lightningPriceCents": 1532,
+          "lightningEndKeepaMinutes": 8409990,
           "reason": "selected"
         },
         {
-          "asin": "B07W57991J",
-          "parentAsin": "",
+          "asin": "B07JZD495K",
+          "parentAsin": "B0BXHPMXQ3",
           "page": 0,
           "rootCategory": 2617941011,
+          "lightningPriceCents": 1606,
+          "lightningEndKeepaMinutes": 8409975,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0FRRSLPBZ",
+          "parentAsin": "B0FXX8SSX3",
+          "page": 0,
+          "rootCategory": 2972638011,
+          "lightningPriceCents": 2398,
+          "lightningEndKeepaMinutes": 8409940,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0BR9N7K34",
+          "parentAsin": "B0FLPF1FYZ",
+          "page": 0,
+          "rootCategory": 3375251,
+          "lightningPriceCents": 1869,
+          "lightningEndKeepaMinutes": 8409935,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0BVBGDT66",
+          "parentAsin": "B0FLPF1FYZ",
+          "page": 0,
+          "rootCategory": 3375251,
+          "lightningPriceCents": 2209,
+          "lightningEndKeepaMinutes": 8409935,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0DG8JT95T",
+          "parentAsin": "B0H6G37464",
+          "page": 0,
+          "rootCategory": 3375251,
+          "lightningPriceCents": 2547,
+          "lightningEndKeepaMinutes": 8409930,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0DPQNVQ3V",
+          "parentAsin": "B0DWSTB7MS",
+          "page": 0,
+          "rootCategory": 228013,
+          "lightningPriceCents": 1298,
+          "lightningEndKeepaMinutes": 8409930,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0FFF82T5H",
+          "parentAsin": "B0H91T3GFS",
+          "page": 0,
+          "rootCategory": 3375251,
+          "lightningPriceCents": 14999,
+          "lightningEndKeepaMinutes": 8409920,
+          "reason": "selected"
+        },
+        {
+          "asin": "B07HFPC7HB",
+          "parentAsin": "B0HN1LKF6L",
+          "page": 0,
+          "rootCategory": 228013,
+          "lightningPriceCents": 999,
+          "lightningEndKeepaMinutes": 8409915,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0H4L2WW8N",
+          "parentAsin": "B0H65TCNSC",
+          "page": 0,
+          "rootCategory": 3375251,
+          "lightningPriceCents": 4999,
+          "lightningEndKeepaMinutes": 8409885,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0C7HVJ77W",
+          "parentAsin": "B0F2GQ16H3",
+          "page": 0,
+          "rootCategory": 228013,
+          "lightningPriceCents": 3824,
+          "lightningEndKeepaMinutes": 8409885,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0BWFB916H",
+          "parentAsin": "B0C5J1FQ4G",
+          "page": 0,
+          "rootCategory": 2972638011,
+          "lightningPriceCents": 3721,
+          "lightningEndKeepaMinutes": 8409860,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0GY4HLD6L",
+          "parentAsin": "B0HSP5HMBM",
+          "page": 0,
+          "rootCategory": 228013,
+          "lightningPriceCents": 2996,
+          "lightningEndKeepaMinutes": 8409805,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0BVMGJKHD",
+          "parentAsin": "B0HTDQN85Z",
+          "page": 0,
+          "rootCategory": 3375251,
+          "lightningPriceCents": 1326,
+          "lightningEndKeepaMinutes": 8409800,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0B5LHG6RK",
+          "parentAsin": "B0C12VFSNP",
+          "page": 0,
+          "rootCategory": 3375251,
+          "lightningPriceCents": 2278,
+          "lightningEndKeepaMinutes": 8409800,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0CXDZX29M",
+          "parentAsin": "B0HW7K2281",
+          "page": 0,
+          "rootCategory": 3375251,
+          "lightningPriceCents": 30997,
+          "lightningEndKeepaMinutes": 8409800,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0FRN8KB3T",
+          "parentAsin": "B0H9274GWF",
+          "page": 0,
+          "rootCategory": 3375251,
+          "lightningPriceCents": 12999,
+          "lightningEndKeepaMinutes": 8409790,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0FRNM8BZ6",
+          "parentAsin": "B0H9274GWF",
+          "page": 0,
+          "rootCategory": 3375251,
+          "lightningPriceCents": 12299,
+          "lightningEndKeepaMinutes": 8409790,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0BS1K8F37",
+          "parentAsin": "B0H9274GWF",
+          "page": 0,
+          "rootCategory": 3375251,
+          "lightningPriceCents": 12999,
+          "lightningEndKeepaMinutes": 8409790,
+          "reason": "selected"
+        },
+        {
+          "asin": "B08T1N86Q5",
+          "parentAsin": "B08T1L97Z5",
+          "page": 0,
+          "rootCategory": 228013,
+          "lightningPriceCents": 2898,
+          "lightningEndKeepaMinutes": 8409785,
+          "reason": "selected"
+        },
+        {
+          "asin": "B07T15JHHK",
+          "parentAsin": "B0DDVWN6WP",
+          "page": 0,
+          "rootCategory": 3375251,
+          "lightningPriceCents": 11046,
+          "lightningEndKeepaMinutes": 8409770,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0BR3JBP67",
+          "parentAsin": "B0BR3H5MR4",
+          "page": 0,
+          "rootCategory": 3375251,
+          "lightningPriceCents": 2399,
+          "lightningEndKeepaMinutes": 8409770,
+          "reason": "selected"
+        },
+        {
+          "asin": "B00FAW4O0A",
+          "parentAsin": "B0DDVWN6WP",
+          "page": 0,
+          "rootCategory": 3375251,
+          "lightningPriceCents": 12746,
+          "lightningEndKeepaMinutes": 8409770,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0BR3GLS74",
+          "parentAsin": "B0BR3H5MR4",
+          "page": 0,
+          "rootCategory": 3375251,
+          "lightningPriceCents": 1199,
+          "lightningEndKeepaMinutes": 8409770,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0DCZFHSD5",
+          "parentAsin": "B0DDVWN6WP",
+          "page": 0,
+          "rootCategory": 3375251,
+          "lightningPriceCents": 12746,
+          "lightningEndKeepaMinutes": 8409770,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0D41GLW4F",
+          "parentAsin": "B09H5SDQCZ",
+          "page": 0,
+          "rootCategory": 3375251,
+          "lightningPriceCents": 5948,
+          "lightningEndKeepaMinutes": 8409755,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0728D6C3W",
+          "parentAsin": "B09H5SDQCZ",
+          "page": 0,
+          "rootCategory": 3375251,
           "lightningPriceCents": 3398,
-          "lightningEndKeepaMinutes": 8408465,
+          "lightningEndKeepaMinutes": 8409755,
           "reason": "selected"
         },
         {
-          "asin": "B0FX9Y7CJ5",
+          "asin": "B078TWQ6ZS",
+          "parentAsin": "B0HPLV7S9D",
+          "page": 0,
+          "rootCategory": 228013,
+          "lightningPriceCents": 2549,
+          "lightningEndKeepaMinutes": 8409745,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0C1RWPCSW",
+          "parentAsin": "B0HPLV7S9D",
+          "page": 0,
+          "rootCategory": 228013,
+          "lightningPriceCents": 2824,
+          "lightningEndKeepaMinutes": 8409745,
+          "reason": "selected"
+        },
+        {
+          "asin": "B00R1UWNDE",
           "parentAsin": "",
           "page": 0,
-          "rootCategory": 3375251,
-          "lightningPriceCents": 3314,
-          "lightningEndKeepaMinutes": 8408425,
+          "rootCategory": 228013,
+          "lightningPriceCents": 697,
+          "lightningEndKeepaMinutes": 8409725,
           "reason": "selected"
         },
         {
-          "asin": "B0D5M7NP2P",
-          "parentAsin": "B0D5M95RV4",
-          "page": 0,
-          "rootCategory": 2617941011,
-          "lightningPriceCents": 1803,
-          "lightningEndKeepaMinutes": 8408425,
-          "reason": "selected"
-        },
-        {
-          "asin": "B0FD3L7V38",
-          "parentAsin": "B0FPLB422T",
+          "asin": "B0D93TM9XF",
+          "parentAsin": "B0HQC8LK83",
           "page": 0,
           "rootCategory": 228013,
-          "lightningPriceCents": 3229,
-          "lightningEndKeepaMinutes": 8408420,
+          "lightningPriceCents": 31449,
+          "lightningEndKeepaMinutes": 8409705,
           "reason": "selected"
         },
         {
-          "asin": "B0H6F7Q1R3",
-          "parentAsin": "",
-          "page": 0,
-          "rootCategory": 2617941011,
-          "lightningPriceCents": 1697,
-          "lightningEndKeepaMinutes": 8408415,
-          "reason": "selected"
-        },
-        {
-          "asin": "B0HRZ31WLR",
-          "parentAsin": "B0HW7H35B8",
-          "page": 0,
-          "rootCategory": 228013,
-          "lightningPriceCents": 5699,
-          "lightningEndKeepaMinutes": 8408405,
-          "reason": "selected"
-        },
-        {
-          "asin": "B07NNNX9YG",
-          "parentAsin": "B0H4NB87MZ",
-          "page": 0,
-          "rootCategory": 3375251,
-          "lightningPriceCents": 2184,
-          "lightningEndKeepaMinutes": 8408390,
-          "reason": "selected"
-        },
-        {
-          "asin": "B0FNX9PH19",
-          "parentAsin": "B0FNXC9XTR",
-          "page": 0,
-          "rootCategory": 228013,
-          "lightningPriceCents": 1995,
-          "lightningEndKeepaMinutes": 8408340,
-          "reason": "selected"
-        },
-        {
-          "asin": "B0GTMLLHKJ",
-          "parentAsin": "B0HQGKC6Q9",
-          "page": 0,
-          "rootCategory": 228013,
-          "lightningPriceCents": 4998,
-          "lightningEndKeepaMinutes": 8408330,
-          "reason": "selected"
-        },
-        {
-          "asin": "B0GTMH1VZY",
-          "parentAsin": "B0HQGKC6Q9",
-          "page": 0,
-          "rootCategory": 228013,
-          "lightningPriceCents": 4997,
-          "lightningEndKeepaMinutes": 8408330,
-          "reason": "selected"
-        },
-        {
-          "asin": "B0CYR5QPBQ",
-          "parentAsin": "",
+          "asin": "B09Q3J9PH5",
+          "parentAsin": "B07YSWG1LF",
           "page": 0,
           "rootCategory": 16310091,
-          "lightningPriceCents": 2840,
-          "lightningEndKeepaMinutes": 8408330,
+          "lightningPriceCents": 5949,
+          "lightningEndKeepaMinutes": 8409695,
           "reason": "selected"
         },
         {
-          "asin": "B0DQHJR1YB",
-          "parentAsin": "B0HQGKC6Q9",
-          "page": 0,
-          "rootCategory": 228013,
-          "lightningPriceCents": 4743,
-          "lightningEndKeepaMinutes": 8408330,
-          "reason": "selected"
-        },
-        {
-          "asin": "B0GTM45DJ7",
-          "parentAsin": "B0HQGKC6Q9",
-          "page": 0,
-          "rootCategory": 228013,
-          "lightningPriceCents": 4998,
-          "lightningEndKeepaMinutes": 8408330,
-          "reason": "selected"
-        },
-        {
-          "asin": "B0FT77Z3NF",
-          "parentAsin": "B0HV3MVNVJ",
-          "page": 0,
-          "rootCategory": 228013,
-          "lightningPriceCents": 4439,
-          "lightningEndKeepaMinutes": 8408305,
-          "reason": "selected"
-        },
-        {
-          "asin": "B0FT7MHLV3",
-          "parentAsin": "B0HV3MVNVJ",
-          "page": 0,
-          "rootCategory": 228013,
-          "lightningPriceCents": 5622,
-          "lightningEndKeepaMinutes": 8408305,
-          "reason": "selected"
-        },
-        {
-          "asin": "B0FJ1K96DX",
-          "parentAsin": "B0HW7T4YND",
-          "page": 0,
-          "rootCategory": 2972638011,
-          "lightningPriceCents": 10499,
-          "lightningEndKeepaMinutes": 8408290,
-          "reason": "selected"
-        },
-        {
-          "asin": "B09XF3HRGW",
-          "parentAsin": "B0BTSCY8WH",
-          "page": 0,
-          "rootCategory": 228013,
-          "lightningPriceCents": 1614,
-          "lightningEndKeepaMinutes": 8408290,
-          "reason": "selected"
-        },
-        {
-          "asin": "B0FMYFQ9C4",
-          "parentAsin": "B0HHN8LBPQ",
-          "page": 0,
-          "rootCategory": 2972638011,
-          "lightningPriceCents": 2682,
-          "lightningEndKeepaMinutes": 8408240,
-          "reason": "selected"
-        },
-        {
-          "asin": "B0B96K3DLX",
-          "parentAsin": "B0B9P2C6QK",
-          "page": 0,
-          "rootCategory": 2972638011,
-          "lightningPriceCents": 13174,
-          "lightningEndKeepaMinutes": 8408235,
-          "reason": "selected"
-        },
-        {
-          "asin": "B0HPMYJ3LZ",
-          "parentAsin": "B0HR9M7SJL",
-          "page": 0,
-          "rootCategory": 2972638011,
-          "lightningPriceCents": 84998,
-          "lightningEndKeepaMinutes": 8408230,
-          "reason": "selected"
-        },
-        {
-          "asin": "B0HP9NT1VW",
-          "parentAsin": "B0HR9M7SJL",
-          "page": 0,
-          "rootCategory": 2972638011,
-          "lightningPriceCents": 84998,
-          "lightningEndKeepaMinutes": 8408230,
-          "reason": "selected"
-        },
-        {
-          "asin": "B0F3HH834M",
-          "parentAsin": "B0HGXYTXSC",
-          "page": 0,
-          "rootCategory": 16310091,
-          "lightningPriceCents": 11899,
-          "lightningEndKeepaMinutes": 8408210,
-          "reason": "selected"
-        },
-        {
-          "asin": "B0GYP749VF",
-          "parentAsin": "B0H4YVDKHB",
-          "page": 0,
-          "rootCategory": 228013,
-          "lightningPriceCents": 3199,
-          "lightningEndKeepaMinutes": 8408180,
-          "reason": "selected"
-        },
-        {
-          "asin": "B0FKMHVTQ3",
-          "parentAsin": "B0HSS6QGFT",
+          "asin": "B0HBQW6WTG",
+          "parentAsin": "B0HBVK2LDN",
           "page": 0,
           "rootCategory": 3375251,
-          "lightningPriceCents": 1463,
-          "lightningEndKeepaMinutes": 8408175,
+          "lightningPriceCents": 16999,
+          "lightningEndKeepaMinutes": 8409680,
           "reason": "selected"
         },
         {
-          "asin": "B0HGQBS85J",
-          "parentAsin": "B0HRVBSH2G",
+          "asin": "B0FNMJKDQ2",
+          "parentAsin": "B0HC3TSMY6",
           "page": 0,
-          "rootCategory": 2972638011,
-          "lightningPriceCents": 19759,
-          "lightningEndKeepaMinutes": 8408175,
+          "rootCategory": 228013,
+          "lightningPriceCents": 2719,
+          "lightningEndKeepaMinutes": 8409665,
           "reason": "selected"
         },
         {
-          "asin": "B09BMLZSPJ",
-          "parentAsin": "B0B5XKNP14",
+          "asin": "B073VZZKK5",
+          "parentAsin": "B0HMBLRD3F",
+          "page": 0,
+          "rootCategory": 228013,
+          "lightningPriceCents": 849,
+          "lightningEndKeepaMinutes": 8409665,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0CRYPYRZK",
+          "parentAsin": "",
           "page": 0,
           "rootCategory": 3375251,
-          "lightningPriceCents": 2888,
-          "lightningEndKeepaMinutes": 8408160,
+          "lightningPriceCents": 29999,
+          "lightningEndKeepaMinutes": 8409660,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0FD3KHJZV",
+          "parentAsin": "B0HTF8YLBQ",
+          "page": 0,
+          "rootCategory": 228013,
+          "lightningPriceCents": 7599,
+          "lightningEndKeepaMinutes": 8409650,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0FJ1WQ6S5",
+          "parentAsin": "B0HTF8YLBQ",
+          "page": 0,
+          "rootCategory": 228013,
+          "lightningPriceCents": 17099,
+          "lightningEndKeepaMinutes": 8409650,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0D4DW6BXC",
+          "parentAsin": "B0HTF8YLBQ",
+          "page": 0,
+          "rootCategory": 228013,
+          "lightningPriceCents": 9499,
+          "lightningEndKeepaMinutes": 8409650,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0FLQ2VP4J",
+          "parentAsin": "B0HTF8YLBQ",
+          "page": 0,
+          "rootCategory": 228013,
+          "lightningPriceCents": 24699,
+          "lightningEndKeepaMinutes": 8409650,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0FLQ36QMH",
+          "parentAsin": "B0HTF8YLBQ",
+          "page": 0,
+          "rootCategory": 228013,
+          "lightningPriceCents": 35999,
+          "lightningEndKeepaMinutes": 8409650,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0FKS3V4T9",
+          "parentAsin": "B0HTF8YLBQ",
+          "page": 0,
+          "rootCategory": 228013,
+          "lightningPriceCents": 7599,
+          "lightningEndKeepaMinutes": 8409650,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0FD3PBJQ5",
+          "parentAsin": "B0HTF8YLBQ",
+          "page": 0,
+          "rootCategory": 228013,
+          "lightningPriceCents": 9499,
+          "lightningEndKeepaMinutes": 8409650,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0FHWG4DLG",
+          "parentAsin": "B0HTF8YLBQ",
+          "page": 0,
+          "rootCategory": 228013,
+          "lightningPriceCents": 17099,
+          "lightningEndKeepaMinutes": 8409650,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0FLPZ2GK1",
+          "parentAsin": "B0HTF8YLBQ",
+          "page": 0,
+          "rootCategory": 228013,
+          "lightningPriceCents": 34499,
+          "lightningEndKeepaMinutes": 8409650,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0GY4TQ2P8",
+          "parentAsin": "B0HK16LJLV",
+          "page": 0,
+          "rootCategory": 2972638011,
+          "lightningPriceCents": 69998,
+          "lightningEndKeepaMinutes": 8409645,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0BX26DCFC",
+          "parentAsin": "B0BXKVQJD4",
+          "page": 0,
+          "rootCategory": 2972638011,
+          "lightningPriceCents": 4137,
+          "lightningEndKeepaMinutes": 8409635,
+          "reason": "selected"
+        },
+        {
+          "asin": "B092M55CLK",
+          "parentAsin": "B0BXKVQJD4",
+          "page": 0,
+          "rootCategory": 2972638011,
+          "lightningPriceCents": 4137,
+          "lightningEndKeepaMinutes": 8409635,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0C8NJ7QDG",
+          "parentAsin": "B08YDXK45G",
+          "page": 0,
+          "rootCategory": 3375251,
+          "lightningPriceCents": 3598,
+          "lightningEndKeepaMinutes": 8409620,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0HDTJRJGY",
+          "parentAsin": "B0HDY6XPSK",
+          "page": 0,
+          "rootCategory": 2972638011,
+          "lightningPriceCents": 1444,
+          "lightningEndKeepaMinutes": 8409620,
+          "reason": "selected"
+        },
+        {
+          "asin": "B08YF3WHFQ",
+          "parentAsin": "B08YDXK45G",
+          "page": 0,
+          "rootCategory": 3375251,
+          "lightningPriceCents": 2158,
+          "lightningEndKeepaMinutes": 8409620,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0C8NLHX3J",
+          "parentAsin": "B08YDXK45G",
+          "page": 0,
+          "rootCategory": 3375251,
+          "lightningPriceCents": 3598,
+          "lightningEndKeepaMinutes": 8409620,
+          "reason": "selected"
+        },
+        {
+          "asin": "B08X6H4F5N",
+          "parentAsin": "B08YDXK45G",
+          "page": 0,
+          "rootCategory": 3375251,
+          "lightningPriceCents": 2158,
+          "lightningEndKeepaMinutes": 8409620,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0FJ8FWDSG",
+          "parentAsin": "B0HTB89C2C",
+          "page": 0,
+          "rootCategory": 2617941011,
+          "lightningPriceCents": 22099,
+          "lightningEndKeepaMinutes": 8409600,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0FHJ6WYV2",
+          "parentAsin": "B0HTB89C2C",
+          "page": 0,
+          "rootCategory": 2617941011,
+          "lightningPriceCents": 22099,
+          "lightningEndKeepaMinutes": 8409600,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0H3ZKSSPD",
+          "parentAsin": "B0HK7RSFL1",
+          "page": 0,
+          "rootCategory": 3375251,
+          "lightningPriceCents": 1199,
+          "lightningEndKeepaMinutes": 8409600,
+          "reason": "selected"
+        },
+        {
+          "asin": "B0H29P97CD",
+          "parentAsin": "B0H97LWYVK",
+          "page": 0,
+          "rootCategory": 228013,
+          "lightningPriceCents": 6999,
+          "lightningEndKeepaMinutes": 8409600,
+          "reason": "selected"
+        },
+        {
+          "asin": "B07WP393CS",
+          "parentAsin": "B0HK7RSFL1",
+          "page": 0,
+          "rootCategory": 3375251,
+          "lightningPriceCents": 1699,
+          "lightningEndKeepaMinutes": 8409600,
           "reason": "selected"
         }
       ]
@@ -295,389 +556,766 @@
   ],
   "enrichment": [
     {
-      "asin": "B0BW96568C",
-      "parentAsin": "B0BJFCKRGT",
+      "asin": "B0DRF87124",
+      "parentAsin": "B0FS2114Y4",
       "rating": 4.4,
+      "rootCategory": 228013,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B07JZD495K",
+      "parentAsin": "B0BXHPMXQ3",
+      "rating": 4.6,
       "rootCategory": 2617941011,
       "reason": "eligible"
     },
     {
-      "asin": "B0C3H4LPQ4",
-      "parentAsin": "B0CKDVZ4RQ",
-      "rating": 4.3,
+      "asin": "B0FRRSLPBZ",
+      "parentAsin": "B0FXX8SSX3",
+      "rating": 4.6,
       "rootCategory": 2972638011,
       "reason": "eligible"
     },
     {
-      "asin": "B0CRSY7JNS",
-      "parentAsin": "B0GR97V2Q9",
+      "asin": "B0BR9N7K34",
+      "parentAsin": "B0FLPF1FYZ",
+      "rating": 4.5,
+      "rootCategory": 3375251,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0BVBGDT66",
+      "parentAsin": "B0FLPF1FYZ",
+      "rating": 4.5,
+      "rootCategory": 3375251,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0DG8JT95T",
+      "parentAsin": "B0H6G37464",
+      "rating": 4.6,
+      "rootCategory": 3375251,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0DPQNVQ3V",
+      "parentAsin": "B0DWSTB7MS",
+      "rating": 4.7,
+      "rootCategory": 228013,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0FFF82T5H",
+      "parentAsin": "B0H91T3GFS",
+      "rating": 4.4,
+      "rootCategory": 3375251,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B07HFPC7HB",
+      "parentAsin": "B0HN1LKF6L",
       "rating": 4.3,
       "rootCategory": 228013,
       "reason": "eligible"
     },
     {
-      "asin": "B07W57991J",
-      "parentAsin": "",
-      "rating": 4.8,
-      "rootCategory": 2617941011,
+      "asin": "B0H4L2WW8N",
+      "parentAsin": "B0H65TCNSC",
+      "rating": 4.1,
+      "rootCategory": 3375251,
       "reason": "eligible"
     },
     {
-      "asin": "B0FX9Y7CJ5",
-      "parentAsin": "",
+      "asin": "B0C7HVJ77W",
+      "parentAsin": "B0F2GQ16H3",
+      "rating": 4.4,
+      "rootCategory": 228013,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0BWFB916H",
+      "parentAsin": "B0C5J1FQ4G",
+      "rating": 4.6,
+      "rootCategory": 2972638011,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0GY4HLD6L",
+      "parentAsin": "B0HSP5HMBM",
+      "rating": 4.4,
+      "rootCategory": 228013,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0BVMGJKHD",
+      "parentAsin": "B0HTDQN85Z",
+      "rating": 4.6,
+      "rootCategory": 3375251,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0B5LHG6RK",
+      "parentAsin": "B0C12VFSNP",
+      "rating": 4.4,
+      "rootCategory": 3375251,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0CXDZX29M",
+      "parentAsin": "B0HW7K2281",
+      "rating": 4.5,
+      "rootCategory": 3375251,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0FRN8KB3T",
+      "parentAsin": "B0H9274GWF",
+      "rating": 4.6,
+      "rootCategory": 3375251,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0FRNM8BZ6",
+      "parentAsin": "B0H9274GWF",
+      "rating": 4.5,
+      "rootCategory": 3375251,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0BS1K8F37",
+      "parentAsin": "B0H9274GWF",
+      "rating": 4.5,
+      "rootCategory": 3375251,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B08T1N86Q5",
+      "parentAsin": "B08T1L97Z5",
+      "rating": 4.6,
+      "rootCategory": 228013,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B07T15JHHK",
+      "parentAsin": "B0DDVWN6WP",
+      "rating": 4.4,
+      "rootCategory": 3375251,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0BR3JBP67",
+      "parentAsin": "B0BR3H5MR4",
       "rating": 4.7,
       "rootCategory": 3375251,
       "reason": "eligible"
     },
     {
-      "asin": "B0D5M7NP2P",
-      "parentAsin": "B0D5M95RV4",
-      "rating": 4.6,
-      "rootCategory": 2617941011,
+      "asin": "B00FAW4O0A",
+      "parentAsin": "B0DDVWN6WP",
+      "rating": 4.4,
+      "rootCategory": 3375251,
       "reason": "eligible"
     },
     {
-      "asin": "B0FD3L7V38",
-      "parentAsin": "B0FPLB422T",
-      "rating": 4.5,
-      "rootCategory": 228013,
-      "reason": "eligible"
-    },
-    {
-      "asin": "B0H6F7Q1R3",
-      "parentAsin": "",
+      "asin": "B0BR3GLS74",
+      "parentAsin": "B0BR3H5MR4",
       "rating": 4.7,
+      "rootCategory": 3375251,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0DCZFHSD5",
+      "parentAsin": "B0DDVWN6WP",
+      "rating": 4.4,
+      "rootCategory": 3375251,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0D41GLW4F",
+      "parentAsin": "B09H5SDQCZ",
+      "rating": 4.6,
+      "rootCategory": 3375251,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0728D6C3W",
+      "parentAsin": "B09H5SDQCZ",
+      "rating": 4.7,
+      "rootCategory": 3375251,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B078TWQ6ZS",
+      "parentAsin": "B0HPLV7S9D",
+      "rating": 4.6,
+      "rootCategory": 228013,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0C1RWPCSW",
+      "parentAsin": "B0HPLV7S9D",
+      "rating": 4.2,
+      "rootCategory": 228013,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B00R1UWNDE",
+      "parentAsin": "",
+      "rating": 4.6,
+      "rootCategory": 228013,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0D93TM9XF",
+      "parentAsin": "B0HQC8LK83",
+      "rating": 4.4,
+      "rootCategory": 228013,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B09Q3J9PH5",
+      "parentAsin": "B07YSWG1LF",
+      "rating": 4.6,
+      "rootCategory": 16310091,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0HBQW6WTG",
+      "parentAsin": "B0HBVK2LDN",
+      "rating": 4.8,
+      "rootCategory": 3375251,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0FNMJKDQ2",
+      "parentAsin": "B0HC3TSMY6",
+      "rating": 5,
+      "rootCategory": 228013,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B073VZZKK5",
+      "parentAsin": "B0HMBLRD3F",
+      "rating": 4.4,
+      "rootCategory": 228013,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0CRYPYRZK",
+      "parentAsin": "",
+      "rating": 4.4,
+      "rootCategory": 3375251,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0FD3KHJZV",
+      "parentAsin": "B0HTF8YLBQ",
+      "rating": 4.3,
+      "rootCategory": 228013,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0FJ1WQ6S5",
+      "parentAsin": "B0HTF8YLBQ",
+      "rating": 4.3,
+      "rootCategory": 228013,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0D4DW6BXC",
+      "parentAsin": "B0HTF8YLBQ",
+      "rating": 4.3,
+      "rootCategory": 228013,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0FLQ2VP4J",
+      "parentAsin": "B0HTF8YLBQ",
+      "rating": 4.3,
+      "rootCategory": 228013,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0FLQ36QMH",
+      "parentAsin": "B0HTF8YLBQ",
+      "rating": 4.3,
+      "rootCategory": 228013,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0FKS3V4T9",
+      "parentAsin": "B0HTF8YLBQ",
+      "rating": 4.3,
+      "rootCategory": 228013,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0FD3PBJQ5",
+      "parentAsin": "B0HTF8YLBQ",
+      "rating": 4.3,
+      "rootCategory": 228013,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0FHWG4DLG",
+      "parentAsin": "B0HTF8YLBQ",
+      "rating": 4.3,
+      "rootCategory": 228013,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0FLPZ2GK1",
+      "parentAsin": "B0HTF8YLBQ",
+      "rating": 4.3,
+      "rootCategory": 228013,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0GY4TQ2P8",
+      "parentAsin": "B0HK16LJLV",
+      "rating": 4.7,
+      "rootCategory": 2972638011,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0BX26DCFC",
+      "parentAsin": "B0BXKVQJD4",
+      "rating": 4.3,
+      "rootCategory": 2972638011,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B092M55CLK",
+      "parentAsin": "B0BXKVQJD4",
+      "rating": 4.3,
+      "rootCategory": 2972638011,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0C8NJ7QDG",
+      "parentAsin": "B08YDXK45G",
+      "rating": 4.4,
+      "rootCategory": 3375251,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0HDTJRJGY",
+      "parentAsin": "B0HDY6XPSK",
+      "rating": 4.6,
+      "rootCategory": 2972638011,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B08YF3WHFQ",
+      "parentAsin": "B08YDXK45G",
+      "rating": 4.6,
+      "rootCategory": 3375251,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0C8NLHX3J",
+      "parentAsin": "B08YDXK45G",
+      "rating": 4.5,
+      "rootCategory": 3375251,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B08X6H4F5N",
+      "parentAsin": "B08YDXK45G",
+      "rating": 4.6,
+      "rootCategory": 3375251,
+      "reason": "eligible"
+    },
+    {
+      "asin": "B0FJ8FWDSG",
+      "parentAsin": "B0HTB89C2C",
+      "rating": 4.6,
       "rootCategory": 2617941011,
       "reason": "eligible"
     },
     {
-      "asin": "B0HRZ31WLR",
-      "parentAsin": "B0HW7H35B8",
-      "rating": 5,
-      "rootCategory": 228013,
-      "reason": "eligible"
-    },
-    {
-      "asin": "B07NNNX9YG",
-      "parentAsin": "B0H4NB87MZ",
-      "rating": 4.6,
-      "rootCategory": 3375251,
-      "reason": "eligible"
-    },
-    {
-      "asin": "B0FNX9PH19",
-      "parentAsin": "B0FNXC9XTR",
-      "rating": 5,
-      "rootCategory": 228013,
-      "reason": "eligible"
-    },
-    {
-      "asin": "B0GTMLLHKJ",
-      "parentAsin": "B0HQGKC6Q9",
-      "rating": 4.4,
-      "rootCategory": 228013,
-      "reason": "eligible"
-    },
-    {
-      "asin": "B0GTMH1VZY",
-      "parentAsin": "B0HQGKC6Q9",
-      "rating": 4.4,
-      "rootCategory": 228013,
-      "reason": "eligible"
-    },
-    {
-      "asin": "B0CYR5QPBQ",
-      "parentAsin": "",
-      "rating": 4.3,
-      "rootCategory": 16310091,
-      "reason": "eligible"
-    },
-    {
-      "asin": "B0DQHJR1YB",
-      "parentAsin": "B0HQGKC6Q9",
-      "rating": 4.4,
-      "rootCategory": 228013,
-      "reason": "eligible"
-    },
-    {
-      "asin": "B0GTM45DJ7",
-      "parentAsin": "B0HQGKC6Q9",
-      "rating": 4.4,
-      "rootCategory": 228013,
-      "reason": "eligible"
-    },
-    {
-      "asin": "B0FT77Z3NF",
-      "parentAsin": "B0HV3MVNVJ",
-      "rating": 4.5,
-      "rootCategory": 228013,
-      "reason": "eligible"
-    },
-    {
-      "asin": "B0FT7MHLV3",
-      "parentAsin": "B0HV3MVNVJ",
-      "rating": 4.2,
-      "rootCategory": 228013,
-      "reason": "eligible"
-    },
-    {
-      "asin": "B0FJ1K96DX",
-      "parentAsin": "B0HW7T4YND",
-      "rating": 4.6,
-      "rootCategory": 2972638011,
-      "reason": "eligible"
-    },
-    {
-      "asin": "B09XF3HRGW",
-      "parentAsin": "B0BTSCY8WH",
-      "rating": 4.6,
-      "rootCategory": 228013,
-      "reason": "eligible"
-    },
-    {
-      "asin": "B0FMYFQ9C4",
-      "parentAsin": "B0HHN8LBPQ",
-      "rating": 4.2,
-      "rootCategory": 2972638011,
-      "reason": "eligible"
-    },
-    {
-      "asin": "B0B96K3DLX",
-      "parentAsin": "B0B9P2C6QK",
+      "asin": "B0FHJ6WYV2",
+      "parentAsin": "B0HTB89C2C",
       "rating": 4.8,
-      "rootCategory": 2972638011,
+      "rootCategory": 2617941011,
       "reason": "eligible"
     },
     {
-      "asin": "B0HPMYJ3LZ",
-      "parentAsin": "B0HR9M7SJL",
+      "asin": "B0H3ZKSSPD",
+      "parentAsin": "B0HK7RSFL1",
       "rating": 4.5,
-      "rootCategory": 2972638011,
-      "reason": "eligible"
-    },
-    {
-      "asin": "B0HP9NT1VW",
-      "parentAsin": "B0HR9M7SJL",
-      "rating": 4.5,
-      "rootCategory": 2972638011,
-      "reason": "eligible"
-    },
-    {
-      "asin": "B0F3HH834M",
-      "parentAsin": "B0HGXYTXSC",
-      "rating": 4.3,
-      "rootCategory": 16310091,
-      "reason": "eligible"
-    },
-    {
-      "asin": "B0GYP749VF",
-      "parentAsin": "B0H4YVDKHB",
-      "rating": 4.4,
-      "rootCategory": 228013,
-      "reason": "eligible"
-    },
-    {
-      "asin": "B0FKMHVTQ3",
-      "parentAsin": "B0HSS6QGFT",
-      "rating": 4.6,
       "rootCategory": 3375251,
       "reason": "eligible"
     },
     {
-      "asin": "B0HGQBS85J",
-      "parentAsin": "B0HRVBSH2G",
-      "rating": 4.4,
-      "rootCategory": 2972638011,
+      "asin": "B0H29P97CD",
+      "parentAsin": "B0H97LWYVK",
+      "rating": 4.8,
+      "rootCategory": 228013,
       "reason": "eligible"
     },
     {
-      "asin": "B09BMLZSPJ",
-      "parentAsin": "B0B5XKNP14",
-      "rating": 4.6,
+      "asin": "B07WP393CS",
+      "parentAsin": "B0HK7RSFL1",
+      "rating": 4.5,
       "rootCategory": 3375251,
       "reason": "eligible"
     }
   ],
   "merge": [
     {
-      "asin": "B0BW96568C",
-      "familyKey": "B0BJFCKRGT",
+      "asin": "B0DRF87124",
+      "familyKey": "B0FS2114Y4",
       "reason": "saved",
-      "winnerAsin": "B0BW96568C"
+      "winnerAsin": "B0DRF87124"
     },
     {
-      "asin": "B0C3H4LPQ4",
-      "familyKey": "B0CKDVZ4RQ",
+      "asin": "B07JZD495K",
+      "familyKey": "B0BXHPMXQ3",
       "reason": "saved",
-      "winnerAsin": "B0C3H4LPQ4"
+      "winnerAsin": "B07JZD495K"
     },
     {
-      "asin": "B0CRSY7JNS",
-      "familyKey": "B0GR97V2Q9",
+      "asin": "B0FRRSLPBZ",
+      "familyKey": "B0FXX8SSX3",
       "reason": "saved",
-      "winnerAsin": "B0CRSY7JNS"
+      "winnerAsin": "B0FRRSLPBZ"
     },
     {
-      "asin": "B07W57991J",
-      "familyKey": "B07W57991J",
-      "reason": "saved",
-      "winnerAsin": "B07W57991J"
-    },
-    {
-      "asin": "B0FX9Y7CJ5",
-      "familyKey": "B0FX9Y7CJ5",
-      "reason": "saved",
-      "winnerAsin": "B0FX9Y7CJ5"
-    },
-    {
-      "asin": "B0D5M7NP2P",
-      "familyKey": "B0D5M95RV4",
-      "reason": "saved",
-      "winnerAsin": "B0D5M7NP2P"
-    },
-    {
-      "asin": "B0FD3L7V38",
-      "familyKey": "B0FPLB422T",
-      "reason": "saved",
-      "winnerAsin": "B0FD3L7V38"
-    },
-    {
-      "asin": "B0H6F7Q1R3",
-      "familyKey": "B0H6F7Q1R3",
-      "reason": "saved",
-      "winnerAsin": "B0H6F7Q1R3"
-    },
-    {
-      "asin": "B0HRZ31WLR",
-      "familyKey": "B0HW7H35B8",
-      "reason": "saved",
-      "winnerAsin": "B0HRZ31WLR"
-    },
-    {
-      "asin": "B07NNNX9YG",
-      "familyKey": "B0H4NB87MZ",
-      "reason": "saved",
-      "winnerAsin": "B07NNNX9YG"
-    },
-    {
-      "asin": "B0FNX9PH19",
-      "familyKey": "B0FNXC9XTR",
-      "reason": "saved",
-      "winnerAsin": "B0FNX9PH19"
-    },
-    {
-      "asin": "B0GTMLLHKJ",
-      "familyKey": "B0HQGKC6Q9",
+      "asin": "B0BR9N7K34",
+      "familyKey": "B0FLPF1FYZ",
       "reason": "family_deduped",
-      "winnerAsin": "B0GTM45DJ7"
+      "winnerAsin": "B0BVBGDT66"
     },
     {
-      "asin": "B0GTMH1VZY",
-      "familyKey": "B0HQGKC6Q9",
+      "asin": "B0BVBGDT66",
+      "familyKey": "B0FLPF1FYZ",
+      "reason": "saved",
+      "winnerAsin": "B0BVBGDT66"
+    },
+    {
+      "asin": "B0DG8JT95T",
+      "familyKey": "B0H6G37464",
+      "reason": "saved",
+      "winnerAsin": "B0DG8JT95T"
+    },
+    {
+      "asin": "B0DPQNVQ3V",
+      "familyKey": "B0DWSTB7MS",
+      "reason": "saved",
+      "winnerAsin": "B0DPQNVQ3V"
+    },
+    {
+      "asin": "B0FFF82T5H",
+      "familyKey": "B0H91T3GFS",
+      "reason": "saved",
+      "winnerAsin": "B0FFF82T5H"
+    },
+    {
+      "asin": "B07HFPC7HB",
+      "familyKey": "B0HN1LKF6L",
+      "reason": "saved",
+      "winnerAsin": "B07HFPC7HB"
+    },
+    {
+      "asin": "B0H4L2WW8N",
+      "familyKey": "B0H65TCNSC",
+      "reason": "saved",
+      "winnerAsin": "B0H4L2WW8N"
+    },
+    {
+      "asin": "B0C7HVJ77W",
+      "familyKey": "B0F2GQ16H3",
+      "reason": "saved",
+      "winnerAsin": "B0C7HVJ77W"
+    },
+    {
+      "asin": "B0BWFB916H",
+      "familyKey": "B0C5J1FQ4G",
+      "reason": "saved",
+      "winnerAsin": "B0BWFB916H"
+    },
+    {
+      "asin": "B0GY4HLD6L",
+      "familyKey": "B0HSP5HMBM",
+      "reason": "saved",
+      "winnerAsin": "B0GY4HLD6L"
+    },
+    {
+      "asin": "B0BVMGJKHD",
+      "familyKey": "B0HTDQN85Z",
+      "reason": "saved",
+      "winnerAsin": "B0BVMGJKHD"
+    },
+    {
+      "asin": "B0B5LHG6RK",
+      "familyKey": "B0C12VFSNP",
+      "reason": "saved",
+      "winnerAsin": "B0B5LHG6RK"
+    },
+    {
+      "asin": "B0CXDZX29M",
+      "familyKey": "B0HW7K2281",
+      "reason": "saved",
+      "winnerAsin": "B0CXDZX29M"
+    },
+    {
+      "asin": "B0FRN8KB3T",
+      "familyKey": "B0H9274GWF",
       "reason": "family_deduped",
-      "winnerAsin": "B0GTM45DJ7"
+      "winnerAsin": "B0BS1K8F37"
     },
     {
-      "asin": "B0CYR5QPBQ",
-      "familyKey": "B0CYR5QPBQ",
-      "reason": "saved",
-      "winnerAsin": "B0CYR5QPBQ"
-    },
-    {
-      "asin": "B0DQHJR1YB",
-      "familyKey": "B0HQGKC6Q9",
+      "asin": "B0FRNM8BZ6",
+      "familyKey": "B0H9274GWF",
       "reason": "family_deduped",
-      "winnerAsin": "B0GTM45DJ7"
+      "winnerAsin": "B0BS1K8F37"
     },
     {
-      "asin": "B0GTM45DJ7",
-      "familyKey": "B0HQGKC6Q9",
+      "asin": "B0BS1K8F37",
+      "familyKey": "B0H9274GWF",
       "reason": "saved",
-      "winnerAsin": "B0GTM45DJ7"
+      "winnerAsin": "B0BS1K8F37"
     },
     {
-      "asin": "B0FT77Z3NF",
-      "familyKey": "B0HV3MVNVJ",
+      "asin": "B08T1N86Q5",
+      "familyKey": "B08T1L97Z5",
+      "reason": "saved",
+      "winnerAsin": "B08T1N86Q5"
+    },
+    {
+      "asin": "B07T15JHHK",
+      "familyKey": "B0DDVWN6WP",
       "reason": "family_deduped",
-      "winnerAsin": "B0FT7MHLV3"
+      "winnerAsin": "B0DCZFHSD5"
     },
     {
-      "asin": "B0FT7MHLV3",
-      "familyKey": "B0HV3MVNVJ",
-      "reason": "saved",
-      "winnerAsin": "B0FT7MHLV3"
-    },
-    {
-      "asin": "B0FJ1K96DX",
-      "familyKey": "B0HW7T4YND",
-      "reason": "saved",
-      "winnerAsin": "B0FJ1K96DX"
-    },
-    {
-      "asin": "B09XF3HRGW",
-      "familyKey": "B0BTSCY8WH",
-      "reason": "saved",
-      "winnerAsin": "B09XF3HRGW"
-    },
-    {
-      "asin": "B0FMYFQ9C4",
-      "familyKey": "B0HHN8LBPQ",
-      "reason": "saved",
-      "winnerAsin": "B0FMYFQ9C4"
-    },
-    {
-      "asin": "B0B96K3DLX",
-      "familyKey": "B0B9P2C6QK",
-      "reason": "saved",
-      "winnerAsin": "B0B96K3DLX"
-    },
-    {
-      "asin": "B0HPMYJ3LZ",
-      "familyKey": "B0HR9M7SJL",
+      "asin": "B0BR3JBP67",
+      "familyKey": "B0BR3H5MR4",
       "reason": "family_deduped",
-      "winnerAsin": "B0HP9NT1VW"
+      "winnerAsin": "B0BR3GLS74"
     },
     {
-      "asin": "B0HP9NT1VW",
-      "familyKey": "B0HR9M7SJL",
-      "reason": "saved",
-      "winnerAsin": "B0HP9NT1VW"
+      "asin": "B00FAW4O0A",
+      "familyKey": "B0DDVWN6WP",
+      "reason": "family_deduped",
+      "winnerAsin": "B0DCZFHSD5"
     },
     {
-      "asin": "B0F3HH834M",
-      "familyKey": "B0HGXYTXSC",
+      "asin": "B0BR3GLS74",
+      "familyKey": "B0BR3H5MR4",
       "reason": "saved",
-      "winnerAsin": "B0F3HH834M"
+      "winnerAsin": "B0BR3GLS74"
     },
     {
-      "asin": "B0GYP749VF",
-      "familyKey": "B0H4YVDKHB",
+      "asin": "B0DCZFHSD5",
+      "familyKey": "B0DDVWN6WP",
       "reason": "saved",
-      "winnerAsin": "B0GYP749VF"
+      "winnerAsin": "B0DCZFHSD5"
     },
     {
-      "asin": "B0FKMHVTQ3",
-      "familyKey": "B0HSS6QGFT",
-      "reason": "saved",
-      "winnerAsin": "B0FKMHVTQ3"
+      "asin": "B0D41GLW4F",
+      "familyKey": "B09H5SDQCZ",
+      "reason": "family_deduped",
+      "winnerAsin": "B0728D6C3W"
     },
     {
-      "asin": "B0HGQBS85J",
-      "familyKey": "B0HRVBSH2G",
+      "asin": "B0728D6C3W",
+      "familyKey": "B09H5SDQCZ",
       "reason": "saved",
-      "winnerAsin": "B0HGQBS85J"
+      "winnerAsin": "B0728D6C3W"
     },
     {
-      "asin": "B09BMLZSPJ",
-      "familyKey": "B0B5XKNP14",
+      "asin": "B078TWQ6ZS",
+      "familyKey": "B0HPLV7S9D",
+      "reason": "family_deduped",
+      "winnerAsin": "B0C1RWPCSW"
+    },
+    {
+      "asin": "B0C1RWPCSW",
+      "familyKey": "B0HPLV7S9D",
       "reason": "saved",
-      "winnerAsin": "B09BMLZSPJ"
+      "winnerAsin": "B0C1RWPCSW"
+    },
+    {
+      "asin": "B00R1UWNDE",
+      "familyKey": "B00R1UWNDE",
+      "reason": "saved",
+      "winnerAsin": "B00R1UWNDE"
+    },
+    {
+      "asin": "B0D93TM9XF",
+      "familyKey": "B0HQC8LK83",
+      "reason": "saved",
+      "winnerAsin": "B0D93TM9XF"
+    },
+    {
+      "asin": "B09Q3J9PH5",
+      "familyKey": "B07YSWG1LF",
+      "reason": "saved",
+      "winnerAsin": "B09Q3J9PH5"
+    },
+    {
+      "asin": "B0HBQW6WTG",
+      "familyKey": "B0HBVK2LDN",
+      "reason": "saved",
+      "winnerAsin": "B0HBQW6WTG"
+    },
+    {
+      "asin": "B0FNMJKDQ2",
+      "familyKey": "B0HC3TSMY6",
+      "reason": "saved",
+      "winnerAsin": "B0FNMJKDQ2"
+    },
+    {
+      "asin": "B073VZZKK5",
+      "familyKey": "B0HMBLRD3F",
+      "reason": "saved",
+      "winnerAsin": "B073VZZKK5"
+    },
+    {
+      "asin": "B0CRYPYRZK",
+      "familyKey": "B0CRYPYRZK",
+      "reason": "saved",
+      "winnerAsin": "B0CRYPYRZK"
+    },
+    {
+      "asin": "B0FD3KHJZV",
+      "familyKey": "B0HTF8YLBQ",
+      "reason": "family_deduped",
+      "winnerAsin": "B0FLPZ2GK1"
+    },
+    {
+      "asin": "B0FJ1WQ6S5",
+      "familyKey": "B0HTF8YLBQ",
+      "reason": "family_deduped",
+      "winnerAsin": "B0FLPZ2GK1"
+    },
+    {
+      "asin": "B0D4DW6BXC",
+      "familyKey": "B0HTF8YLBQ",
+      "reason": "family_deduped",
+      "winnerAsin": "B0FLPZ2GK1"
+    },
+    {
+      "asin": "B0FLQ2VP4J",
+      "familyKey": "B0HTF8YLBQ",
+      "reason": "family_deduped",
+      "winnerAsin": "B0FLPZ2GK1"
+    },
+    {
+      "asin": "B0FLQ36QMH",
+      "familyKey": "B0HTF8YLBQ",
+      "reason": "family_deduped",
+      "winnerAsin": "B0FLPZ2GK1"
+    },
+    {
+      "asin": "B0FKS3V4T9",
+      "familyKey": "B0HTF8YLBQ",
+      "reason": "family_deduped",
+      "winnerAsin": "B0FLPZ2GK1"
+    },
+    {
+      "asin": "B0FD3PBJQ5",
+      "familyKey": "B0HTF8YLBQ",
+      "reason": "family_deduped",
+      "winnerAsin": "B0FLPZ2GK1"
+    },
+    {
+      "asin": "B0FHWG4DLG",
+      "familyKey": "B0HTF8YLBQ",
+      "reason": "family_deduped",
+      "winnerAsin": "B0FLPZ2GK1"
+    },
+    {
+      "asin": "B0FLPZ2GK1",
+      "familyKey": "B0HTF8YLBQ",
+      "reason": "saved",
+      "winnerAsin": "B0FLPZ2GK1"
+    },
+    {
+      "asin": "B0GY4TQ2P8",
+      "familyKey": "B0HK16LJLV",
+      "reason": "saved",
+      "winnerAsin": "B0GY4TQ2P8"
+    },
+    {
+      "asin": "B0BX26DCFC",
+      "familyKey": "B0BXKVQJD4",
+      "reason": "family_deduped",
+      "winnerAsin": "B092M55CLK"
+    },
+    {
+      "asin": "B092M55CLK",
+      "familyKey": "B0BXKVQJD4",
+      "reason": "saved",
+      "winnerAsin": "B092M55CLK"
+    },
+    {
+      "asin": "B0C8NJ7QDG",
+      "familyKey": "B08YDXK45G",
+      "reason": "family_deduped",
+      "winnerAsin": "B08X6H4F5N"
+    },
+    {
+      "asin": "B0HDTJRJGY",
+      "familyKey": "B0HDY6XPSK",
+      "reason": "saved",
+      "winnerAsin": "B0HDTJRJGY"
+    },
+    {
+      "asin": "B08YF3WHFQ",
+      "familyKey": "B08YDXK45G",
+      "reason": "family_deduped",
+      "winnerAsin": "B08X6H4F5N"
+    },
+    {
+      "asin": "B0C8NLHX3J",
+      "familyKey": "B08YDXK45G",
+      "reason": "family_deduped",
+      "winnerAsin": "B08X6H4F5N"
+    },
+    {
+      "asin": "B08X6H4F5N",
+      "familyKey": "B08YDXK45G",
+      "reason": "saved",
+      "winnerAsin": "B08X6H4F5N"
+    },
+    {
+      "asin": "B0FJ8FWDSG",
+      "familyKey": "B0HTB89C2C",
+      "reason": "family_deduped",
+      "winnerAsin": "B0FHJ6WYV2"
+    },
+    {
+      "asin": "B0FHJ6WYV2",
+      "familyKey": "B0HTB89C2C",
+      "reason": "saved",
+      "winnerAsin": "B0FHJ6WYV2"
+    },
+    {
+      "asin": "B0H3ZKSSPD",
+      "familyKey": "B0HK7RSFL1",
+      "reason": "family_deduped",
+      "winnerAsin": "B07WP393CS"
+    },
+    {
+      "asin": "B0H29P97CD",
+      "familyKey": "B0H97LWYVK",
+      "reason": "saved",
+      "winnerAsin": "B0H29P97CD"
+    },
+    {
+      "asin": "B07WP393CS",
+      "familyKey": "B0HK7RSFL1",
+      "reason": "saved",
+      "winnerAsin": "B07WP393CS"
     }
   ],
   "discovery": {
-    "returned": 29,
-    "selected": 29,
+    "returned": 58,
+    "selected": 58,
     "stopReason": "last_page"
   },
-  "completedAt": "2026-12-26T19:30:19.429Z"
+  "completedAt": "2026-12-27T19:30:18.348Z"
 }

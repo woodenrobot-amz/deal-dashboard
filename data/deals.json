@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-28T11:05:21.240Z",
+  "generatedAt": "2026-12-28T19:30:18.396Z",
   "source": "keepa-enrichment",
-  "lastEnrichmentStream": "dad_outdoors",
-  "dealCount": 271,
+  "lastEnrichmentStream": "lightning_deals",
+  "dealCount": 299,
   "deals": [
     {
       "asin": "B0C3TGRLLM",
@@ -4548,6 +4548,94 @@
       }
     },
     {
+      "asin": "B0FKGKRB99",
+      "parentAsin": "B0FPD24TY6",
+      "familyKey": "B0FPD24TY6",
+      "variationCount": 4,
+      "productAgeDays": 516,
+      "title": "36\"x15\" warming mat for food, electric food warmer, roll up silicone warming tray for buffet, party, family gathering & kitchen, christmas birthday housewarming gift",
+      "brand": "wueaoa",
+      "brandTier": "off",
+      "category": "lightning_deals",
+      "keepaCategoryIds": [
+        "5315121011",
+        "16310091",
+        "6054382011",
+        "18098890011",
+        "18098899011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "16310091",
+          "name": "industrial & scientific"
+        },
+        {
+          "id": "6054382011",
+          "name": "food service equipment & supplies"
+        },
+        {
+          "id": "18098890011",
+          "name": "restaurant appliances & equipment"
+        },
+        {
+          "id": "18098899011",
+          "name": "food holding & warming equipment"
+        },
+        {
+          "id": "5315121011",
+          "name": "food warmers"
+        }
+      ],
+      "sourceStream": "lightning_deals",
+      "sources": [
+        "keepa"
+      ],
+      "price": 19.98,
+      "avg30": 40.43,
+      "avg90": 62.88,
+      "low365": 19.99,
+      "rating": 4.6,
+      "reviewCount": 518,
+      "rank": 1452,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71Scd2sPMhL.jpg",
+      "url": "https://www.amazon.com/dp/B0FKGKRB99",
+      "keepa": "https://keepa.com/#!product/1-B0FKGKRB99",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-28T19:30:18.391Z",
+      "priceValidationWarning": null,
+      "dealScore": 163,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 102,
+        "rank": 30,
+        "reviews": 5,
+        "variationFamily": 0,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 62,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 18,
+        "reviews": 11,
+        "rating": 8,
+        "priceTier": 0
+      },
+      "expiresAt": "2026-12-29T00:50:00.000Z",
+      "lightningDeal": true,
+      "spcImported": false,
+      "spcCapturedAt": "",
+      "siblingAsins": [
+        "B0FLXY4GNY",
+        "B0FKGKRB99"
+      ]
+    },
+    {
       "asin": "B0FRMQP869",
       "parentAsin": "B0CP8X8B34",
       "familyKey": "B0CP8X8B34",
@@ -8862,6 +8950,78 @@
         "rating": 8,
         "priceTier": 0
       }
+    },
+    {
+      "asin": "B0F2FHYYHC",
+      "parentAsin": "B0F2FS5872",
+      "familyKey": "B0F2FS5872",
+      "variationCount": 33,
+      "productAgeDays": 546,
+      "title": "1 gallon water bottle insulated(cold for 48 hrs),bpa free&leak proof,128oz stainless steel water jug,large water bottle with straw spout lids for gym,hiking,camping&travel,gradient blue",
+      "brand": "watersy",
+      "brandTier": "off",
+      "category": "lightning_deals",
+      "keepaCategoryIds": [
+        "3395091",
+        "3375251",
+        "3394801"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "3375251",
+          "name": "sports & outdoors"
+        },
+        {
+          "id": "3394801",
+          "name": "sports & outdoor recreation accessories"
+        },
+        {
+          "id": "3395091",
+          "name": "sports water bottles"
+        }
+      ],
+      "sourceStream": "lightning_deals",
+      "sources": [
+        "keepa"
+      ],
+      "price": 27.19,
+      "avg30": 31.99,
+      "avg90": 31.99,
+      "low365": 25.19,
+      "rating": 4.6,
+      "reviewCount": 2042,
+      "rank": 315,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71hXiU0UkqL.jpg",
+      "url": "https://www.amazon.com/dp/B0F2FHYYHC",
+      "keepa": "https://keepa.com/#!product/1-B0F2FHYYHC",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-28T19:30:18.390Z",
+      "priceValidationWarning": null,
+      "dealScore": 96,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 22,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 8,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 57,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 0,
+        "demand": 20,
+        "reviews": 15,
+        "rating": 8,
+        "priceTier": 0
+      },
+      "expiresAt": "2026-12-29T03:25:00.000Z",
+      "lightningDeal": true
     },
     {
       "asin": "B06XP4QH9G",
@@ -13715,6 +13875,89 @@
       }
     },
     {
+      "asin": "B07RCZYX59",
+      "parentAsin": "B0BPDY4G14",
+      "familyKey": "B0BPDY4G14",
+      "variationCount": 2,
+      "productAgeDays": 2790,
+      "title": "erase-a-hole drywall repair putty, 2 count – quick & easy solution to fill holes in walls, also works on wood & plaster",
+      "brand": "erase-a-hole",
+      "brandTier": "off",
+      "category": "lightning_deals",
+      "keepaCategoryIds": [
+        "13399821",
+        "228013",
+        "228899",
+        "17881623011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "228899",
+          "name": "paint, wall treatments & supplies"
+        },
+        {
+          "id": "17881623011",
+          "name": "painting supplies & tools"
+        },
+        {
+          "id": "13399821",
+          "name": "wall repair"
+        }
+      ],
+      "sourceStream": "lightning_deals",
+      "sources": [
+        "keepa"
+      ],
+      "price": 22.94,
+      "avg30": 26.44,
+      "avg90": 26.25,
+      "low365": 21.59,
+      "rating": 4.5,
+      "reviewCount": 13895,
+      "rank": 647,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71DY77YeukL.jpg",
+      "url": "https://www.amazon.com/dp/B07RCZYX59",
+      "keepa": "https://keepa.com/#!product/1-B07RCZYX59",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-28T19:30:18.391Z",
+      "priceValidationWarning": null,
+      "dealScore": 88,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 18,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 52,
+      "normalizedScoreBreakdown": {
+        "discount": 10,
+        "brand": 0,
+        "demand": 20,
+        "reviews": 15,
+        "rating": 7,
+        "priceTier": 0
+      },
+      "expiresAt": "2026-12-29T01:35:00.000Z",
+      "lightningDeal": true,
+      "spcImported": false,
+      "spcCapturedAt": "",
+      "siblingAsins": [
+        "B000BUCWB4",
+        "B07RCZYX59"
+      ]
+    },
+    {
       "asin": "B0GRFWJL2D",
       "parentAsin": "B0GMBLTLGG",
       "familyKey": "B0GMBLTLGG",
@@ -13858,6 +14101,83 @@
         "rating": 9,
         "priceTier": 2
       }
+    },
+    {
+      "asin": "B08SKZ7WDP",
+      "parentAsin": "",
+      "familyKey": "B08SKZ7WDP",
+      "variationCount": 0,
+      "productAgeDays": 2042,
+      "title": "christmas stocking stuffers gifts for men adults him, led flashlight gloves",
+      "brand": "biuonk",
+      "brandTier": "off",
+      "category": "lightning_deals",
+      "keepaCategoryIds": [
+        "17384527011",
+        "228013",
+        "3180231",
+        "3180261"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "3180231",
+          "name": "safety & security"
+        },
+        {
+          "id": "3180261",
+          "name": "flashlights"
+        },
+        {
+          "id": "17384527011",
+          "name": "hands free flashlights"
+        }
+      ],
+      "sourceStream": "lightning_deals",
+      "sources": [
+        "keepa"
+      ],
+      "price": 9.99,
+      "avg30": 15.82,
+      "avg90": 13.94,
+      "low365": 9.99,
+      "rating": 4.4,
+      "reviewCount": 3543,
+      "rank": 11259,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71T2UERIL8L.jpg",
+      "url": "https://www.amazon.com/dp/B08SKZ7WDP",
+      "keepa": "https://keepa.com/#!product/1-B08SKZ7WDP",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-28T19:30:18.390Z",
+      "priceValidationWarning": null,
+      "dealScore": 82,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 42,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 52,
+      "normalizedScoreBreakdown": {
+        "discount": 20,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 15,
+        "rating": 5,
+        "priceTier": 0
+      },
+      "expiresAt": "2026-12-29T01:40:00.000Z",
+      "lightningDeal": true
     },
     {
       "asin": "B018E9NJVK",
@@ -14615,6 +14935,78 @@
       }
     },
     {
+      "asin": "B0D91MVL5P",
+      "parentAsin": "B0HGMHP68P",
+      "familyKey": "B0HGMHP68P",
+      "variationCount": 4,
+      "productAgeDays": 839,
+      "title": "biffely copper water bottle - 34oz - handcrafted ayurvedic 100% pure copper water bottle for drinking |men & women| leak-proof lid bpa free non-insulated & eco friendly for sport & travel",
+      "brand": "biffely",
+      "brandTier": "off",
+      "category": "lightning_deals",
+      "keepaCategoryIds": [
+        "3395091",
+        "3375251",
+        "3394801"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "3375251",
+          "name": "sports & outdoors"
+        },
+        {
+          "id": "3394801",
+          "name": "sports & outdoor recreation accessories"
+        },
+        {
+          "id": "3395091",
+          "name": "sports water bottles"
+        }
+      ],
+      "sourceStream": "lightning_deals",
+      "sources": [
+        "keepa"
+      ],
+      "price": 22.28,
+      "avg30": 26.44,
+      "avg90": 28.14,
+      "low365": 24.35,
+      "rating": 4,
+      "reviewCount": 1666,
+      "rank": 889,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/611ynm1YCnL.jpg",
+      "url": "https://www.amazon.com/dp/B0D91MVL5P",
+      "keepa": "https://keepa.com/#!product/1-B0D91MVL5P",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-28T19:30:18.390Z",
+      "priceValidationWarning": null,
+      "dealScore": 99,
+      "scoreBreakdown": {
+        "rating": 20,
+        "discount": 31,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 51,
+      "normalizedScoreBreakdown": {
+        "discount": 18,
+        "brand": 0,
+        "demand": 20,
+        "reviews": 13,
+        "rating": 0,
+        "priceTier": 0
+      },
+      "expiresAt": "2026-12-29T03:10:00.000Z",
+      "lightningDeal": true
+    },
+    {
       "asin": "B0HDBP3BZ9",
       "parentAsin": "B0HPP4RMF1",
       "familyKey": "B0HPP4RMF1",
@@ -14688,6 +15080,98 @@
         "rating": 7,
         "priceTier": 0
       }
+    },
+    {
+      "asin": "B0B8S1KRSZ",
+      "parentAsin": "B0CBK7KMJX",
+      "familyKey": "B0CBK7KMJX",
+      "variationCount": 2,
+      "productAgeDays": 1443,
+      "title": "zettum zero turn mower cover, 600d universal fit lawn mower cover",
+      "brand": "zettum",
+      "brandTier": "off",
+      "category": "lightning_deals",
+      "keepaCategoryIds": [
+        "4603087011",
+        "2972638011",
+        "551242",
+        "553898",
+        "155347011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "2972638011",
+          "name": "patio, lawn & garden"
+        },
+        {
+          "id": "551242",
+          "name": "outdoor power tools"
+        },
+        {
+          "id": "553898",
+          "name": "replacement parts & accessories"
+        },
+        {
+          "id": "155347011",
+          "name": "lawn mower parts & accessories"
+        },
+        {
+          "id": "3753571",
+          "name": "lawn mower accessories"
+        },
+        {
+          "id": "4603087011",
+          "name": "covers"
+        }
+      ],
+      "sourceStream": "lightning_deals",
+      "sources": [
+        "keepa"
+      ],
+      "price": 33.96,
+      "avg30": 39.71,
+      "avg90": 39.71,
+      "low365": 33.55,
+      "rating": 4.8,
+      "reviewCount": 1121,
+      "rank": 2504,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71G0qUKhIwL.jpg",
+      "url": "https://www.amazon.com/dp/B0B8S1KRSZ",
+      "keepa": "https://keepa.com/#!product/1-B0B8S1KRSZ",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-28T19:30:18.391Z",
+      "priceValidationWarning": null,
+      "dealScore": 93,
+      "scoreBreakdown": {
+        "rating": 24,
+        "discount": 21,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 51,
+      "normalizedScoreBreakdown": {
+        "discount": 10,
+        "brand": 0,
+        "demand": 18,
+        "reviews": 13,
+        "rating": 10,
+        "priceTier": 0
+      },
+      "expiresAt": "2026-12-29T00:30:00.000Z",
+      "lightningDeal": true,
+      "spcImported": false,
+      "spcCapturedAt": "",
+      "siblingAsins": [
+        "B0B8S2W455",
+        "B0B8S1KRSZ"
+      ]
     },
     {
       "asin": "B0D8923456",
@@ -15070,6 +15554,88 @@
       }
     },
     {
+      "asin": "B0BVBFTX4G",
+      "parentAsin": "B0FLPF1FYZ",
+      "familyKey": "B0FLPF1FYZ",
+      "variationCount": 19,
+      "productAgeDays": 1397,
+      "title": "zionor swim goggles, g1 se swimming goggles anti-fog for adult men women",
+      "brand": "zionor",
+      "brandTier": "off",
+      "category": "lightning_deals",
+      "keepaCategoryIds": [
+        "3418871",
+        "3375251",
+        "10971181011",
+        "23479382011",
+        "3418761"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "3375251",
+          "name": "sports & outdoors"
+        },
+        {
+          "id": "10971181011",
+          "name": "sports"
+        },
+        {
+          "id": "23479382011",
+          "name": "water sports"
+        },
+        {
+          "id": "3418761",
+          "name": "swimming"
+        },
+        {
+          "id": "3418871",
+          "name": "goggles"
+        }
+      ],
+      "sourceStream": "lightning_deals",
+      "sources": [
+        "keepa"
+      ],
+      "price": 22.09,
+      "avg30": 24.74,
+      "avg90": 24.89,
+      "low365": 20.39,
+      "rating": 4.5,
+      "reviewCount": 4647,
+      "rank": 2466,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71g5Ll6dZjL.jpg",
+      "url": "https://www.amazon.com/dp/B0BVBFTX4G",
+      "keepa": "https://keepa.com/#!product/1-B0BVBFTX4G",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-28T19:30:18.391Z",
+      "priceValidationWarning": null,
+      "dealScore": 89,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 16,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 3,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 50,
+      "normalizedScoreBreakdown": {
+        "discount": 10,
+        "brand": 0,
+        "demand": 18,
+        "reviews": 15,
+        "rating": 7,
+        "priceTier": 0
+      },
+      "expiresAt": "2026-12-29T00:00:00.000Z",
+      "lightningDeal": true
+    },
+    {
       "asin": "B0GZ3H5CV2",
       "parentAsin": "B0HR95FLF3",
       "familyKey": "B0HR95FLF3",
@@ -15143,6 +15709,88 @@
         "rating": 3,
         "priceTier": 2
       }
+    },
+    {
+      "asin": "B0BVFP6KXC",
+      "parentAsin": "",
+      "familyKey": "B0BVFP6KXC",
+      "variationCount": 0,
+      "productAgeDays": 1404,
+      "title": "redtiger golf rangefinder with slope on/off,7x magnification 1200 yards",
+      "brand": "redtiger",
+      "brandTier": "off",
+      "category": "lightning_deals",
+      "keepaCategoryIds": [
+        "3411111",
+        "3375251",
+        "10971181011",
+        "3410851",
+        "3410861"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "3375251",
+          "name": "sports & outdoors"
+        },
+        {
+          "id": "10971181011",
+          "name": "sports"
+        },
+        {
+          "id": "3410851",
+          "name": "golf"
+        },
+        {
+          "id": "3410861",
+          "name": "accessories"
+        },
+        {
+          "id": "3411111",
+          "name": "rangefinders"
+        }
+      ],
+      "sourceStream": "lightning_deals",
+      "sources": [
+        "keepa"
+      ],
+      "price": 93.48,
+      "avg30": 100.47,
+      "avg90": 103.68,
+      "low365": 88.81,
+      "rating": 4.4,
+      "reviewCount": 6057,
+      "rank": 793,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/7126q+VJwTL.jpg",
+      "url": "https://www.amazon.com/dp/B0BVFP6KXC",
+      "keepa": "https://keepa.com/#!product/1-B0BVFP6KXC",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-28T19:30:18.391Z",
+      "priceValidationWarning": null,
+      "dealScore": 84,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 14,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 50,
+      "normalizedScoreBreakdown": {
+        "discount": 6,
+        "brand": 0,
+        "demand": 20,
+        "reviews": 15,
+        "rating": 5,
+        "priceTier": 4
+      },
+      "expiresAt": "2026-12-29T00:15:00.000Z",
+      "lightningDeal": true
     },
     {
       "asin": "B0HBB9T8MX",
@@ -15298,6 +15946,88 @@
         "rating": 10,
         "priceTier": 2
       }
+    },
+    {
+      "asin": "B0CXDZX29M",
+      "parentAsin": "B0HW7K2281",
+      "familyKey": "B0HW7K2281",
+      "variationCount": 18,
+      "productAgeDays": 1018,
+      "title": "sportsroyals squat rack, 1200 lb power cage with lat pulldown for home gym",
+      "brand": "sportsroyals",
+      "brandTier": "off",
+      "category": "lightning_deals",
+      "keepaCategoryIds": [
+        "3408451",
+        "3375251",
+        "3407731",
+        "3408271",
+        "23533916011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "3375251",
+          "name": "sports & outdoors"
+        },
+        {
+          "id": "3407731",
+          "name": "exercise & fitness"
+        },
+        {
+          "id": "3408271",
+          "name": "strength training equipment"
+        },
+        {
+          "id": "23533916011",
+          "name": "racks & cages"
+        },
+        {
+          "id": "3408451",
+          "name": "power cages"
+        }
+      ],
+      "sourceStream": "lightning_deals",
+      "sources": [
+        "keepa"
+      ],
+      "price": 309.97,
+      "avg30": 377.06,
+      "avg90": 373.21,
+      "low365": 309.97,
+      "rating": 4.5,
+      "reviewCount": 867,
+      "rank": 26384,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71xhzDRSTEL.jpg",
+      "url": "https://www.amazon.com/dp/B0CXDZX29M",
+      "keepa": "https://keepa.com/#!product/1-B0CXDZX29M",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-28T19:30:18.390Z",
+      "priceValidationWarning": null,
+      "dealScore": 63,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 25,
+        "rank": 0,
+        "reviews": 5,
+        "variationFamily": 3,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 50,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 0,
+        "demand": 8,
+        "reviews": 11,
+        "rating": 7,
+        "priceTier": 10
+      },
+      "expiresAt": "2026-12-29T02:25:00.000Z",
+      "lightningDeal": true
     },
     {
       "asin": "B0CQY9SSC1",
@@ -16309,6 +17039,242 @@
       }
     },
     {
+      "asin": "B0H4LNRXX8",
+      "parentAsin": "B0H4LQ14B4",
+      "familyKey": "B0H4LQ14B4",
+      "variationCount": 75,
+      "productAgeDays": 139,
+      "title": "clear tarps heavy duty waterproof 6x12ft clear vinyl tarp 14mil clear tarp with grommets thickened tear-resistant clear tarps for outdoor porches enclosure chicken coop greenhouse patio",
+      "brand": "generic",
+      "brandTier": "off",
+      "category": "lightning_deals",
+      "keepaCategoryIds": [
+        "511396",
+        "228013",
+        "511228",
+        "511388"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "511228",
+          "name": "hardware"
+        },
+        {
+          "id": "511388",
+          "name": "tarps & tie-downs"
+        },
+        {
+          "id": "511396",
+          "name": "tarps"
+        }
+      ],
+      "sourceStream": "lightning_deals",
+      "sources": [
+        "keepa"
+      ],
+      "price": 36.63,
+      "avg30": 49.34,
+      "avg90": 59.97,
+      "low365": 38.56,
+      "rating": 4.3,
+      "reviewCount": 155,
+      "rank": 6708,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81-L9ZWvjWL.jpg",
+      "url": "https://www.amazon.com/dp/B0H4LNRXX8",
+      "keepa": "https://keepa.com/#!product/1-B0H4LNRXX8",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-28T19:30:18.390Z",
+      "priceValidationWarning": null,
+      "dealScore": 87,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 58,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 8,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 49,
+      "normalizedScoreBreakdown": {
+        "discount": 22,
+        "brand": 0,
+        "demand": 16,
+        "reviews": 6,
+        "rating": 3,
+        "priceTier": 2
+      },
+      "expiresAt": "2026-12-29T02:55:00.000Z",
+      "lightningDeal": true
+    },
+    {
+      "asin": "B0BYD4BRT8",
+      "parentAsin": "B0CKX2T3HJ",
+      "familyKey": "B0CKX2T3HJ",
+      "variationCount": 5,
+      "productAgeDays": 1202,
+      "title": "dwil tile paint, tub and tile refinishing kit with tools, water-based bathtub paint - low odor, easy to use, 25-30sq.ft, 16.5oz, semi-gloss white",
+      "brand": "dwil",
+      "brandTier": "off",
+      "category": "lightning_deals",
+      "keepaCategoryIds": [
+        "17881628011",
+        "228013",
+        "228899",
+        "13399631",
+        "17881621011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "228899",
+          "name": "paint, wall treatments & supplies"
+        },
+        {
+          "id": "13399631",
+          "name": "paint & primer"
+        },
+        {
+          "id": "17881621011",
+          "name": "specialty paint"
+        },
+        {
+          "id": "17881628011",
+          "name": "countertop & tile paint"
+        }
+      ],
+      "sourceStream": "lightning_deals",
+      "sources": [
+        "keepa"
+      ],
+      "price": 25.47,
+      "avg30": 36.91,
+      "avg90": 35.77,
+      "low365": 24.2,
+      "rating": 4.2,
+      "reviewCount": 1856,
+      "rank": 5352,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/719L-5gTV8L.jpg",
+      "url": "https://www.amazon.com/dp/B0BYD4BRT8",
+      "keepa": "https://keepa.com/#!product/1-B0BYD4BRT8",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-28T19:30:18.390Z",
+      "priceValidationWarning": null,
+      "dealScore": 82,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 43,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 49,
+      "normalizedScoreBreakdown": {
+        "discount": 20,
+        "brand": 0,
+        "demand": 16,
+        "reviews": 13,
+        "rating": 0,
+        "priceTier": 0
+      },
+      "expiresAt": "2026-12-29T04:25:00.000Z",
+      "lightningDeal": true
+    },
+    {
+      "asin": "B098J4R2CS",
+      "parentAsin": "B0GTHYBNTN",
+      "familyKey": "B0GTHYBNTN",
+      "variationCount": 12,
+      "productAgeDays": 1950,
+      "title": "pickleball paddles set of 2, usapa approved 99.99% carbon fiber surface pickleball sets pp honeycomb core pickleball rackets, lightweight paddles with 4 balls 1 bag for beginners medium (blue waves)",
+      "brand": "vufoxt",
+      "brandTier": "off",
+      "category": "lightning_deals",
+      "keepaCategoryIds": [
+        "13287931",
+        "3375251",
+        "10971181011",
+        "706816011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "3375251",
+          "name": "sports & outdoors"
+        },
+        {
+          "id": "10971181011",
+          "name": "sports"
+        },
+        {
+          "id": "706816011",
+          "name": "tennis & racquet sports"
+        },
+        {
+          "id": "13287931",
+          "name": "pickleball"
+        }
+      ],
+      "sourceStream": "lightning_deals",
+      "sources": [
+        "keepa"
+      ],
+      "price": 28.49,
+      "avg30": 33.04,
+      "avg90": 32.18,
+      "low365": 24.99,
+      "rating": 4.6,
+      "reviewCount": 2324,
+      "rank": 7067,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/7192apmrCuL.jpg",
+      "url": "https://www.amazon.com/dp/B098J4R2CS",
+      "keepa": "https://keepa.com/#!product/1-B098J4R2CS",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-28T19:30:18.389Z",
+      "priceValidationWarning": null,
+      "dealScore": 61,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 17,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 3,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 49,
+      "normalizedScoreBreakdown": {
+        "discount": 10,
+        "brand": 0,
+        "demand": 16,
+        "reviews": 15,
+        "rating": 8,
+        "priceTier": 0
+      },
+      "expiresAt": "2026-12-29T05:40:00.000Z",
+      "lightningDeal": true
+    },
+    {
       "asin": "B0BW1L7LJH",
       "parentAsin": "B0HNRJWDJB",
       "familyKey": "B0HNRJWDJB",
@@ -17134,6 +18100,78 @@
       }
     },
     {
+      "asin": "B0BJK8561K",
+      "parentAsin": "B0HR7S779D",
+      "familyKey": "B0HR7S779D",
+      "variationCount": 6,
+      "productAgeDays": 1334,
+      "title": "orein matter smart light bulb, a19 rgbtw color changing light bulbs, 6 pack",
+      "brand": "orein",
+      "brandTier": "off",
+      "category": "lightning_deals",
+      "keepaCategoryIds": [
+        "2314207011",
+        "228013",
+        "322525011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "322525011",
+          "name": "light bulbs"
+        },
+        {
+          "id": "2314207011",
+          "name": "led bulbs"
+        }
+      ],
+      "sourceStream": "lightning_deals",
+      "sources": [
+        "keepa"
+      ],
+      "price": 33.97,
+      "avg30": 37.99,
+      "avg90": 39.15,
+      "low365": 32.29,
+      "rating": 4.4,
+      "reviewCount": 3622,
+      "rank": 3538,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71OyDm1NXbL.jpg",
+      "url": "https://www.amazon.com/dp/B0BJK8561K",
+      "keepa": "https://keepa.com/#!product/1-B0BJK8561K",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-28T19:30:18.390Z",
+      "priceValidationWarning": null,
+      "dealScore": 89,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 19,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 48,
+      "normalizedScoreBreakdown": {
+        "discount": 10,
+        "brand": 0,
+        "demand": 18,
+        "reviews": 15,
+        "rating": 5,
+        "priceTier": 0
+      },
+      "expiresAt": "2026-12-29T02:30:00.000Z",
+      "lightningDeal": true
+    },
+    {
       "asin": "B0FL9HW3PP",
       "parentAsin": "",
       "familyKey": "B0FL9HW3PP",
@@ -17207,6 +18245,171 @@
         "rating": 3,
         "priceTier": 4
       }
+    },
+    {
+      "asin": "B0DZXBHWZ9",
+      "parentAsin": "B0HRZG3BWZ",
+      "familyKey": "B0HRZG3BWZ",
+      "variationCount": 10,
+      "productAgeDays": 598,
+      "title": "9inch under cabinet lights with remote, under counter lights for kitchen",
+      "brand": "flysein",
+      "brandTier": "off",
+      "category": "lightning_deals",
+      "keepaCategoryIds": [
+        "3736741",
+        "228013",
+        "495224",
+        "5486429011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "495224",
+          "name": "lighting & ceiling fans"
+        },
+        {
+          "id": "5486429011",
+          "name": "wall lights"
+        },
+        {
+          "id": "3736741",
+          "name": "under-cabinet lights"
+        }
+      ],
+      "sourceStream": "lightning_deals",
+      "sources": [
+        "keepa"
+      ],
+      "price": 20.7,
+      "avg30": 28.99,
+      "avg90": 29.08,
+      "low365": 24.29,
+      "rating": 4.4,
+      "reviewCount": 541,
+      "rank": 14176,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61sK7IsxvLL.jpg",
+      "url": "https://www.amazon.com/dp/B0DZXBHWZ9",
+      "keepa": "https://keepa.com/#!product/1-B0DZXBHWZ9",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-28T19:30:18.390Z",
+      "priceValidationWarning": null,
+      "dealScore": 76,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 43,
+        "rank": 0,
+        "reviews": 5,
+        "variationFamily": 3,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 48,
+      "normalizedScoreBreakdown": {
+        "discount": 20,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 11,
+        "rating": 5,
+        "priceTier": 0
+      },
+      "expiresAt": "2026-12-29T02:45:00.000Z",
+      "lightningDeal": true,
+      "spcImported": false,
+      "spcCapturedAt": "",
+      "siblingAsins": [
+        "B0DZX7VK9V",
+        "B0DZXBHWZ9"
+      ]
+    },
+    {
+      "asin": "B0BFCXBPGS",
+      "parentAsin": "B0G4N3XGPR",
+      "familyKey": "B0G4N3XGPR",
+      "variationCount": 4,
+      "productAgeDays": 1563,
+      "title": "simpure 5 micron 20\" x 4.5\" whole house sediment water filter cartridge",
+      "brand": "simpure",
+      "brandTier": "off",
+      "category": "lightning_deals",
+      "keepaCategoryIds": [
+        "3741121",
+        "228013",
+        "3754161",
+        "13397631",
+        "3741111"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "3754161",
+          "name": "kitchen & bath fixtures"
+        },
+        {
+          "id": "13397631",
+          "name": "water filtration & softeners"
+        },
+        {
+          "id": "3741111",
+          "name": "replacement water filters"
+        },
+        {
+          "id": "3741121",
+          "name": "replacement pitcher water filters"
+        }
+      ],
+      "sourceStream": "lightning_deals",
+      "sources": [
+        "keepa"
+      ],
+      "price": 71.3,
+      "avg30": 83.44,
+      "avg90": 81.01,
+      "low365": 67.74,
+      "rating": 4.7,
+      "reviewCount": 1620,
+      "rank": 11462,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/614JsPXIz5L.jpg",
+      "url": "https://www.amazon.com/dp/B0BFCXBPGS",
+      "keepa": "https://keepa.com/#!product/1-B0BFCXBPGS",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-28T19:30:18.391Z",
+      "priceValidationWarning": null,
+      "dealScore": 58,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 17,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 48,
+      "normalizedScoreBreakdown": {
+        "discount": 10,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 13,
+        "rating": 9,
+        "priceTier": 4
+      },
+      "expiresAt": "2026-12-29T00:45:00.000Z",
+      "lightningDeal": true
     },
     {
       "asin": "B0H6PGRK21",
@@ -17517,6 +18720,88 @@
         "rating": 8,
         "priceTier": 4
       }
+    },
+    {
+      "asin": "B0DT6M34FV",
+      "parentAsin": "B0FWXM27QP",
+      "familyKey": "B0FWXM27QP",
+      "variationCount": 7,
+      "productAgeDays": 591,
+      "title": "matein cooler fishing backpack with 4 tackle boxes, fishing bag rod holders",
+      "brand": "matein",
+      "brandTier": "off",
+      "category": "lightning_deals",
+      "keepaCategoryIds": [
+        "3409261",
+        "3375251",
+        "706813011",
+        "3408951",
+        "24051791011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "3375251",
+          "name": "sports & outdoors"
+        },
+        {
+          "id": "706813011",
+          "name": "hunting & fishing"
+        },
+        {
+          "id": "3408951",
+          "name": "fishing"
+        },
+        {
+          "id": "24051791011",
+          "name": "terminal tackle & accessories"
+        },
+        {
+          "id": "3409261",
+          "name": "tackle storage bags & wraps"
+        }
+      ],
+      "sourceStream": "lightning_deals",
+      "sources": [
+        "keepa"
+      ],
+      "price": 56.98,
+      "avg30": 66.96,
+      "avg90": 66.97,
+      "low365": 56.96,
+      "rating": 4.7,
+      "reviewCount": 332,
+      "rank": 6929,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81w5048WhjL.jpg",
+      "url": "https://www.amazon.com/dp/B0DT6M34FV",
+      "keepa": "https://keepa.com/#!product/1-B0DT6M34FV",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-28T19:30:18.390Z",
+      "priceValidationWarning": null,
+      "dealScore": 48,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 22,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 47,
+      "normalizedScoreBreakdown": {
+        "discount": 10,
+        "brand": 0,
+        "demand": 16,
+        "reviews": 8,
+        "rating": 9,
+        "priceTier": 4
+      },
+      "expiresAt": "2026-12-29T02:00:00.000Z",
+      "lightningDeal": true
     },
     {
       "asin": "B002FXQA6S",
@@ -18305,6 +19590,165 @@
       }
     },
     {
+      "asin": "B0B5Z79HBM",
+      "parentAsin": "B0DK6X4WQK",
+      "familyKey": "B0DK6X4WQK",
+      "variationCount": 8,
+      "productAgeDays": 1575,
+      "title": "trqwh auto darkening welding helmet with light ansi z87.1 certified",
+      "brand": "trqwh",
+      "brandTier": "off",
+      "category": "lightning_deals",
+      "keepaCategoryIds": [
+        "3753561",
+        "228013",
+        "3180231",
+        "486555011",
+        "7459497011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "3180231",
+          "name": "safety & security"
+        },
+        {
+          "id": "486555011",
+          "name": "personal protective equipment"
+        },
+        {
+          "id": "7459497011",
+          "name": "head protection"
+        },
+        {
+          "id": "3753561",
+          "name": "welding helmets"
+        }
+      ],
+      "sourceStream": "lightning_deals",
+      "sources": [
+        "keepa"
+      ],
+      "price": 25.14,
+      "avg30": 29.89,
+      "avg90": 31.25,
+      "low365": 25.15,
+      "rating": 4.4,
+      "reviewCount": 1452,
+      "rank": 24826,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71AjCs-nXtL.jpg",
+      "url": "https://www.amazon.com/dp/B0B5Z79HBM",
+      "keepa": "https://keepa.com/#!product/1-B0B5Z79HBM",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-28T19:30:18.390Z",
+      "priceValidationWarning": null,
+      "dealScore": 72,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 29,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 3,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 44,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 13,
+        "rating": 5,
+        "priceTier": 0
+      },
+      "expiresAt": "2026-12-29T04:45:00.000Z",
+      "lightningDeal": true
+    },
+    {
+      "asin": "B0D9GQZPQM",
+      "parentAsin": "B0HN7XWST3",
+      "familyKey": "B0HN7XWST3",
+      "variationCount": 2,
+      "productAgeDays": 886,
+      "title": "philips smart deadbolt lock with 2 lever handle, keypad front door lock set",
+      "brand": "philips",
+      "brandTier": "off",
+      "category": "lightning_deals",
+      "keepaCategoryIds": [
+        "511306",
+        "228013",
+        "511228",
+        "511276"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "511228",
+          "name": "hardware"
+        },
+        {
+          "id": "511276",
+          "name": "door hardware & locks"
+        },
+        {
+          "id": "511306",
+          "name": "deadbolts"
+        }
+      ],
+      "sourceStream": "lightning_deals",
+      "sources": [
+        "keepa"
+      ],
+      "price": 119.66,
+      "avg30": 139.08,
+      "avg90": 146.4,
+      "low365": 113.96,
+      "rating": 4.4,
+      "reviewCount": 956,
+      "rank": 25471,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61dAw8GWa0L.jpg",
+      "url": "https://www.amazon.com/dp/B0D9GQZPQM",
+      "keepa": "https://keepa.com/#!product/1-B0D9GQZPQM",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-28T19:30:18.390Z",
+      "priceValidationWarning": null,
+      "dealScore": 62,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 27,
+        "rank": 0,
+        "reviews": 5,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 44,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 0,
+        "demand": 8,
+        "reviews": 11,
+        "rating": 5,
+        "priceTier": 6
+      },
+      "expiresAt": "2026-12-29T03:20:00.000Z",
+      "lightningDeal": true
+    },
+    {
       "asin": "B07GBC612P",
       "parentAsin": "B0B135SP6R",
       "familyKey": "B0B135SP6R",
@@ -18389,6 +19833,78 @@
       }
     },
     {
+      "asin": "B0FQ5BB6SS",
+      "parentAsin": "B0HBPVM32K",
+      "familyKey": "B0HBPVM32K",
+      "variationCount": 1,
+      "productAgeDays": 464,
+      "title": "oxseryn power equipment 4400 watts inverter generator gas powered, portable open frame generator, low noise with eco mode, rv ready, emergency home backup",
+      "brand": "oxseryn",
+      "brandTier": "off",
+      "category": "lightning_deals",
+      "keepaCategoryIds": [
+        "348967011",
+        "2972638011",
+        "552808"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "2972638011",
+          "name": "patio, lawn & garden"
+        },
+        {
+          "id": "552808",
+          "name": "generators & portable power"
+        },
+        {
+          "id": "348967011",
+          "name": "generators"
+        }
+      ],
+      "sourceStream": "lightning_deals",
+      "sources": [
+        "keepa"
+      ],
+      "price": 262.17,
+      "avg30": 276.2,
+      "avg90": 280,
+      "low365": 249.99,
+      "rating": 4.5,
+      "reviewCount": 1043,
+      "rank": 6721,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71mvztzpmSL.jpg",
+      "url": "https://www.amazon.com/dp/B0FQ5BB6SS",
+      "keepa": "https://keepa.com/#!product/1-B0FQ5BB6SS",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-28T19:30:18.391Z",
+      "priceValidationWarning": null,
+      "dealScore": 44,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 9,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 44,
+      "normalizedScoreBreakdown": {
+        "discount": 0,
+        "brand": 0,
+        "demand": 16,
+        "reviews": 13,
+        "rating": 7,
+        "priceTier": 8
+      },
+      "expiresAt": "2026-12-29T00:35:00.000Z",
+      "lightningDeal": true
+    },
+    {
       "asin": "B000BZX1HI",
       "parentAsin": "B00XJGPFO8",
       "familyKey": "B00XJGPFO8",
@@ -18467,6 +19983,83 @@
         "rating": 8,
         "priceTier": 2
       }
+    },
+    {
+      "asin": "B0FGDGCNZB",
+      "parentAsin": "B0FSRRDD4Q",
+      "familyKey": "B0FSRRDD4Q",
+      "variationCount": 3,
+      "productAgeDays": 544,
+      "title": "goomags low impact under desk elliptical quiet electric leg exerciser black",
+      "brand": "goomags",
+      "brandTier": "off",
+      "category": "lightning_deals",
+      "keepaCategoryIds": [
+        "3407771",
+        "3375251",
+        "3407731",
+        "3407741"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "3375251",
+          "name": "sports & outdoors"
+        },
+        {
+          "id": "3407731",
+          "name": "exercise & fitness"
+        },
+        {
+          "id": "3407741",
+          "name": "cardio training"
+        },
+        {
+          "id": "3407771",
+          "name": "elliptical trainers"
+        }
+      ],
+      "sourceStream": "lightning_deals",
+      "sources": [
+        "keepa"
+      ],
+      "price": 66.49,
+      "avg30": 79.58,
+      "avg90": 92.81,
+      "low365": 69.99,
+      "rating": 4.3,
+      "reviewCount": 338,
+      "rank": 27846,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81kBaOXYWWL.jpg",
+      "url": "https://www.amazon.com/dp/B0FGDGCNZB",
+      "keepa": "https://keepa.com/#!product/1-B0FGDGCNZB",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-28T19:30:18.390Z",
+      "priceValidationWarning": null,
+      "dealScore": 66,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 42,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 43,
+      "normalizedScoreBreakdown": {
+        "discount": 20,
+        "brand": 0,
+        "demand": 8,
+        "reviews": 8,
+        "rating": 3,
+        "priceTier": 4
+      },
+      "expiresAt": "2026-12-29T02:10:00.000Z",
+      "lightningDeal": true
     },
     {
       "asin": "B0BWS66RQT",
@@ -18553,6 +20146,172 @@
       }
     },
     {
+      "asin": "B07VSHR9M6",
+      "parentAsin": "B09RF76JW5",
+      "familyKey": "B09RF76JW5",
+      "variationCount": 1,
+      "productAgeDays": 2684,
+      "title": "kizen infrared laser thermometer gun, laser temp & temperature gun - orange",
+      "brand": "kizen",
+      "brandTier": "off",
+      "category": "lightning_deals",
+      "keepaCategoryIds": [
+        "9931459011",
+        "16310091",
+        "256409011",
+        "5006566011",
+        "393280011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "16310091",
+          "name": "industrial & scientific"
+        },
+        {
+          "id": "256409011",
+          "name": "test, measure & inspect"
+        },
+        {
+          "id": "5006566011",
+          "name": "temperature & humidity"
+        },
+        {
+          "id": "393280011",
+          "name": "thermometers"
+        },
+        {
+          "id": "9931459011",
+          "name": "infrared thermometers"
+        }
+      ],
+      "sourceStream": "lightning_deals",
+      "sources": [
+        "keepa"
+      ],
+      "price": 15.49,
+      "avg30": 16.47,
+      "avg90": 16.55,
+      "low365": 14.24,
+      "rating": 4.6,
+      "reviewCount": 21367,
+      "rank": 2498,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81oHO1GughL.jpg",
+      "url": "https://www.amazon.com/dp/B07VSHR9M6",
+      "keepa": "https://keepa.com/#!product/1-B07VSHR9M6",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-28T19:30:18.389Z",
+      "priceValidationWarning": null,
+      "dealScore": 80,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 9,
+        "rank": 30,
+        "reviews": 10,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 41,
+      "normalizedScoreBreakdown": {
+        "discount": 0,
+        "brand": 0,
+        "demand": 18,
+        "reviews": 15,
+        "rating": 8,
+        "priceTier": 0
+      },
+      "expiresAt": "2026-12-29T05:00:00.000Z",
+      "lightningDeal": true
+    },
+    {
+      "asin": "B0GJC9Z5CV",
+      "parentAsin": "B0GTV5RQ4D",
+      "familyKey": "B0GTV5RQ4D",
+      "variationCount": 4,
+      "productAgeDays": 277,
+      "title": "uv flat edc flashlight rechargeable 1800 high lumens pocket light with rgb,magnetic base small flashlights with dual switch,stepless dimming,usb-c waterproof work flash light for work,home,emergencies",
+      "brand": "tuowee",
+      "brandTier": "off",
+      "category": "lightning_deals",
+      "keepaCategoryIds": [
+        "2445457011",
+        "228013",
+        "3180231",
+        "3180261"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "3180231",
+          "name": "safety & security"
+        },
+        {
+          "id": "3180261",
+          "name": "flashlights"
+        },
+        {
+          "id": "2445457011",
+          "name": "handheld flashlights"
+        }
+      ],
+      "sourceStream": "lightning_deals",
+      "sources": [
+        "keepa"
+      ],
+      "price": 17.84,
+      "avg30": 20.62,
+      "avg90": 20.54,
+      "low365": 17.05,
+      "rating": 4.4,
+      "reviewCount": 453,
+      "rank": 3287,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71ovfpqy6LL.jpg",
+      "url": "https://www.amazon.com/dp/B0GJC9Z5CV",
+      "keepa": "https://keepa.com/#!product/1-B0GJC9Z5CV",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-28T19:30:18.390Z",
+      "priceValidationWarning": null,
+      "dealScore": 71,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 19,
+        "rank": 30,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 41,
+      "normalizedScoreBreakdown": {
+        "discount": 10,
+        "brand": 0,
+        "demand": 18,
+        "reviews": 8,
+        "rating": 5,
+        "priceTier": 0
+      },
+      "expiresAt": "2026-12-29T01:50:00.000Z",
+      "lightningDeal": true,
+      "spcImported": false,
+      "spcCapturedAt": "",
+      "siblingAsins": [
+        "B0GLM64GFR",
+        "B0GJBQLRWZ",
+        "B0GJC9Z5CV"
+      ]
+    },
+    {
       "asin": "B004INGN4W",
       "parentAsin": "B0D8MQ7PPY",
       "familyKey": "B0D8MQ7PPY",
@@ -18637,6 +20396,83 @@
       }
     },
     {
+      "asin": "B0H2V9WW6V",
+      "parentAsin": "B0HBKL8DL6",
+      "familyKey": "B0HBKL8DL6",
+      "variationCount": 8,
+      "productAgeDays": 215,
+      "title": "ancheer elliptical machine for home,hyper-quiet magnetic elliptical trainer",
+      "brand": "ancheer",
+      "brandTier": "off",
+      "category": "lightning_deals",
+      "keepaCategoryIds": [
+        "3407771",
+        "3375251",
+        "3407731",
+        "3407741"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "3375251",
+          "name": "sports & outdoors"
+        },
+        {
+          "id": "3407731",
+          "name": "exercise & fitness"
+        },
+        {
+          "id": "3407741",
+          "name": "cardio training"
+        },
+        {
+          "id": "3407771",
+          "name": "elliptical trainers"
+        }
+      ],
+      "sourceStream": "lightning_deals",
+      "sources": [
+        "keepa"
+      ],
+      "price": 228.99,
+      "avg30": 278.03,
+      "avg90": 274.62,
+      "low365": 229,
+      "rating": 4.5,
+      "reviewCount": 279,
+      "rank": 50580,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71wNnmuysML.jpg",
+      "url": "https://www.amazon.com/dp/B0H2V9WW6V",
+      "keepa": "https://keepa.com/#!product/1-B0H2V9WW6V",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-28T19:30:18.391Z",
+      "priceValidationWarning": null,
+      "dealScore": 49,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 24,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 3,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 41,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 0,
+        "demand": 4,
+        "reviews": 8,
+        "rating": 7,
+        "priceTier": 8
+      },
+      "expiresAt": "2026-12-29T01:20:00.000Z",
+      "lightningDeal": true
+    },
+    {
       "asin": "B00JFY0WOG",
       "parentAsin": "B09SQ68R2S",
       "familyKey": "B09SQ68R2S",
@@ -18715,6 +20551,160 @@
         "rating": 7,
         "priceTier": 0
       }
+    },
+    {
+      "asin": "B0FR9CHKS9",
+      "parentAsin": "B0FRFL2CZF",
+      "familyKey": "B0FRFL2CZF",
+      "variationCount": 1,
+      "productAgeDays": 449,
+      "title": "svedvk clear window bird feeder with strong suction cups – clear bird feeding station with dual seed tray & water bowl – easy to install and clean for outdoor viewing",
+      "brand": "svedvk",
+      "brandTier": "off",
+      "category": "lightning_deals",
+      "keepaCategoryIds": [
+        "3563979011",
+        "2972638011",
+        "553632",
+        "4532514011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "2972638011",
+          "name": "patio, lawn & garden"
+        },
+        {
+          "id": "553632",
+          "name": "backyard birding & wildlife"
+        },
+        {
+          "id": "4532514011",
+          "name": "birds"
+        },
+        {
+          "id": "3563979011",
+          "name": "feeders"
+        }
+      ],
+      "sourceStream": "lightning_deals",
+      "sources": [
+        "keepa"
+      ],
+      "price": 8.08,
+      "avg30": 8.79,
+      "avg90": 8.83,
+      "low365": 8.09,
+      "rating": 4.4,
+      "reviewCount": 887,
+      "rank": 1218,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71kiZRCrkrL.jpg",
+      "url": "https://www.amazon.com/dp/B0FR9CHKS9",
+      "keepa": "https://keepa.com/#!product/1-B0FR9CHKS9",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": true,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-28T19:30:18.390Z",
+      "priceValidationWarning": null,
+      "dealScore": 72,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 12,
+        "rank": 30,
+        "reviews": 5,
+        "variationFamily": 0,
+        "productAge": 3,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 40,
+      "normalizedScoreBreakdown": {
+        "discount": 6,
+        "brand": 0,
+        "demand": 18,
+        "reviews": 11,
+        "rating": 5,
+        "priceTier": 0
+      },
+      "expiresAt": "2026-12-29T04:55:00.000Z",
+      "lightningDeal": true
+    },
+    {
+      "asin": "B0HRT7494Y",
+      "parentAsin": "B0HS82227H",
+      "familyKey": "B0HS82227H",
+      "variationCount": 1,
+      "productAgeDays": 42,
+      "title": "leaf blower cordless, 550 cfm, 180 mph, 2 x 4.0ah batteries & charger, 2 speed modes, lightweight 21v electric leaf blowers for lawn care, dry leaves, patios & driveways",
+      "brand": "jqx",
+      "brandTier": "off",
+      "category": "lightning_deals",
+      "keepaCategoryIds": [
+        "23779793011",
+        "2972638011",
+        "551242",
+        "23779792011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "2972638011",
+          "name": "patio, lawn & garden"
+        },
+        {
+          "id": "551242",
+          "name": "outdoor power tools"
+        },
+        {
+          "id": "23779792011",
+          "name": "leaf blowers, vacuums & accessories"
+        },
+        {
+          "id": "23779793011",
+          "name": "leaf blowers"
+        }
+      ],
+      "sourceStream": "lightning_deals",
+      "sources": [
+        "keepa"
+      ],
+      "price": 75.54,
+      "avg30": 95.55,
+      "avg90": 104.33,
+      "low365": 59.99,
+      "rating": 4.6,
+      "reviewCount": 36,
+      "rank": 26787,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71iDUWNc0aL.jpg",
+      "url": "https://www.amazon.com/dp/B0HRT7494Y",
+      "keepa": "https://keepa.com/#!product/1-B0HRT7494Y",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-28T19:30:18.391Z",
+      "priceValidationWarning": null,
+      "dealScore": 64,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 41,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 40,
+      "normalizedScoreBreakdown": {
+        "discount": 20,
+        "brand": 0,
+        "demand": 8,
+        "reviews": 0,
+        "rating": 8,
+        "priceTier": 4
+      },
+      "expiresAt": "2026-12-29T00:00:00.000Z",
+      "lightningDeal": true
     },
     {
       "asin": "B007I799IC",
@@ -19429,6 +21419,83 @@
         "rating": 3,
         "priceTier": 6
       }
+    },
+    {
+      "asin": "B093BJ37S1",
+      "parentAsin": "B0HX8WB5F3",
+      "familyKey": "B0HX8WB5F3",
+      "variationCount": 4,
+      "productAgeDays": 2043,
+      "title": "waterdrop tsb-uf 0.01 μm ultra filtration under sink water filter system",
+      "brand": "waterdrop",
+      "brandTier": "off",
+      "category": "lightning_deals",
+      "keepaCategoryIds": [
+        "13397611",
+        "228013",
+        "3754161",
+        "13397631"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "3754161",
+          "name": "kitchen & bath fixtures"
+        },
+        {
+          "id": "13397631",
+          "name": "water filtration & softeners"
+        },
+        {
+          "id": "13397611",
+          "name": "under-sink & countertop filtration"
+        }
+      ],
+      "sourceStream": "lightning_deals",
+      "sources": [
+        "keepa"
+      ],
+      "price": 119.99,
+      "avg30": 132.83,
+      "avg90": 132.25,
+      "low365": 113.98,
+      "rating": 4.4,
+      "reviewCount": 231,
+      "rank": 20819,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61XGMN7sz9L.jpg",
+      "url": "https://www.amazon.com/dp/B093BJ37S1",
+      "keepa": "https://keepa.com/#!product/1-B093BJ37S1",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-28T19:30:18.389Z",
+      "priceValidationWarning": null,
+      "dealScore": 43,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 13,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 35,
+      "normalizedScoreBreakdown": {
+        "discount": 6,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 6,
+        "rating": 5,
+        "priceTier": 6
+      },
+      "expiresAt": "2026-12-29T05:30:00.000Z",
+      "lightningDeal": true
     },
     {
       "asin": "B0GJX3FLCK",
@@ -20236,6 +22303,101 @@
       }
     },
     {
+      "asin": "B0H8FBSN2D",
+      "parentAsin": "B0H8FBHFQ2",
+      "familyKey": "B0H8FBHFQ2",
+      "variationCount": 48,
+      "productAgeDays": 104,
+      "title": "lovinpet dog costumes, large dog pjs, wings, brown dragon, m",
+      "brand": "lovinpet",
+      "brandTier": "off",
+      "category": "lightning_deals",
+      "keepaCategoryIds": [
+        "5769007011",
+        "3375251",
+        "3386071",
+        "5769002011",
+        "5769006011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "3375251",
+          "name": "sports & outdoors"
+        },
+        {
+          "id": "3386071",
+          "name": "fan shop"
+        },
+        {
+          "id": "5769002011",
+          "name": "pet gear"
+        },
+        {
+          "id": "5769006011",
+          "name": "pet clothing"
+        },
+        {
+          "id": "5769007011",
+          "name": "pet t-shirts"
+        }
+      ],
+      "sourceStream": "lightning_deals",
+      "sources": [
+        "keepa"
+      ],
+      "price": 25.49,
+      "avg30": 29.99,
+      "avg90": 33.64,
+      "low365": 29.99,
+      "rating": 4.4,
+      "reviewCount": 22,
+      "rank": 53167,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/717j0AkXgnL.jpg",
+      "url": "https://www.amazon.com/dp/B0H8FBSN2D",
+      "keepa": "https://keepa.com/#!product/1-B0H8FBSN2D",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-28T19:30:18.391Z",
+      "priceValidationWarning": null,
+      "dealScore": 66,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 36,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 8,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 27,
+      "normalizedScoreBreakdown": {
+        "discount": 18,
+        "brand": 0,
+        "demand": 4,
+        "reviews": 0,
+        "rating": 5,
+        "priceTier": 0
+      },
+      "expiresAt": "2026-12-29T00:20:00.000Z",
+      "lightningDeal": true,
+      "spcImported": false,
+      "spcCapturedAt": "",
+      "siblingAsins": [
+        "B0H8FGL5LS",
+        "B0H8F65GSM",
+        "B0H8FBCCBJ",
+        "B0H8FFYRDN",
+        "B0H8F71BVC",
+        "B0H8F87717",
+        "B0H8DZ3L11",
+        "B0H8FDT6F4",
+        "B0H8FBSN2D"
+      ]
+    },
+    {
       "asin": "B0000683BT",
       "parentAsin": "B0D4M4XMWX",
       "familyKey": "B0D4M4XMWX",
@@ -20640,6 +22802,88 @@
         "rating": 5,
         "priceTier": 2
       }
+    },
+    {
+      "asin": "B0HJYNMR63",
+      "parentAsin": "B0HS7KPSNB",
+      "familyKey": "B0HS7KPSNB",
+      "variationCount": 2,
+      "productAgeDays": 70,
+      "title": "golf grip trainer, right-hand grip corrector for golf club grips",
+      "brand": "honharo",
+      "brandTier": "off",
+      "category": "lightning_deals",
+      "keepaCategoryIds": [
+        "3410941",
+        "3375251",
+        "10971181011",
+        "3410851",
+        "3410911"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "3375251",
+          "name": "sports & outdoors"
+        },
+        {
+          "id": "10971181011",
+          "name": "sports"
+        },
+        {
+          "id": "3410851",
+          "name": "golf"
+        },
+        {
+          "id": "3410911",
+          "name": "golf club parts"
+        },
+        {
+          "id": "3410941",
+          "name": "grips"
+        }
+      ],
+      "sourceStream": "lightning_deals",
+      "sources": [
+        "keepa"
+      ],
+      "price": 14.61,
+      "avg30": 17.98,
+      "avg90": 17.98,
+      "low365": 17.98,
+      "rating": 4,
+      "reviewCount": 4,
+      "rank": 98493,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/51Dpd5g-+rL.jpg",
+      "url": "https://www.amazon.com/dp/B0HJYNMR63",
+      "keepa": "https://keepa.com/#!product/1-B0HJYNMR63",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2026-12-28T19:30:18.391Z",
+      "priceValidationWarning": null,
+      "dealScore": 48,
+      "scoreBreakdown": {
+        "rating": 20,
+        "discount": 28,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 0,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 18,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 0,
+        "demand": 4,
+        "reviews": 0,
+        "rating": 0,
+        "priceTier": 0
+      },
+      "expiresAt": "2026-12-29T00:45:00.000Z",
+      "lightningDeal": true
     },
     {
       "asin": "B00SZTF2OW",

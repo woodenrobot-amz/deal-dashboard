@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-02T08:31:07.877Z",
+  "generatedAt": "2027-01-02T08:31:50.695Z",
   "source": "keepa-enrichment",
-  "lastEnrichmentStream": "power_tools_main",
-  "dealCount": 17,
+  "lastEnrichmentStream": "trusted_sellers",
+  "dealCount": 42,
   "deals": [
     {
       "asin": "B00FPR11QK",
@@ -946,6 +946,87 @@
       }
     },
     {
+      "asin": "B07QHBHB5C",
+      "parentAsin": "B0GZL5FPVJ",
+      "familyKey": "B0GZL5FPVJ",
+      "variationCount": 49,
+      "productAgeDays": 2779,
+      "title": "amana tool spektra extreme tool life solid carbide cnc compression spiral router bit, 46181-k, 3/16 d x 1 ch x 3/16 shank x 2-1/2 inch long 2 flute",
+      "brand": "amana tool",
+      "brandTier": "top",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "553990",
+        "16310161",
+        "228013",
+        "328182011",
+        "551238",
+        "553308"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551238",
+          "name": "hand tools"
+        },
+        {
+          "id": "553308",
+          "name": "multitools & accessories"
+        },
+        {
+          "id": "553990",
+          "name": "multitools"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 84.19,
+      "avg30": 100.37,
+      "avg90": 101.38,
+      "low365": 84.19,
+      "rating": 4.5,
+      "reviewCount": 354,
+      "rank": 82885,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/51dp7z8UrHL.jpg",
+      "url": "https://www.amazon.com/dp/B07QHBHB5C",
+      "keepa": "https://keepa.com/#!product/1-B07QHBHB5C",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2027-01-02T08:31:50.695Z",
+      "priceValidationWarning": null,
+      "dealScore": 83,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 25,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 8,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 57,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 20,
+        "demand": 4,
+        "reviews": 8,
+        "rating": 7,
+        "priceTier": 4
+      }
+    },
+    {
       "asin": "B07QJMH2F4",
       "parentAsin": "B0FD8XDKW6",
       "familyKey": "B0FD8XDKW6",
@@ -1098,6 +1179,90 @@
         "reviews": 11,
         "rating": 5,
         "priceTier": 10
+      }
+    },
+    {
+      "asin": "B0774X67G8",
+      "parentAsin": "",
+      "familyKey": "B0774X67G8",
+      "variationCount": 0,
+      "productAgeDays": 3328,
+      "title": "kreg automaxx bench clamp with base - automatic thickness adjusting workbench clamp - steel woodworking holder - kbc3-bas",
+      "brand": "kreg",
+      "brandTier": "top",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "553156",
+        "228013",
+        "328182011",
+        "551238",
+        "979147011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551238",
+          "name": "hand tools"
+        },
+        {
+          "id": "979147011",
+          "name": "workholding devices"
+        },
+        {
+          "id": "553150",
+          "name": "clamps"
+        },
+        {
+          "id": "553156",
+          "name": "bench clamps"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 55.99,
+      "avg30": 69.88,
+      "avg90": 69.95,
+      "low365": 55.99,
+      "rating": 4.7,
+      "reviewCount": 279,
+      "rank": 432091,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71RWB2-JkfL.jpg",
+      "url": "https://www.amazon.com/dp/B0774X67G8",
+      "keepa": "https://keepa.com/#!product/1-B0774X67G8",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2027-01-02T08:31:50.694Z",
+      "priceValidationWarning": null,
+      "dealScore": 80,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 29,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 55,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 20,
+        "demand": 0,
+        "reviews": 8,
+        "rating": 9,
+        "priceTier": 4
       }
     },
     {
@@ -1260,6 +1425,1067 @@
       }
     },
     {
+      "asin": "B0DNRBY5HB",
+      "parentAsin": "",
+      "familyKey": "B0DNRBY5HB",
+      "variationCount": 0,
+      "productAgeDays": 762,
+      "title": "kreg dust separator, dust collection separator, kws-ds100",
+      "brand": "kreg",
+      "brandTier": "top",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "10425161011",
+        "228013",
+        "328182011",
+        "552262",
+        "552648"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "552262",
+          "name": "power tool parts & accessories"
+        },
+        {
+          "id": "552648",
+          "name": "vacuum & dust collector accessories"
+        },
+        {
+          "id": "10425161011",
+          "name": "vacuum & dust collector parts"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 38.35,
+      "avg30": 58.49,
+      "avg90": 58.83,
+      "low365": 38.35,
+      "rating": 4.1,
+      "reviewCount": 173,
+      "rank": 170393,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/51BFVU6GoBL.jpg",
+      "url": "https://www.amazon.com/dp/B0DNRBY5HB",
+      "keepa": "https://keepa.com/#!product/1-B0DNRBY5HB",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2027-01-02T08:31:50.694Z",
+      "priceValidationWarning": null,
+      "dealScore": 100,
+      "scoreBreakdown": {
+        "rating": 20,
+        "discount": 52,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 50,
+      "normalizedScoreBreakdown": {
+        "discount": 22,
+        "brand": 20,
+        "demand": 0,
+        "reviews": 6,
+        "rating": 0,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B0002TUD2O",
+      "parentAsin": "",
+      "familyKey": "B0002TUD2O",
+      "variationCount": 0,
+      "productAgeDays": 5623,
+      "title": "freud 75-101: 3/16\" (dia.) up spiral bit with 1/4\" shank",
+      "brand": "freud",
+      "brandTier": "top",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "686958011",
+        "228013",
+        "328182011",
+        "552262",
+        "552566"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "552262",
+          "name": "power tool parts & accessories"
+        },
+        {
+          "id": "552566",
+          "name": "router parts & accessories"
+        },
+        {
+          "id": "3116511",
+          "name": "router bits"
+        },
+        {
+          "id": "3116571",
+          "name": "straight, spiral & trim bits"
+        },
+        {
+          "id": "686958011",
+          "name": "spiral"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 22.68,
+      "avg30": 27.27,
+      "avg90": 26.8,
+      "low365": 18.22,
+      "rating": 4.5,
+      "reviewCount": 105,
+      "rank": 448451,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/517t1m+xILL.jpg",
+      "url": "https://www.amazon.com/dp/B0002TUD2O",
+      "keepa": "https://keepa.com/#!product/1-B0002TUD2O",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2027-01-02T08:31:50.694Z",
+      "priceValidationWarning": null,
+      "dealScore": 73,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 23,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 47,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 20,
+        "demand": 0,
+        "reviews": 6,
+        "rating": 7,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0BWS66RQT",
+      "parentAsin": "B0FHV9Y1FG",
+      "familyKey": "B0FHV9Y1FG",
+      "variationCount": 11,
+      "productAgeDays": 1352,
+      "title": "wera - 05057778001 - bit set, bit-box 20 tx hf, tx 25 x 25 mm, 20 pieces",
+      "brand": "wera",
+      "brandTier": "top",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "8107047011",
+        "552262",
+        "228013",
+        "328182011",
+        "21481432011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "552262",
+          "name": "power tool parts & accessories"
+        },
+        {
+          "id": "21481432011",
+          "name": "screwdriver accessories"
+        },
+        {
+          "id": "552598",
+          "name": "screwdriver bits"
+        },
+        {
+          "id": "8107047011",
+          "name": "specialty bits"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 35.57,
+      "avg30": 35.57,
+      "avg90": 35.57,
+      "low365": 12.65,
+      "rating": 4.6,
+      "reviewCount": 1319,
+      "rank": 94942,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/71MQlF-v3CL.jpg",
+      "url": "https://www.amazon.com/dp/B0BWS66RQT",
+      "keepa": "https://keepa.com/#!product/1-B0BWS66RQT",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2027-01-02T08:31:50.695Z",
+      "priceValidationWarning": null,
+      "dealScore": 64,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 0,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 3,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 47,
+      "normalizedScoreBreakdown": {
+        "discount": 0,
+        "brand": 20,
+        "demand": 4,
+        "reviews": 13,
+        "rating": 8,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B08X4VTXDD",
+      "parentAsin": "B0FSSM35CM",
+      "familyKey": "B0FSSM35CM",
+      "variationCount": 10,
+      "productAgeDays": 2139,
+      "title": "ox framing leather tool belt + suspenders - carpenter tool belt rig- size l",
+      "brand": "ox",
+      "brandTier": "off",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "553580",
+        "228013",
+        "328182011",
+        "13400691"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "13400691",
+          "name": "tool organizers"
+        },
+        {
+          "id": "553580",
+          "name": "tool belts"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 129.19,
+      "avg30": 152.2,
+      "avg90": 164.06,
+      "low365": 129.19,
+      "rating": 4.3,
+      "reviewCount": 306,
+      "rank": 24422,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81VG7eyU1IL.jpg",
+      "url": "https://www.amazon.com/dp/B08X4VTXDD",
+      "keepa": "https://keepa.com/#!product/1-B08X4VTXDD",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2027-01-02T08:31:50.694Z",
+      "priceValidationWarning": null,
+      "dealScore": 63,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 31,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 3,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 47,
+      "normalizedScoreBreakdown": {
+        "discount": 18,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 8,
+        "rating": 3,
+        "priceTier": 6
+      }
+    },
+    {
+      "asin": "B08PC9WDFV",
+      "parentAsin": "B07VH24H2L",
+      "familyKey": "B07VH24H2L",
+      "variationCount": 16,
+      "productAgeDays": 2173,
+      "title": "tajima micro chalk, fluorescent green, 32oz/907g, ultrafine",
+      "brand": "tajima",
+      "brandTier": "off",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "553252",
+        "228013",
+        "553244",
+        "553268"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "553244",
+          "name": "measuring & layout tools"
+        },
+        {
+          "id": "553268",
+          "name": "marking tools"
+        },
+        {
+          "id": "553252",
+          "name": "chalk lines"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 35.24,
+      "avg30": 36.97,
+      "avg90": 39.74,
+      "low365": 35.24,
+      "rating": 4.6,
+      "reviewCount": 2705,
+      "rank": 17121,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/41XtUAPf1+L.jpg",
+      "url": "https://www.amazon.com/dp/B08PC9WDFV",
+      "keepa": "https://keepa.com/#!product/1-B08PC9WDFV",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2027-01-02T08:31:50.695Z",
+      "priceValidationWarning": null,
+      "dealScore": 60,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 16,
+        "rank": 0,
+        "reviews": 10,
+        "variationFamily": 3,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 47,
+      "normalizedScoreBreakdown": {
+        "discount": 10,
+        "brand": 0,
+        "demand": 12,
+        "reviews": 15,
+        "rating": 8,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B0BKHHP66J",
+      "parentAsin": "B0BVBV19L4",
+      "familyKey": "B0BVBV19L4",
+      "variationCount": 1,
+      "productAgeDays": 1512,
+      "title": "metabo hpt 18v multivolt cordless reciprocating saw, led, cr18dbq4",
+      "brand": "metabo hpt",
+      "brandTier": "mid",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "552950",
+        "228013",
+        "328182011",
+        "551236",
+        "552894"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551236",
+          "name": "power tools"
+        },
+        {
+          "id": "552894",
+          "name": "saws"
+        },
+        {
+          "id": "552950",
+          "name": "reciprocating saws"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 95.49,
+      "avg30": 124.25,
+      "avg90": 126.83,
+      "low365": 84,
+      "rating": 4.6,
+      "reviewCount": 50,
+      "rank": 206073,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/51POdapgR3L.jpg",
+      "url": "https://www.amazon.com/dp/B0BKHHP66J",
+      "keepa": "https://keepa.com/#!product/1-B0BKHHP66J",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2027-01-02T08:31:50.693Z",
+      "priceValidationWarning": null,
+      "dealScore": 76,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 37,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 8
+      },
+      "normalizedScore": 45,
+      "normalizedScoreBreakdown": {
+        "discount": 18,
+        "brand": 12,
+        "demand": 0,
+        "reviews": 3,
+        "rating": 8,
+        "priceTier": 4
+      }
+    },
+    {
+      "asin": "B07BS347DZ",
+      "parentAsin": "B09X621T2T",
+      "familyKey": "B09X621T2T",
+      "variationCount": 36,
+      "productAgeDays": 3016,
+      "title": "amana tool 51419-k sc spektra o-flute plastic up-cut bit 1/4 d x 1/4 shk",
+      "brand": "amana tool",
+      "brandTier": "top",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "686958011",
+        "228013",
+        "328182011",
+        "552262",
+        "552566"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "552262",
+          "name": "power tool parts & accessories"
+        },
+        {
+          "id": "552566",
+          "name": "router parts & accessories"
+        },
+        {
+          "id": "3116511",
+          "name": "router bits"
+        },
+        {
+          "id": "3116571",
+          "name": "straight, spiral & trim bits"
+        },
+        {
+          "id": "686958011",
+          "name": "spiral"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 48.45,
+      "avg30": 53,
+      "avg90": 53.18,
+      "low365": 48.45,
+      "rating": 4.4,
+      "reviewCount": 305,
+      "rank": 57313,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/51ZGgf+P0AL.jpg",
+      "url": "https://www.amazon.com/dp/B07BS347DZ",
+      "keepa": "https://keepa.com/#!product/1-B07BS347DZ",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2027-01-02T08:31:50.695Z",
+      "priceValidationWarning": null,
+      "dealScore": 71,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 13,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 8,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 45,
+      "normalizedScoreBreakdown": {
+        "discount": 6,
+        "brand": 20,
+        "demand": 4,
+        "reviews": 8,
+        "rating": 5,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B07KDFJ7LC",
+      "parentAsin": "B0BTZ6R1SZ",
+      "familyKey": "B0BTZ6R1SZ",
+      "variationCount": 7,
+      "productAgeDays": 2959,
+      "title": "amana tool 45774-k sc spektra engraving bit 30 deg 0.030 tip x 1/4 shk",
+      "brand": "amana tool",
+      "brandTier": "top",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "3116541",
+        "228013",
+        "328182011",
+        "552262",
+        "552566"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "552262",
+          "name": "power tool parts & accessories"
+        },
+        {
+          "id": "552566",
+          "name": "router parts & accessories"
+        },
+        {
+          "id": "3116511",
+          "name": "router bits"
+        },
+        {
+          "id": "3116541",
+          "name": "edge treatment & grooving bits"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 43.31,
+      "avg30": 44.38,
+      "avg90": 47.09,
+      "low365": 43.31,
+      "rating": 4.7,
+      "reviewCount": 432,
+      "rank": 167915,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/51I4u3ovP4L.jpg",
+      "url": "https://www.amazon.com/dp/B07KDFJ7LC",
+      "keepa": "https://keepa.com/#!product/1-B07KDFJ7LC",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2027-01-02T08:31:50.695Z",
+      "priceValidationWarning": null,
+      "dealScore": 63,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 12,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 45,
+      "normalizedScoreBreakdown": {
+        "discount": 6,
+        "brand": 20,
+        "demand": 0,
+        "reviews": 8,
+        "rating": 9,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B00ATZKVX2",
+      "parentAsin": "B0BQT3NCBR",
+      "familyKey": "B0BQT3NCBR",
+      "variationCount": 5,
+      "productAgeDays": 4907,
+      "title": "kreg 44-inch rail set, workbench rail system, kbs1020, 16-gauge steel",
+      "brand": "kreg",
+      "brandTier": "top",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "553602",
+        "228013",
+        "551240",
+        "553516"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "551240",
+          "name": "building supplies"
+        },
+        {
+          "id": "553516",
+          "name": "material handling"
+        },
+        {
+          "id": "553602",
+          "name": "workbenches"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 76.47,
+      "avg30": 84.8,
+      "avg90": 84.91,
+      "low365": 76.47,
+      "rating": 4.6,
+      "reviewCount": 195,
+      "rank": 134943,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/51BUMwPzngL.jpg",
+      "url": "https://www.amazon.com/dp/B00ATZKVX2",
+      "keepa": "https://keepa.com/#!product/1-B00ATZKVX2",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2027-01-02T08:31:50.694Z",
+      "priceValidationWarning": null,
+      "dealScore": 65,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 14,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 44,
+      "normalizedScoreBreakdown": {
+        "discount": 6,
+        "brand": 20,
+        "demand": 0,
+        "reviews": 6,
+        "rating": 8,
+        "priceTier": 4
+      }
+    },
+    {
+      "asin": "B000BZX1HI",
+      "parentAsin": "B00XJGPFO8",
+      "familyKey": "B00XJGPFO8",
+      "variationCount": 2,
+      "productAgeDays": 5111,
+      "title": "mr. longarm 6512 heavy duty alumiglass extension pole 6-to-12 foot",
+      "brand": "mr. long arm",
+      "brandTier": "off",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "17881636011",
+        "228013",
+        "228899",
+        "17881623011",
+        "17881631011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "228899",
+          "name": "paint, wall treatments & supplies"
+        },
+        {
+          "id": "17881623011",
+          "name": "painting supplies & tools"
+        },
+        {
+          "id": "17881631011",
+          "name": "paint application tools"
+        },
+        {
+          "id": "17881636011",
+          "name": "paint roller extension poles"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 35.48,
+      "avg30": 49.26,
+      "avg90": 53.17,
+      "low365": 25.56,
+      "rating": 4.6,
+      "reviewCount": 645,
+      "rank": 280415,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61MD9lRdmYL.jpg",
+      "url": "https://www.amazon.com/dp/B000BZX1HI",
+      "keepa": "https://keepa.com/#!product/1-B000BZX1HI",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2027-01-02T08:31:50.695Z",
+      "priceValidationWarning": null,
+      "dealScore": 85,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 49,
+        "rank": 0,
+        "reviews": 5,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 43,
+      "normalizedScoreBreakdown": {
+        "discount": 22,
+        "brand": 0,
+        "demand": 0,
+        "reviews": 11,
+        "rating": 8,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B01MRC6CJM",
+      "parentAsin": "B0B2KJ76F8",
+      "familyKey": "B0B2KJ76F8",
+      "variationCount": 33,
+      "productAgeDays": 3122,
+      "title": "amana tool 45181 straight plunge router bit 3/4 d x 5/8 ch x 1/2 shk",
+      "brand": "amana tool",
+      "brandTier": "top",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "686957011",
+        "228013",
+        "328182011",
+        "552262",
+        "552566"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "552262",
+          "name": "power tool parts & accessories"
+        },
+        {
+          "id": "552566",
+          "name": "router parts & accessories"
+        },
+        {
+          "id": "3116511",
+          "name": "router bits"
+        },
+        {
+          "id": "3116571",
+          "name": "straight, spiral & trim bits"
+        },
+        {
+          "id": "686957011",
+          "name": "straight"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 31.69,
+      "avg30": 32.7,
+      "avg90": 32.02,
+      "low365": 28.8,
+      "rating": 4.7,
+      "reviewCount": 432,
+      "rank": 76338,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/3150QKACFEL.jpg",
+      "url": "https://www.amazon.com/dp/B01MRC6CJM",
+      "keepa": "https://keepa.com/#!product/1-B01MRC6CJM",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2027-01-02T08:31:50.694Z",
+      "priceValidationWarning": null,
+      "dealScore": 60,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 1,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 8,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 41,
+      "normalizedScoreBreakdown": {
+        "discount": 0,
+        "brand": 20,
+        "demand": 4,
+        "reviews": 8,
+        "rating": 9,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B00JFY0WOG",
+      "parentAsin": "B09SQ68R2S",
+      "familyKey": "B09SQ68R2S",
+      "variationCount": 2,
+      "productAgeDays": 3427,
+      "title": "ox tools 4\" x 8.5\" brick chisel",
+      "brand": "ox",
+      "brandTier": "off",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "553146",
+        "228013",
+        "328182011",
+        "551238",
+        "553142"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "551238",
+          "name": "hand tools"
+        },
+        {
+          "id": "553142",
+          "name": "chisels"
+        },
+        {
+          "id": "553146",
+          "name": "masonry chisels"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 29.99,
+      "avg30": 37.68,
+      "avg90": 51.2,
+      "low365": 29.99,
+      "rating": 4.5,
+      "reviewCount": 498,
+      "rank": 1051859,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61TCMbUqhIL.jpg",
+      "url": "https://www.amazon.com/dp/B00JFY0WOG",
+      "keepa": "https://keepa.com/#!product/1-B00JFY0WOG",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2027-01-02T08:31:50.695Z",
+      "priceValidationWarning": null,
+      "dealScore": 92,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 62,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 40,
+      "normalizedScoreBreakdown": {
+        "discount": 25,
+        "brand": 0,
+        "demand": 0,
+        "reviews": 8,
+        "rating": 7,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B07GBC612P",
+      "parentAsin": "B0B135SP6R",
+      "familyKey": "B0B135SP6R",
+      "variationCount": 10,
+      "productAgeDays": 3060,
+      "title": "amana tool 46288-k sc spektra ball nose router bit, 7 deg 1/8 d x 1/4 shk",
+      "brand": "amana tool",
+      "brandTier": "top",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "3116541",
+        "228013",
+        "328182011",
+        "552262",
+        "552566"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "552262",
+          "name": "power tool parts & accessories"
+        },
+        {
+          "id": "552566",
+          "name": "router parts & accessories"
+        },
+        {
+          "id": "3116511",
+          "name": "router bits"
+        },
+        {
+          "id": "3116541",
+          "name": "edge treatment & grooving bits"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 71.18,
+      "avg30": 72.12,
+      "avg90": 72.67,
+      "low365": 71.18,
+      "rating": 4.8,
+      "reviewCount": 227,
+      "rank": 146108,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/513a8vIpQsL.jpg",
+      "url": "https://www.amazon.com/dp/B07GBC612P",
+      "keepa": "https://keepa.com/#!product/1-B07GBC612P",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2027-01-02T08:31:50.695Z",
+      "priceValidationWarning": null,
+      "dealScore": 58,
+      "scoreBreakdown": {
+        "rating": 24,
+        "discount": 3,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 3,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 40,
+      "normalizedScoreBreakdown": {
+        "discount": 0,
+        "brand": 20,
+        "demand": 0,
+        "reviews": 6,
+        "rating": 10,
+        "priceTier": 4
+      }
+    },
+    {
       "asin": "B08MFS1ZKM",
       "parentAsin": "",
       "familyKey": "B08MFS1ZKM",
@@ -1338,6 +2564,840 @@
         "demand": 4,
         "reviews": 0,
         "rating": 8,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B00KW05YLI",
+      "parentAsin": "B0B4PQ7F6Q",
+      "familyKey": "B0B4PQ7F6Q",
+      "variationCount": 22,
+      "productAgeDays": 3268,
+      "title": "amana tool 45760 60 deg sc signmaking engraving bit 0.005 tip x 1/4 shk",
+      "brand": "amana tool",
+      "brandTier": "top",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "686957011",
+        "228013",
+        "328182011",
+        "552262",
+        "552566"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "552262",
+          "name": "power tool parts & accessories"
+        },
+        {
+          "id": "552566",
+          "name": "router parts & accessories"
+        },
+        {
+          "id": "3116511",
+          "name": "router bits"
+        },
+        {
+          "id": "3116571",
+          "name": "straight, spiral & trim bits"
+        },
+        {
+          "id": "686957011",
+          "name": "straight"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 42.57,
+      "avg30": 42.95,
+      "avg90": 42.69,
+      "low365": 38.7,
+      "rating": 4.7,
+      "reviewCount": 149,
+      "rank": 377767,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/21xPw1uMilL.jpg",
+      "url": "https://www.amazon.com/dp/B00KW05YLI",
+      "keepa": "https://keepa.com/#!product/1-B00KW05YLI",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2027-01-02T08:31:50.694Z",
+      "priceValidationWarning": null,
+      "dealScore": 59,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 0,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 8,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 37,
+      "normalizedScoreBreakdown": {
+        "discount": 0,
+        "brand": 20,
+        "demand": 0,
+        "reviews": 6,
+        "rating": 9,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B007I799IC",
+      "parentAsin": "B0B6HJGX6N",
+      "familyKey": "B0B6HJGX6N",
+      "variationCount": 2,
+      "productAgeDays": 1078,
+      "title": "west chester 2920 industrial grade powder-free nitrile gloves - [pack of 100] medium, silicone free, beaded cuff, ambidextrous posishield gloves in black",
+      "brand": "west chester",
+      "brandTier": "off",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "553608",
+        "228013",
+        "3180231",
+        "486555011",
+        "4954450011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "3180231",
+          "name": "safety & security"
+        },
+        {
+          "id": "486555011",
+          "name": "personal protective equipment"
+        },
+        {
+          "id": "4954450011",
+          "name": "hand & arm protection"
+        },
+        {
+          "id": "318139011",
+          "name": "lab, safety & work gloves"
+        },
+        {
+          "id": "553608",
+          "name": "safety work gloves"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 22.48,
+      "avg30": 24.46,
+      "avg90": 37,
+      "low365": 18.99,
+      "rating": 4.6,
+      "reviewCount": 151,
+      "rank": 1078673,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/81kcsmx41LL.jpg",
+      "url": "https://www.amazon.com/dp/B007I799IC",
+      "keepa": "https://keepa.com/#!product/1-B007I799IC",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2027-01-02T08:31:50.695Z",
+      "priceValidationWarning": null,
+      "dealScore": 89,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 58,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 36,
+      "normalizedScoreBreakdown": {
+        "discount": 22,
+        "brand": 0,
+        "demand": 0,
+        "reviews": 6,
+        "rating": 8,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B0749KSR5Y",
+      "parentAsin": "B0B5FHJ1G6",
+      "familyKey": "B0B5FHJ1G6",
+      "variationCount": 41,
+      "productAgeDays": 3358,
+      "title": "amana tool 46102-s sc up-cut spiral router bit 1/4 d x 3/4 ch x 1/4 shk",
+      "brand": "amana tool",
+      "brandTier": "top",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "686958011",
+        "228013",
+        "328182011",
+        "552262",
+        "552566"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "552262",
+          "name": "power tool parts & accessories"
+        },
+        {
+          "id": "552566",
+          "name": "router parts & accessories"
+        },
+        {
+          "id": "3116511",
+          "name": "router bits"
+        },
+        {
+          "id": "3116571",
+          "name": "straight, spiral & trim bits"
+        },
+        {
+          "id": "686958011",
+          "name": "spiral"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 28.54,
+      "avg30": 29.28,
+      "avg90": 30.73,
+      "low365": 28.54,
+      "rating": 4.5,
+      "reviewCount": 233,
+      "rank": 124859,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/31mJ0q852DL.jpg",
+      "url": "https://www.amazon.com/dp/B0749KSR5Y",
+      "keepa": "https://keepa.com/#!product/1-B0749KSR5Y",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2027-01-02T08:31:50.695Z",
+      "priceValidationWarning": null,
+      "dealScore": 68,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 10,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 8,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 33,
+      "normalizedScoreBreakdown": {
+        "discount": 0,
+        "brand": 20,
+        "demand": 0,
+        "reviews": 6,
+        "rating": 7,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B000P4NZLW",
+      "parentAsin": "B0BWZ26KZM",
+      "familyKey": "B0BWZ26KZM",
+      "variationCount": 23,
+      "productAgeDays": 3360,
+      "title": "amana tool fo-222 forstner pattern bit 7/8 d x 3/8 shk",
+      "brand": "amana tool",
+      "brandTier": "top",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "552398",
+        "228013",
+        "328182011",
+        "552262",
+        "552796"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "552262",
+          "name": "power tool parts & accessories"
+        },
+        {
+          "id": "552796",
+          "name": "power drill parts & accessories"
+        },
+        {
+          "id": "552388",
+          "name": "drill bits"
+        },
+        {
+          "id": "552398",
+          "name": "forstner drill bits"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 20.16,
+      "avg30": 20.44,
+      "avg90": 20.25,
+      "low365": 18.33,
+      "rating": 4.4,
+      "reviewCount": 283,
+      "rank": 127907,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/31p7HVIP1sL.jpg",
+      "url": "https://www.amazon.com/dp/B000P4NZLW",
+      "keepa": "https://keepa.com/#!product/1-B000P4NZLW",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2027-01-02T08:31:50.694Z",
+      "priceValidationWarning": null,
+      "dealScore": 58,
+      "scoreBreakdown": {
+        "rating": 22,
+        "discount": 0,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 8,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 33,
+      "normalizedScoreBreakdown": {
+        "discount": 0,
+        "brand": 20,
+        "demand": 0,
+        "reviews": 8,
+        "rating": 5,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B01DCKSTOS",
+      "parentAsin": "",
+      "familyKey": "B01DCKSTOS",
+      "variationCount": 0,
+      "productAgeDays": 2935,
+      "title": "hobart portable folding welding table- 35inl x 19.5inw x 34inh steel",
+      "brand": "hobart",
+      "brandTier": "off",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "552796",
+        "228013",
+        "328182011",
+        "552262"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "552262",
+          "name": "power tool parts & accessories"
+        },
+        {
+          "id": "552796",
+          "name": "power drill parts & accessories"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 185.48,
+      "avg30": 230.54,
+      "avg90": 229.99,
+      "low365": 164.99,
+      "rating": 4.7,
+      "reviewCount": 62,
+      "rank": 766826,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61iMchfvPcL.jpg",
+      "url": "https://www.amazon.com/dp/B01DCKSTOS",
+      "keepa": "https://keepa.com/#!product/1-B01DCKSTOS",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2027-01-02T08:31:50.695Z",
+      "priceValidationWarning": null,
+      "dealScore": 60,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 29,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 32,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 0,
+        "demand": 0,
+        "reviews": 3,
+        "rating": 9,
+        "priceTier": 6
+      }
+    },
+    {
+      "asin": "B000P4UNJ4",
+      "parentAsin": "B0BRYJD2J4",
+      "familyKey": "B0BRYJD2J4",
+      "variationCount": 29,
+      "productAgeDays": 3622,
+      "title": "amana tool 204004 ct brad point r/h boring bit 4mm d x 70mm l x 10mm shk",
+      "brand": "amana tool",
+      "brandTier": "top",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "552394",
+        "228013",
+        "328182011",
+        "552262",
+        "552796"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "552262",
+          "name": "power tool parts & accessories"
+        },
+        {
+          "id": "552796",
+          "name": "power drill parts & accessories"
+        },
+        {
+          "id": "552388",
+          "name": "drill bits"
+        },
+        {
+          "id": "552394",
+          "name": "brad-point drill bits"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 27.06,
+      "avg30": 28.52,
+      "avg90": 29.15,
+      "low365": 24.61,
+      "rating": 4.6,
+      "reviewCount": 78,
+      "rank": 168932,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/3126Q0aknML.jpg",
+      "url": "https://www.amazon.com/dp/B000P4UNJ4",
+      "keepa": "https://keepa.com/#!product/1-B000P4UNJ4",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2027-01-02T08:31:50.694Z",
+      "priceValidationWarning": null,
+      "dealScore": 69,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 10,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 8,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 31,
+      "normalizedScoreBreakdown": {
+        "discount": 0,
+        "brand": 20,
+        "demand": 0,
+        "reviews": 3,
+        "rating": 8,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B001493I00",
+      "parentAsin": "",
+      "familyKey": "B001493I00",
+      "variationCount": 0,
+      "productAgeDays": 5762,
+      "title": "festool 489022 hose and cord deflector for fs guide rails",
+      "brand": "festool",
+      "brandTier": "top",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "552924",
+        "228013",
+        "328182011",
+        "552262",
+        "8106311011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "552262",
+          "name": "power tool parts & accessories"
+        },
+        {
+          "id": "8106311011",
+          "name": "saw blades, parts & accessories"
+        },
+        {
+          "id": "13708781",
+          "name": "accessories"
+        },
+        {
+          "id": "552924",
+          "name": "circular saw accessories"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 29,
+      "avg30": 29.45,
+      "avg90": 30.28,
+      "low365": 29,
+      "rating": 4.3,
+      "reviewCount": 326,
+      "rank": 696759,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61WeHnM8jwL.jpg",
+      "url": "https://www.amazon.com/dp/B001493I00",
+      "keepa": "https://keepa.com/#!product/1-B001493I00",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2027-01-02T08:31:50.695Z",
+      "priceValidationWarning": null,
+      "dealScore": 55,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 6,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 31,
+      "normalizedScoreBreakdown": {
+        "discount": 0,
+        "brand": 20,
+        "demand": 0,
+        "reviews": 8,
+        "rating": 3,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B00UM5GC00",
+      "parentAsin": "",
+      "familyKey": "B00UM5GC00",
+      "variationCount": 0,
+      "productAgeDays": 4252,
+      "title": "3423vpc 93.5\" by 3/4\" timber wolf bandsaw silicone steel low tension resaw blade",
+      "brand": "timberwolf",
+      "brandTier": "off",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "552288",
+        "228013",
+        "328182011",
+        "552262",
+        "8106311011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "552262",
+          "name": "power tool parts & accessories"
+        },
+        {
+          "id": "8106311011",
+          "name": "saw blades, parts & accessories"
+        },
+        {
+          "id": "552286",
+          "name": "blades"
+        },
+        {
+          "id": "552288",
+          "name": "band saw blades"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 25.88,
+      "avg30": 25.88,
+      "avg90": 31.91,
+      "low365": 23.99,
+      "rating": 4.6,
+      "reviewCount": 338,
+      "rank": 108364,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/61ioipCzOUL.jpg",
+      "url": "https://www.amazon.com/dp/B00UM5GC00",
+      "keepa": "https://keepa.com/#!product/1-B00UM5GC00",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2027-01-02T08:31:50.695Z",
+      "priceValidationWarning": null,
+      "dealScore": 59,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 28,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 30,
+      "normalizedScoreBreakdown": {
+        "discount": 14,
+        "brand": 0,
+        "demand": 0,
+        "reviews": 8,
+        "rating": 8,
+        "priceTier": 0
+      }
+    },
+    {
+      "asin": "B07GBG9QMP",
+      "parentAsin": "B0BVWGDQ77",
+      "familyKey": "B0BVWGDQ77",
+      "variationCount": 26,
+      "productAgeDays": 3060,
+      "title": "amana tool cnc solid carbide spiral o flute up-cut, aluminum cutting router bit, zrn coated, 51478-z, 3/16 d x 5/8 ch x 1/4 shk x 2 inch l",
+      "brand": "amana tool",
+      "brandTier": "top",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "686958011",
+        "228013",
+        "328182011",
+        "552262",
+        "552566"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "328182011",
+          "name": "power & hand tools"
+        },
+        {
+          "id": "552262",
+          "name": "power tool parts & accessories"
+        },
+        {
+          "id": "552566",
+          "name": "router parts & accessories"
+        },
+        {
+          "id": "3116511",
+          "name": "router bits"
+        },
+        {
+          "id": "3116571",
+          "name": "straight, spiral & trim bits"
+        },
+        {
+          "id": "686958011",
+          "name": "spiral"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 46.65,
+      "avg30": 49.72,
+      "avg90": 48.17,
+      "low365": 46.65,
+      "rating": 4.3,
+      "reviewCount": 87,
+      "rank": 114289,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/51DyjRPQWzL.jpg",
+      "url": "https://www.amazon.com/dp/B07GBG9QMP",
+      "keepa": "https://keepa.com/#!product/1-B07GBG9QMP",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": true,
+      "updatedAt": "2027-01-02T08:31:50.695Z",
+      "priceValidationWarning": null,
+      "dealScore": 61,
+      "scoreBreakdown": {
+        "rating": 21,
+        "discount": 4,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 8,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 20
+      },
+      "normalizedScore": 28,
+      "normalizedScoreBreakdown": {
+        "discount": 0,
+        "brand": 20,
+        "demand": 0,
+        "reviews": 3,
+        "rating": 3,
+        "priceTier": 2
+      }
+    },
+    {
+      "asin": "B0000683BT",
+      "parentAsin": "B0D4M4XMWX",
+      "familyKey": "B0D4M4XMWX",
+      "variationCount": 1,
+      "productAgeDays": 5762,
+      "title": "laserjamb - pms-25 laserjamb procarpenter pms25 pad metric standard tape measure black rubber case, yellow accent",
+      "brand": "laserjamb",
+      "brandTier": "off",
+      "category": "trusted_sellers",
+      "keepaCategoryIds": [
+        "553284",
+        "228013",
+        "553244",
+        "11646393011"
+      ],
+      "keepaCategoryTree": [
+        {
+          "id": "228013",
+          "name": "tools & home improvement"
+        },
+        {
+          "id": "553244",
+          "name": "measuring & layout tools"
+        },
+        {
+          "id": "11646393011",
+          "name": "linear measurement"
+        },
+        {
+          "id": "553284",
+          "name": "tape measures"
+        }
+      ],
+      "sourceStream": "trusted_sellers",
+      "sources": [
+        "keepa"
+      ],
+      "price": 20.45,
+      "avg30": 21.74,
+      "avg90": 23.67,
+      "low365": 10.99,
+      "rating": 4.7,
+      "reviewCount": 391,
+      "rank": 177692,
+      "img": "https://images-na.ssl-images-amazon.com/images/I/717csM5OdZL.jpg",
+      "url": "https://www.amazon.com/dp/B0000683BT",
+      "keepa": "https://keepa.com/#!product/1-B0000683BT",
+      "isLowAll": false,
+      "drop1Day": 0,
+      "isHot": false,
+      "isNameBrand": false,
+      "updatedAt": "2027-01-02T08:31:50.695Z",
+      "priceValidationWarning": null,
+      "dealScore": 51,
+      "scoreBreakdown": {
+        "rating": 23,
+        "discount": 20,
+        "rank": 0,
+        "reviews": 0,
+        "variationFamily": 0,
+        "productAge": 8,
+        "streamFit": 0,
+        "brand": 0
+      },
+      "normalizedScore": 27,
+      "normalizedScoreBreakdown": {
+        "discount": 10,
+        "brand": 0,
+        "demand": 0,
+        "reviews": 8,
+        "rating": 9,
         "priceTier": 0
       }
     }
